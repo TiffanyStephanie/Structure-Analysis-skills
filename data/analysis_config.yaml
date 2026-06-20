@@ -1,0 +1,84 @@
+project:
+  name: simplified_nianyuwan_bridge
+  model_file: data/model.json
+  structural_system: mixed_frame_truss
+  red_element: 3d_euler_bernoulli_frame
+  blue_element: 3d_truss
+  interface_rule: shared_translations_zero_truss_moment
+
+units:
+  length: m
+  force: N
+  mass: kg
+  stress: Pa
+
+axes:
+  X: longitudinal
+  Y: vertical
+  Z: transverse
+  gravity_direction: "-Y"
+
+material:
+  name: Q235
+  E: 2.06e11
+  nu: 0.30
+  rho: 7850.0
+  fy: 2.35e8
+  g: 9.80665
+  note: "课程级默认值；报告中必须列出。"
+
+static_design:
+  load_nodes: [2, 3, 4, 5, 6, 14, 15, 16, 17, 18]
+  standard_dead_load_total_N: 300000.0
+  standard_live_load_total_N: 100000.0
+  required_baseline_combination: "1.5*(dead+live)"
+  design_vertical_load_per_node_N: -60000.0
+  alternative_sensitivity_combination: "1.0*dead+1.5*live"
+  alternative_vertical_load_per_node_N: -45000.0
+  do_not_apply_both_combinations_at_once: true
+  deflection_limit_m: 0.06
+  deflection_basis: "L/400, L=24 m"
+  safety_note: "题目已通过荷载放大 1.5 体现安全系数；基准流程不得再把 fy 除以 1.5。"
+
+stability:
+  effective_length_factor_K: 1.0
+  method: "course_level_euler_yield_envelope"
+  note: "N_R=min(A*fy, pi^2*E*I_min/(K*L)^2); this is not a complete code check."
+
+modal:
+  include_structural_self_mass: true
+  additional_dead_load_total_N: 300000.0
+  additional_mass_per_load_node_kg: 3059.1486
+  include_live_load_mass: false
+  damping: none
+  requested_modes: 5
+
+section_family:
+  default: CHS
+  catalog_file: data/chs_candidates.csv
+  catalog_status: "computational candidate set, not verified commercial standard"
+
+
+optimization:
+  modes:
+    - section_sizing
+    - guarded_topology
+  red_domain:
+    element_family: FRAME3D
+    allowed_variables:
+      - section_index
+      - member_activation_for_nonmandatory_candidates
+    mandatory_load_path_note: "弦杆、主要支承传力杆和必要端部横隔不得在无证明时删除。"
+  blue_domain:
+    element_family: TRUSS3D
+    allowed_variables:
+      - area_or_section_index
+      - member_activation_for_redundant_braces
+  topology_guards:
+    preserve_original_node_coordinates: true
+    require_global_stiffness_rank_check: true
+    require_support_to_load_node_connectivity: true
+    require_symmetry: true
+    require_no_compression_only_cable_assumption: true
+    require_strength_stability_deflection_checks: true
+    require_modal_recheck_after_optimization: true

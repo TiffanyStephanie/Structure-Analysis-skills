@@ -1,0 +1,1204 @@
+{
+  "metadata": {
+    "name": "简化鲇鱼湾油港栈桥",
+    "units": {
+      "length": "m",
+      "force": "N",
+      "mass": "kg",
+      "stress": "Pa"
+    },
+    "axis_definition": {
+      "X": "桥梁纵向，跨度方向",
+      "Y": "竖向，正方向向上",
+      "Z": "桥梁横向，宽度方向"
+    },
+    "expected_counts": {
+      "nodes": 29,
+      "elements": 97
+    },
+    "envelope_m": {
+      "span_X": 24.0,
+      "height_Y": 4.0,
+      "width_Z": 6.0
+    },
+    "structural_idealization": "mixed system: red members are 3D frame elements; blue members are 3D truss elements",
+    "element_counts": {
+      "FRAME3D_red": 58,
+      "TRUSS3D_blue": 39
+    },
+    "dof_policy": {
+      "all_nodes": [
+        "UX",
+        "UY",
+        "UZ"
+      ],
+      "nodes_incident_to_FRAME3D": [
+        "RX",
+        "RY",
+        "RZ"
+      ],
+      "truss_only_nodes": [
+        25,
+        26,
+        27
+      ],
+      "shared_interface": "red and blue members share translations only; blue members transfer no moment"
+    }
+  },
+  "nodes": [
+    {
+      "id": 1,
+      "xyz": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 2,
+      "xyz": [
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 3,
+      "xyz": [
+        8,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 4,
+      "xyz": [
+        12,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 5,
+      "xyz": [
+        16,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 6,
+      "xyz": [
+        20,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 7,
+      "xyz": [
+        24,
+        0,
+        0
+      ]
+    },
+    {
+      "id": 8,
+      "xyz": [
+        4,
+        4,
+        0
+      ]
+    },
+    {
+      "id": 9,
+      "xyz": [
+        8,
+        4,
+        0
+      ]
+    },
+    {
+      "id": 10,
+      "xyz": [
+        12,
+        4,
+        0
+      ]
+    },
+    {
+      "id": 11,
+      "xyz": [
+        16,
+        4,
+        0
+      ]
+    },
+    {
+      "id": 12,
+      "xyz": [
+        20,
+        4,
+        0
+      ]
+    },
+    {
+      "id": 13,
+      "xyz": [
+        0,
+        0,
+        6
+      ]
+    },
+    {
+      "id": 14,
+      "xyz": [
+        4,
+        0,
+        6
+      ]
+    },
+    {
+      "id": 15,
+      "xyz": [
+        8,
+        0,
+        6
+      ]
+    },
+    {
+      "id": 16,
+      "xyz": [
+        12,
+        0,
+        6
+      ]
+    },
+    {
+      "id": 17,
+      "xyz": [
+        16,
+        0,
+        6
+      ]
+    },
+    {
+      "id": 18,
+      "xyz": [
+        20,
+        0,
+        6
+      ]
+    },
+    {
+      "id": 19,
+      "xyz": [
+        24,
+        0,
+        6
+      ]
+    },
+    {
+      "id": 20,
+      "xyz": [
+        4,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 21,
+      "xyz": [
+        8,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 22,
+      "xyz": [
+        12,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 23,
+      "xyz": [
+        16,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 24,
+      "xyz": [
+        20,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 25,
+      "xyz": [
+        12,
+        0,
+        3
+      ]
+    },
+    {
+      "id": 26,
+      "xyz": [
+        12,
+        4,
+        3
+      ]
+    },
+    {
+      "id": 27,
+      "xyz": [
+        12,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 28,
+      "xyz": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 29,
+      "xyz": [
+        24,
+        2,
+        3
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": 1,
+      "n1": 1,
+      "n2": 2,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 2,
+      "n1": 2,
+      "n2": 3,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 3,
+      "n1": 3,
+      "n2": 4,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 4,
+      "n1": 4,
+      "n2": 5,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 5,
+      "n1": 5,
+      "n2": 6,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 6,
+      "n1": 6,
+      "n2": 7,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 7,
+      "n1": 8,
+      "n2": 9,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 8,
+      "n1": 9,
+      "n2": 10,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 9,
+      "n1": 10,
+      "n2": 11,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 10,
+      "n1": 11,
+      "n2": 12,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 11,
+      "n1": 2,
+      "n2": 8,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 12,
+      "n1": 3,
+      "n2": 9,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 13,
+      "n1": 4,
+      "n2": 10,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 14,
+      "n1": 5,
+      "n2": 11,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 15,
+      "n1": 6,
+      "n2": 12,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 16,
+      "n1": 1,
+      "n2": 8,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 17,
+      "n1": 2,
+      "n2": 9,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 18,
+      "n1": 3,
+      "n2": 10,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 19,
+      "n1": 4,
+      "n2": 11,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 20,
+      "n1": 5,
+      "n2": 12,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 21,
+      "n1": 3,
+      "n2": 8,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 22,
+      "n1": 4,
+      "n2": 9,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 23,
+      "n1": 5,
+      "n2": 10,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 24,
+      "n1": 6,
+      "n2": 11,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 25,
+      "n1": 13,
+      "n2": 14,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 26,
+      "n1": 14,
+      "n2": 15,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 27,
+      "n1": 15,
+      "n2": 16,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 28,
+      "n1": 16,
+      "n2": 17,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 29,
+      "n1": 17,
+      "n2": 18,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 30,
+      "n1": 18,
+      "n2": 19,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 31,
+      "n1": 20,
+      "n2": 21,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 32,
+      "n1": 21,
+      "n2": 22,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 33,
+      "n1": 22,
+      "n2": 23,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 34,
+      "n1": 23,
+      "n2": 24,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 35,
+      "n1": 14,
+      "n2": 20,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 36,
+      "n1": 15,
+      "n2": 21,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 37,
+      "n1": 16,
+      "n2": 22,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 38,
+      "n1": 17,
+      "n2": 23,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 39,
+      "n1": 18,
+      "n2": 24,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 40,
+      "n1": 13,
+      "n2": 20,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 41,
+      "n1": 14,
+      "n2": 21,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 42,
+      "n1": 15,
+      "n2": 22,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 43,
+      "n1": 16,
+      "n2": 23,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 44,
+      "n1": 17,
+      "n2": 24,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 45,
+      "n1": 15,
+      "n2": 20,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 46,
+      "n1": 16,
+      "n2": 21,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 47,
+      "n1": 17,
+      "n2": 22,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 48,
+      "n1": 18,
+      "n2": 23,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 49,
+      "n1": 1,
+      "n2": 28,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 50,
+      "n1": 13,
+      "n2": 28,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 51,
+      "n1": 8,
+      "n2": 28,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 52,
+      "n1": 20,
+      "n2": 28,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 53,
+      "n1": 7,
+      "n2": 29,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 54,
+      "n1": 19,
+      "n2": 29,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 55,
+      "n1": 12,
+      "n2": 29,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 56,
+      "n1": 24,
+      "n2": 29,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 57,
+      "n1": 7,
+      "n2": 12,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 58,
+      "n1": 19,
+      "n2": 24,
+      "source_group": 1,
+      "element_family": "FRAME3D",
+      "connection_model": "rigid_at_red_red_joint",
+      "design_domain": "red_primary_frame"
+    },
+    {
+      "id": 59,
+      "n1": 1,
+      "n2": 13,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 60,
+      "n1": 2,
+      "n2": 14,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 61,
+      "n1": 3,
+      "n2": 15,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 62,
+      "n1": 4,
+      "n2": 16,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 63,
+      "n1": 5,
+      "n2": 17,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 64,
+      "n1": 6,
+      "n2": 18,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 65,
+      "n1": 7,
+      "n2": 19,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 66,
+      "n1": 8,
+      "n2": 20,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 67,
+      "n1": 9,
+      "n2": 21,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 68,
+      "n1": 10,
+      "n2": 22,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 69,
+      "n1": 11,
+      "n2": 23,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 70,
+      "n1": 12,
+      "n2": 24,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 71,
+      "n1": 1,
+      "n2": 14,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 72,
+      "n1": 2,
+      "n2": 15,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 73,
+      "n1": 3,
+      "n2": 16,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 74,
+      "n1": 4,
+      "n2": 17,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 75,
+      "n1": 5,
+      "n2": 18,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 76,
+      "n1": 6,
+      "n2": 19,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 77,
+      "n1": 3,
+      "n2": 14,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 78,
+      "n1": 4,
+      "n2": 15,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 79,
+      "n1": 5,
+      "n2": 16,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 80,
+      "n1": 6,
+      "n2": 17,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 81,
+      "n1": 7,
+      "n2": 18,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 82,
+      "n1": 8,
+      "n2": 21,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 83,
+      "n1": 9,
+      "n2": 22,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 84,
+      "n1": 10,
+      "n2": 23,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 85,
+      "n1": 11,
+      "n2": 24,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 86,
+      "n1": 10,
+      "n2": 21,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 87,
+      "n1": 11,
+      "n2": 22,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 88,
+      "n1": 12,
+      "n2": 23,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 89,
+      "n1": 4,
+      "n2": 25,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 90,
+      "n1": 10,
+      "n2": 26,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 91,
+      "n1": 16,
+      "n2": 25,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 92,
+      "n1": 22,
+      "n2": 26,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 93,
+      "n1": 25,
+      "n2": 26,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 94,
+      "n1": 25,
+      "n2": 27,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 95,
+      "n1": 26,
+      "n2": 27,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 96,
+      "n1": 2,
+      "n2": 13,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    },
+    {
+      "id": 97,
+      "n1": 9,
+      "n2": 20,
+      "source_group": 2,
+      "element_family": "TRUSS3D",
+      "connection_model": "pinned_axial_only",
+      "design_domain": "blue_space_truss"
+    }
+  ],
+  "supports": {
+    "left_pins": {
+      "nodes": [
+        1,
+        13
+      ],
+      "restrained_dofs": [
+        "UX",
+        "UY",
+        "UZ"
+      ],
+      "free_dofs": [
+        "RX",
+        "RY",
+        "RZ"
+      ]
+    },
+    "right_rollers": {
+      "nodes": [
+        7,
+        19
+      ],
+      "restrained_dofs": [
+        "UY",
+        "UZ"
+      ],
+      "free_dofs": [
+        "UX",
+        "RX",
+        "RY",
+        "RZ"
+      ],
+      "note": "允许沿桥梁纵向 X 滑动"
+    }
+  },
+  "load_nodes": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    14,
+    15,
+    16,
+    17,
+    18
+  ]
+}
