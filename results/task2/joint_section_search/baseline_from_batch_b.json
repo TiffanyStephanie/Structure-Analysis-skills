@@ -1,0 +1,37 @@
+{
+  "source": "frozen_batch_b_section_search",
+  "M_Task1_kg": 3697.3522012636263,
+  "M_section_single_kg": 3500.872370657247,
+  "task1_hashes": {
+    "model_hash": "3efcd21d7a5d7d81d88e397db6740e2b47cdf42200a072382aa6a6116c439a96",
+    "topology_hash": "1f67aa12865c56ed2a3340bd19c0806856b54491091be20cdbe4834fed1d8305",
+    "group_hash": "6d66b4ef42e8cc3ce2e33229cef9119860e69488dc2131bfca93ef23f493a807",
+    "section_vector_hash": "3fae42e3f9901df80b7c811a7c2846c13b1a7f9a6676d1ff43d50cfd93674b97",
+    "report_hash": "141eae53ef1f6e81a1daaa076aec28ae93669681cec67c92ede3efe4d86e3c09"
+  },
+  "protected_file_hashes": {
+    "data/model.json": "3efcd21d7a5d7d81d88e397db6740e2b47cdf42200a072382aa6a6116c439a96",
+    "data/model_variants/m1.json": "1f67aa12865c56ed2a3340bd19c0806856b54491091be20cdbe4834fed1d8305",
+    "docs/TASK1_DESIGN_REPORT.md": "141eae53ef1f6e81a1daaa076aec28ae93669681cec67c92ede3efe4d86e3c09",
+    "results/task2/batch_a_baseline_gate.json": "523df312950da9f662ebfb3504c62d77c223b61f466cfac6ee935c339f4cd40a",
+    "results/task1/final_audit.json": "55fb22bac9d888dfe70d1857c5abc536b2f8395eed309d62bd59532fad914ae3",
+    "results/task1/group_controls.csv": "779a87c068eed8a2e7fdfc2216f70ec76797717cc737271a64e7721380c31a87",
+    "results/task1/iteration_history.csv": "52cb1ab3e3ae7dfae3c93559ba8339baa6b982b1f26c12fa259127a36c723309",
+    "results/task1/member_checks.csv": "42f32e4949a4e5cc3176faaf0cc11f546a300a5f195b31c73fb49d7012a016b4",
+    "results/task1/member_groups.csv": "245e3ff5df468bb1ec8c49cbe31d11e9b511b5f9e0329af53f52144d47d031ed",
+    "results/task1/section_assignments.csv": "3d79d02c9164db43f50400ee290773cb85ed9c048a6f568875c2c2b594e6557d",
+    "results/task1/sensitivity_results.csv": "921ef5a951c9700906930bd28b89922eaf4877fb7ef06e8e775050234830a203",
+    "results/task1/sensitivity_results.json": "44511f183f70976f03100b04ea9276f160a968d581b0a40227260a5a1651601f",
+    "results/task1/task1_design_raw.json": "e0ce88ba95ac84750c4312be113b44660749750953abaf3849d0f7acf113595c",
+    "results/task2/section_search/accepted_steps.csv": "3ff4560839a20c329a9de8fb161c4a467e61f1b1fe58a0da29f91120847c0069",
+    "results/task2/section_search/baseline.json": "c721928e3fc5082c6434045918d0264268e22e1a4ca2b9852e505cf1759dce59",
+    "results/task2/section_search/candidate_evaluations.csv": "242f6d341786a6c44100a7d8dab49a4d8e7cb8b8c467c460553261282561603a",
+    "results/task2/section_search/rejected_candidates.csv": "cf0591f123a6461aca6e569a887a8eec803ab36cd8942fb5f6addacf4a670ccd",
+    "results/task2/section_search/search_history.json": "57a8cc9bb9f747d6ae4a73792ec24a9c6ebaf488f3ef0d22c30706dbbd25c3e7",
+    "results/task2/section_search/section_optimized_assignments.csv": "8d41bb49ff3bada30a9ed495fbbe1c27390934d3a639190d1df48ca43541d79f",
+    "results/task2/section_search/section_optimized_member_checks.csv": "35209a2f7b2593f2becf64f96a4a8a4a184c7974f5dd5d530dadb9e923578777",
+    "results/task2/section_search/section_optimized_summary.json": "314c9e9085c9153729719f96831d4ae2cc582969d598b64a6b8fdc551362f07b"
+  },
+  "batch_b_section_vector_hash": "df4ec08a38bce4055f1ec556dac83a2d91c9fe1e6928bd9a0435ebb2f024d2b0",
+  "batch_b_result_hash": "87c9f90a837e0898aa7ce8445c88862097aefec672dc638530c9e3a30ac4175d"
+}

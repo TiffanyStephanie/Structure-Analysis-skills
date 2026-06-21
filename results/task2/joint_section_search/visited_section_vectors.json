@@ -1,0 +1,1330 @@
+{
+  "schema_version": 1,
+  "count": 331,
+  "vectors": [
+    {
+      "section_vector_hash": "00a9a943b00ae23730b5a3e32832c803e70f486c603b400e333d3e695a7f2488",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-frame_upper_transverse_outer"
+    },
+    {
+      "section_vector_hash": "01bafb2d860e3fe4c464dce41ac95b759913767f7ed3c9e0fd0a04dc8b28d1e5",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-frame_lower_transverse_central_subdivided"
+    },
+    {
+      "section_vector_hash": "01ff5c56f12e2eb9057ca5140253f101890a753fcc3ec735eb837d585d9250b1",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-frame_vertical_transition"
+    },
+    {
+      "section_vector_hash": "02252c2fdebe571761895615454f76e74b1d5377afa0404e2e0394c1f57accdc",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-frame_lower_chord_end"
+    },
+    {
+      "section_vector_hash": "028f1c0e2f3ccf81ece87b71af5b9bc53284097e817866e6fda7872b18517be0",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-frame_upper_transverse_inner"
+    },
+    {
+      "section_vector_hash": "02914b3b5ccc49ec958246c3c8844080b05d4828559f12650fa17cfb8918b5fc",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-truss_lower_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "05e379835b38dcf83c8b7691a9328497d8e938b596903e9190af9ab9946bf1cb",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-frame_upper_transverse_central_subdivided"
+    },
+    {
+      "section_vector_hash": "06bdbc2dc41829b3fe00f55bd54deae9b07684436d8cacd03a09b23bec0c8925",
+      "first_seen_as": "J001-C1-frame_lower_chord_midspan--frame_web_diagonal_end"
+    },
+    {
+      "section_vector_hash": "06c42fc2a60f8e8e7fce444dee4ea76751a9a20296b35016a69c2f13f74ddbd1",
+      "first_seen_as": "J001-C1-frame_lower_chord_midspan--frame_upper_chord_transition"
+    },
+    {
+      "section_vector_hash": "07dbb678be01bffe570c523e4b444f060f92ec9883782e0efa651aa4129f619e",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-frame_vertical_end"
+    },
+    {
+      "section_vector_hash": "0a9821d4ecf756027ecec0aba9714b4396ba0dfb9d2cf9d766678f1cab151c0b",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-truss_lower_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "0ab983710f14e91f091ccd67cfb88f3e23bcae3b9db0c20dacf90799ac642814",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-frame_upper_chord_transition"
+    },
+    {
+      "section_vector_hash": "0b472f34ae292f925faadae96826ca30b6446ee6edf26df3d5d88f299f70afe8",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-truss_upper_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "0c8cfb902124e7f20a38bf02ca36427bd5de83a095c66d54e799b99b0110bb9f",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-truss_upper_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "0cd48ada575fc43132c89f3ab98ef616bb4445ce901127696a08a7ff982b932a",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-frame_end_diaphragm_short"
+    },
+    {
+      "section_vector_hash": "0ce4e1648eebc7b068ad5633bd9887ec43a75824ac0f7881b7ea3cfb586f8058",
+      "first_seen_as": "J001-C1-frame_lower_chord_midspan--frame_lower_transverse_transition"
+    },
+    {
+      "section_vector_hash": "0e32b1c7b57854bade06d4a220caf1ae6c0934f59814abdfed9580b79494f21b",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-frame_vertical_end"
+    },
+    {
+      "section_vector_hash": "0eb31df8bf5725c230b0f8b1edeb3d3fd74e4e4a34d3633f4433acf91d9ead48",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-truss_lower_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "112730eff6ab2872810c355d9c4095f7b1747b9569bcca3787de8d7d02b0f728",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-frame_vertical_midspan"
+    },
+    {
+      "section_vector_hash": "12fcd3735a7f1146b426d06ac8f2156bdb38374b8b1e9741c89ad3a5f92216c2",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-frame_web_diagonal_end"
+    },
+    {
+      "section_vector_hash": "13114a7ceba16b6b711c632dceb2cbaed4cee197b660b5fd2c0954f69a806dd0",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-frame_vertical_midspan"
+    },
+    {
+      "section_vector_hash": "13f25fd22c7b9d2627f08ccd9dd0ab60d48f29e22df99c0eee27973f2bae0174",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-truss_lower_plan_bracing_end"
+    },
+    {
+      "section_vector_hash": "14be884bbba5c0b969aacde8e9bd8257b5981191647bddcc933f898122301913",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-truss_upper_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "14cd25f159714804236d2dcedca59c9bb178323a31e561ba66bd45e7b7328ddd",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-frame_vertical_transition"
+    },
+    {
+      "section_vector_hash": "153a0bf42c3aa11ed7fd9d96006ac38b7d29df5dac8f7fdad5e7163b1b926aa1",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-frame_upper_chord_transition"
+    },
+    {
+      "section_vector_hash": "1945a65bd8dda4b3d8ea030ea0c0ecddaff994a0cf0d9697a461405ba851cd24",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-frame_lower_chord_midspan"
+    },
+    {
+      "section_vector_hash": "1be41f45a19d7d33540469f68010c47eefe8dfa38a4d030fa71331f86736f9fe",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-frame_end_diaphragm_short"
+    },
+    {
+      "section_vector_hash": "1ca13a0c0d2054d7df0450cee4eb9a6375caf2200457682f6ead57b51f2d838f",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-frame_vertical_transition"
+    },
+    {
+      "section_vector_hash": "1e2125b1c86a7a144cdf40de939a7222120a79d8a3c2a2808ca153ac32632d29",
+      "first_seen_as": "J001-C1-frame_lower_chord_end--frame_upper_chord_transition"
+    },
+    {
+      "section_vector_hash": "1e842203bdb1055730fc3fe6b3a8bd9d07f83a546b619659ee0f0ce1de754477",
+      "first_seen_as": "J001-C1-frame_upper_chord_midspan--truss_upper_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "1f2bdc2340d41fcff126f0c58a4a3185bb529d7c55e944dc60e01744b47ecda6",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-frame_end_diaphragm_long"
+    },
+    {
+      "section_vector_hash": "1f67ef2cfccb281e24283f71f0257e7fbd0c3e98ebd8d7ea448ef58094c89b4b",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-frame_vertical_end"
+    },
+    {
+      "section_vector_hash": "1fafeb6c0ce01037d3926926388ccdf4b096febe945f7c8a844356a5c8775d8b",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-frame_upper_chord_midspan"
+    },
+    {
+      "section_vector_hash": "2073c7f1323aad9fdbc441be91771233bdb9043a104f2fc9166f5c200478edf7",
+      "first_seen_as": "J001-C1-frame_lower_transverse_inner--frame_upper_chord_transition"
+    },
+    {
+      "section_vector_hash": "20bdbca417879caf078be3153b140cb13dcfea49fcd3387e26a1a7a6c644e41a",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-frame_end_diaphragm_short"
+    },
+    {
+      "section_vector_hash": "2289b73b182a65209873a0924e21cbef35ee56f3ab78954bf195f7e92e718c76",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-frame_lower_chord_transition"
+    },
+    {
+      "section_vector_hash": "233a79b173fadc287a8cb32fdc5dbf85c04b9a4cc01d782c13d9bf7739f6cce4",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-frame_lower_transverse_central_subdivided"
+    },
+    {
+      "section_vector_hash": "23732bf14569123823e0e63cb6877473cfa3a2946a7608e870523de41cbbeb9b",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-frame_lower_transverse_end"
+    },
+    {
+      "section_vector_hash": "237672590a3bc9c41065f74a7d3d945c9f7bbf6f5b9e69e7194203c5844c0647",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-frame_vertical_midspan"
+    },
+    {
+      "section_vector_hash": "2472a07806feb90e5316042a659d9151951697924d79b76f07d39fd3fa407245",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-truss_lower_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "25171cc46c8f84e5c80fdadd9ca57581770f52dfadd7e2d8373d90b31c1f6ff8",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-frame_lower_chord_midspan"
+    },
+    {
+      "section_vector_hash": "25d32586ea71f8e7136afd3fe6bdc218ce2e6a8c772078b3d82d1772c35aa31a",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-frame_lower_transverse_inner"
+    },
+    {
+      "section_vector_hash": "26ad4795a6ecd72e2bc03827ab8bd7b90da6199ac4776e75a20580a581cdbd26",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-frame_lower_transverse_end"
+    },
+    {
+      "section_vector_hash": "275491307bfb0e75930aa6ae9f7e33eed294c314b2c7e957bee33464617cd7a9",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-truss_lower_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "276843ea4fe988dbea7f448eb2231b2ca40ea8bd8c90fee5509ecb3bec5281ab",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-frame_upper_chord_midspan"
+    },
+    {
+      "section_vector_hash": "27780972ea88940b54441d8f7caf4df4ebcd58fa5c83059e1128bb2c6d91de16",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-truss_lower_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "289e62a98a70b7e97e672ae3122fee9f4206ad2750b81714ea3676db230b4419",
+      "first_seen_as": "J001-C1-frame_lower_chord_midspan--truss_upper_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "28d67efe2004073ca46537dc9a0a2be3d56a127b14b507a13a05d649f6467e0b",
+      "first_seen_as": "J001-C1-frame_lower_chord_end--frame_web_diagonal_end"
+    },
+    {
+      "section_vector_hash": "292cb9beb5fb8a42d9a9a6c2633076b795fca434d60f57ad3ecc6ac80016e309",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-frame_lower_transverse_end"
+    },
+    {
+      "section_vector_hash": "295deac7a6e19a8b84398fb9fe7b6bb3e88dba019077aec883ab167b32228d89",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-frame_vertical_transition"
+    },
+    {
+      "section_vector_hash": "29ac004ef35ed38103decba498ff2a936f90a39fd1026a69703ca5f50a03ad24",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-frame_lower_transverse_transition"
+    },
+    {
+      "section_vector_hash": "2beb6819e5965b548891a6b60b2414b9f3908d89779272520425a0bb700365be",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-frame_vertical_transition"
+    },
+    {
+      "section_vector_hash": "2dcb656c890c0f21561fb32bd13fe5e73763e918ea6621eb0fb4904c1be2b08e",
+      "first_seen_as": "J001-C1-frame_lower_chord_transition--truss_upper_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "2e8c844277a41e5f54b3df4e986920888a0821fcab4a9791252fd7988c1112a4",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-frame_lower_chord_transition"
+    },
+    {
+      "section_vector_hash": "2f0c96bd49c8edc42c6b355be86f5c6e998ac225b85c78b3890f9d1fbca0eb1e",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-frame_lower_transverse_central_subdivided"
+    },
+    {
+      "section_vector_hash": "2f980c0ccab201e088c5b10568857759a9dd65d1e50056ee40a59d27f8297b22",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-frame_central_vertical_subdivided"
+    },
+    {
+      "section_vector_hash": "2fd041ae4285f449eb8a4accc84c3b52757cb4521ab225776de8d465d4cf4e1b",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-frame_lower_chord_transition"
+    },
+    {
+      "section_vector_hash": "2fde4282965e0eef31c37d49879be376515a2cfc5fc863c0ae80990c1b531e26",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-frame_end_diaphragm_short"
+    },
+    {
+      "section_vector_hash": "302e3725cda927953b46cc905173a366ecb0d434d288e5a5caa3e5d80f3d2e58",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-frame_upper_chord_transition"
+    },
+    {
+      "section_vector_hash": "3234feb55545013cf4d914291ff5678d1294fb853707362ff3d208de5e8468db",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-frame_lower_chord_end"
+    },
+    {
+      "section_vector_hash": "329927399afb312b62157c65d7f1df106cd2c593bdc5f8b594e648e3b2744716",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-truss_lower_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "3629c8a400e701890e594976f2f05b4e2e9f259329853abb0b221c341c46cd6f",
+      "first_seen_as": "J001-C1-frame_lower_chord_midspan--truss_upper_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "369a4adc9f71bd4c2950efb8fafc1530489c1e52ce89eed1c0d817b764f7e1b9",
+      "first_seen_as": "J001-C1-frame_lower_chord_midspan--frame_lower_chord_transition"
+    },
+    {
+      "section_vector_hash": "38ae0414a3394090ea91e2b8da09494160537f967d58395a87985e3eb0b2c0c2",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-frame_web_diagonal_end"
+    },
+    {
+      "section_vector_hash": "38cdcee381a329f7da64d6307d147dc64943fed9262eff9c03048b2f0bbf3e2e",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-frame_web_diagonal_transition"
+    },
+    {
+      "section_vector_hash": "39a2aae121b24627673cccdd6e6764117ae367ecb87ffedc1c83d1f4231e7a2f",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-frame_upper_chord_transition"
+    },
+    {
+      "section_vector_hash": "3a94dd7ed7b32ba44fa6474acb8cb1c9698bbc4315ef7036d2496d613295643d",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-frame_end_diaphragm_long"
+    },
+    {
+      "section_vector_hash": "3afc195005e39ae07806a730007d6fcefd98399c7fcfe731fd5f92844ac25c4c",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-truss_lower_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "3b17a6e85efe1b9b07b42843a0be3f0a50d602f0d642237c22712ed70771da38",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-frame_web_diagonal_midspan"
+    },
+    {
+      "section_vector_hash": "3dbb1939883c6a41c794053f7aa03e8610cd88998ce55bd1b0fd9162a2a50c32",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-frame_web_diagonal_end"
+    },
+    {
+      "section_vector_hash": "3dbf7cbc9771f421934bc018cf17dca6a3ae7c2fbcaa0b32c6f744fe512429bc",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-frame_lower_transverse_inner"
+    },
+    {
+      "section_vector_hash": "3fa7497787ef816d57f59aae589d92a7cf0044a0bb83143b2f1697bdc8642cdb",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-truss_upper_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "405e0c53ea37967a6422260a5a28df054b1e71f056cc6d8d3e192f24801d4118",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-frame_vertical_midspan"
+    },
+    {
+      "section_vector_hash": "412d6fcdf13a1c51d9bf47e0890baca4290c5cf22ac3900f027076d87295635f",
+      "first_seen_as": "J001-C1-frame_upper_chord_transition--truss_upper_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "41a567d03034b049c49ab0e6487029adee14e309ec126ee5634d2d8b509bf19b",
+      "first_seen_as": "J001-C1-frame_lower_transverse_transition--frame_upper_chord_transition"
+    },
+    {
+      "section_vector_hash": "41be9e2acfdb8205ae5ec9d670c9a4065a3cec94a5852f6c3f6aa871925ab86f",
+      "first_seen_as": "J001-C1-frame_lower_transverse_inner--frame_web_diagonal_end"
+    },
+    {
+      "section_vector_hash": "41df00b79a11d51d72b001016c2c88a4f4fba66fa2b2bfd9fa016c867099f479",
+      "first_seen_as": "J001-C1-frame_lower_transverse_transition--frame_web_diagonal_transition"
+    },
+    {
+      "section_vector_hash": "423eb4a039e7f6469b5e5f9d5299a317b558ae4e38f027610cacfaefc4f2e648",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-frame_central_vertical_subdivided"
+    },
+    {
+      "section_vector_hash": "462749bb819b4c7a429ab130f6737c819aa688a689cf871eed5162acaa2bdcc4",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-truss_upper_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "47fae1b32613490c47889a0ad68eaf1ef75707190ed1e74fcad0951ee9fc2e11",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-frame_lower_transverse_end"
+    },
+    {
+      "section_vector_hash": "48bab277b18b61e9498b4554c6396c15f931ec0562b4fb803dfe79de9814d0ca",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-frame_lower_chord_midspan"
+    },
+    {
+      "section_vector_hash": "491e95b0e13869b5bc60632eaf07b64982cd9e8805523ab632f8439cb81dea5a",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-frame_lower_transverse_end"
+    },
+    {
+      "section_vector_hash": "493ba72f4d715dbf91fd8f03f6ff3a4a329da8e8761b41c9854f362757bcc515",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-frame_central_vertical_subdivided"
+    },
+    {
+      "section_vector_hash": "498b120a69d1a23c0abbec0cf6eb3f8012a143ede0e34cecb070b3627b8c78cc",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-frame_upper_transverse_inner"
+    },
+    {
+      "section_vector_hash": "49aa3ec7c88a756cb581c7ae0c7057b76efc5f8c77131ae73e36c6336ee9b341",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-frame_upper_chord_midspan"
+    },
+    {
+      "section_vector_hash": "4a97dc226e538537e4d8b1337781eb3c2b3413f4eda7701481d808a934830ff2",
+      "first_seen_as": "J001-C1-frame_lower_chord_midspan--frame_lower_transverse_inner"
+    },
+    {
+      "section_vector_hash": "4b18a7c1e726d6ee2f73f5cd10be0a55b71bb1ed47e6e138ff93cd0b18d53863",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-frame_lower_chord_transition"
+    },
+    {
+      "section_vector_hash": "4b35d34f71f6bf133188b78fb8076a1369880b1c99d731e69f19e27c7bda3fb8",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-frame_web_diagonal_end"
+    },
+    {
+      "section_vector_hash": "4b37dfe888972c0183773a3208df93d6fee325afa58767b8d758389a0e26b7f7",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-frame_upper_transverse_central_subdivided"
+    },
+    {
+      "section_vector_hash": "4bb6558ae2cb6b4022beba1df1bd76549b9b08eeff671d0dc922155dd3bd7bd8",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-truss_lower_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "4c1d2d4f9d85f8bf556a269f49386e43a749fa5023a4b567d341b31cd9fd8312",
+      "first_seen_as": "J001-C1-frame_web_diagonal_end--truss_upper_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "4d49da82d2409dd958b5a8d224b55238655740ce32e6e2bfe28718ac17d54403",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-frame_web_diagonal_transition"
+    },
+    {
+      "section_vector_hash": "4f5a93419d23cc20061e923efb83b2276b49f12d9386398ec80fca334849bd1d",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-frame_lower_transverse_inner"
+    },
+    {
+      "section_vector_hash": "4f89feb09e841e393ba01123f6a010d1b0e80d6b4f82c8938cd973264e06d65e",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-truss_lower_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "512dcc62e0f407ee0c22d9cbb49437cfc32ab2f4ba38ed023b366d5fc95532a4",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-frame_vertical_transition"
+    },
+    {
+      "section_vector_hash": "514ae9b3fb7424ea8148384367c74c1dd259de93e536cb93ee9ccdcfbfa8aebc",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-frame_lower_chord_transition"
+    },
+    {
+      "section_vector_hash": "535b6c2f0dc0bbfc9fffcd58a09fe58c37fb9ee975add356248c1dffe015a769",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-frame_web_diagonal_transition"
+    },
+    {
+      "section_vector_hash": "55ccdadb502039114a3863d769d7a783788ccf0a4acc8001b34d34427f2d025e",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-frame_lower_transverse_central_subdivided"
+    },
+    {
+      "section_vector_hash": "587008f87007059a73cdbefa671fe40dc60d90971c45712708048e6444ff5019",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-frame_end_diaphragm_short"
+    },
+    {
+      "section_vector_hash": "58aa2d872e9e6269d48e59ba9fb92223859358b669395a6aba22a6d4806a8cc5",
+      "first_seen_as": "J001-C1-frame_lower_chord_midspan--frame_web_diagonal_transition"
+    },
+    {
+      "section_vector_hash": "58eeb6c544a585251f9a52da5d0cf433be81ada8d0df980bb0a9e2dd0d5d35fd",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-truss_upper_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "59067dc6185def218518f9829af19e8d43e152c2eac67704ff063f6e36a75e91",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-frame_upper_transverse_inner"
+    },
+    {
+      "section_vector_hash": "59c47e181378fece354645e3efe18f3d6190cbc038889706153fe5afb1412603",
+      "first_seen_as": "J001-C1-frame_lower_chord_end--frame_lower_transverse_transition"
+    },
+    {
+      "section_vector_hash": "5a18b40743e36de7857259187cbdad50d3fcff2de8a41015d3c572fad5ecab85",
+      "first_seen_as": "J001-C1-frame_web_diagonal_transition--truss_upper_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "5b691e59664b43bae2ef3a1215a5c926c7e08fa853c4b7f0419da23f4e46cba6",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-frame_upper_chord_midspan"
+    },
+    {
+      "section_vector_hash": "5c0ccff73a54b6cf683df053defd056c0d2392bd66aed373abd56d69619b470f",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-frame_central_vertical_subdivided"
+    },
+    {
+      "section_vector_hash": "5cf908e04273a02bb2d48b0d295c4c580cc6bf2df6c1cf3032a628752129b847",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-frame_upper_transverse_inner"
+    },
+    {
+      "section_vector_hash": "5de8d9d9ef4b1eb50aa5a3c46bc826fee09e2c97ba2544d8046b1152faae6db8",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-frame_end_diaphragm_long"
+    },
+    {
+      "section_vector_hash": "5dfaead55b6588dab8eda5f65ad0197481dea15d6be3ea7f7e1a706a373bc98c",
+      "first_seen_as": "J001-C1-frame_lower_transverse_inner--frame_web_diagonal_transition"
+    },
+    {
+      "section_vector_hash": "5eac0cd5c61bc844edce0f19f1cc1ea220c5bc4dbbbb184590165b5eaa9dbe7e",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-frame_lower_transverse_inner"
+    },
+    {
+      "section_vector_hash": "5ed4e6a072e1b26853314319cd359608dc86b634724072467c876dfbd84c0623",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-frame_central_vertical_subdivided"
+    },
+    {
+      "section_vector_hash": "5f198c6da1715e51b7e0477914450ef27d1036120be7e7faa2f9cc65e12522e2",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-truss_lower_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "6009bf20bb49511fafc326c4da563bb685513ffc2e475227e25437f2610a634a",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-frame_upper_transverse_central_subdivided"
+    },
+    {
+      "section_vector_hash": "60f657b5e278b6da512ee9b1421071b6cdf8341654c49bf1f9718db7b4d4adac",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-frame_upper_transverse_central_subdivided"
+    },
+    {
+      "section_vector_hash": "6181775117a04e99ce7c37f1e5f631ed7972b4280fe74eb807db45c66ee3f757",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-truss_lower_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "62a5b53b3e77ca85b5f55bf83c7d3b65015dd8a1f0265394553247f5f45df1f6",
+      "first_seen_as": "J001-C1-frame_lower_chord_end--frame_lower_transverse_inner"
+    },
+    {
+      "section_vector_hash": "6381e87c69f8585ff34b349b4c02dcd7a064408946018156e180f4b79060817d",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-frame_vertical_midspan"
+    },
+    {
+      "section_vector_hash": "642b95b2a73319da420b81370031e38545bb6b986554351b2278de4e05587fd7",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-frame_web_diagonal_transition"
+    },
+    {
+      "section_vector_hash": "651399c5181c2299ba639fa8e6c7b475e95241eddfe1180c9e60cfdde2e21b43",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-frame_end_diaphragm_long"
+    },
+    {
+      "section_vector_hash": "654ae06cd979820b24bc9da28072786406f72ab3af2ccb01900d96c71a41c573",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-frame_web_diagonal_midspan"
+    },
+    {
+      "section_vector_hash": "6579484335634b1afe5f478f3249d469a4b37e92de4ecfd699c9d9897ad011a0",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-frame_web_diagonal_end"
+    },
+    {
+      "section_vector_hash": "65aa88acfba55dad944ec0c5158269c2e4803c59d3ca8b85e7d1684d491f6a58",
+      "first_seen_as": "J001-C1-frame_lower_chord_transition--frame_upper_chord_transition"
+    },
+    {
+      "section_vector_hash": "65b1e84ea0dfe847e1b85d2978c56cc5188bf8c824e340ce008ff21049672417",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-frame_vertical_midspan"
+    },
+    {
+      "section_vector_hash": "661b29fdd2714c69df32f305988d9a0a6a11e8d41c084bad8d4324cda64ca734",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-frame_lower_transverse_transition"
+    },
+    {
+      "section_vector_hash": "66756b6b8654051a5911432522be85c0144621c2fd6f2e4aa0dc017692c268e8",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-frame_end_diaphragm_long"
+    },
+    {
+      "section_vector_hash": "671fc25c1b53b5cd125a1fba68a4cf6c07509bfb0d34eb7375cf94d117fe0a2f",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-frame_central_vertical_subdivided"
+    },
+    {
+      "section_vector_hash": "676029afd90a797c08df34d430bd807d9085834e0a2656818ec65f0e04b6c69d",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-frame_end_diaphragm_short"
+    },
+    {
+      "section_vector_hash": "677e8892c4668e545f756e33f50069d9ee9df8b877940a37e7614646dca64c8f",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-frame_upper_transverse_outer"
+    },
+    {
+      "section_vector_hash": "6787ba9379037b24685b5603491e52ead52ee2291476ade4764c8c94e43f3998",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-frame_vertical_transition"
+    },
+    {
+      "section_vector_hash": "68ebcacc9409af6882c34eecd1757727a0467d5a64ea6dfa05c1922292aa38c4",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-frame_lower_chord_transition"
+    },
+    {
+      "section_vector_hash": "698fdda35e4b0fdf84207634101026986d9b106d44cbf8bc75edb26af38571f1",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-frame_upper_transverse_outer"
+    },
+    {
+      "section_vector_hash": "6a135a63980cb965024b4521650597dcedafde134f3f56f1ca64782d9a323675",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-frame_upper_transverse_central_subdivided"
+    },
+    {
+      "section_vector_hash": "6ca35bc90c9c7e4d23c96716f24b7daa6fd8f8c3773c2ef41fac59303a545e96",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-frame_end_diaphragm_long"
+    },
+    {
+      "section_vector_hash": "6de1748162b0f7ed51c3fb7c53dd4cb2b16cda2771a4fc8c1ea9413a238a53d9",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-frame_vertical_end"
+    },
+    {
+      "section_vector_hash": "6e7577d235903aacfc2b4cd5b07980ca92659a1629ed267a1e9aed8f47e66ff8",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-frame_end_diaphragm_long"
+    },
+    {
+      "section_vector_hash": "6f48b46895307eebb43488c917d0a557778910be7a36913b76eaf76cd4dc3c4c",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-frame_end_diaphragm_short"
+    },
+    {
+      "section_vector_hash": "6f64c0477f857914a25e794b342ac7c9f349ce6d76dffdf7ea67f4f70e4b2bf6",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-truss_lower_plan_bracing_end"
+    },
+    {
+      "section_vector_hash": "6fbd1021460d58a561314f74aa227e2278c435303c59937bc6d8dfb74621e757",
+      "first_seen_as": "J001-C1-frame_upper_chord_transition--frame_web_diagonal_transition"
+    },
+    {
+      "section_vector_hash": "6fe3480ae17fce64d98ca19897722419d8a06207372ccb3dbfb0cdd53affe135",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-frame_lower_transverse_inner"
+    },
+    {
+      "section_vector_hash": "70764be4b4f7a78319c2ec4547b7c26b3ecdb6e40328e1fd951a59ab56e2f15b",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-frame_lower_transverse_end"
+    },
+    {
+      "section_vector_hash": "708947098afde21554fbc4581066df7157197250e2528d23bbb1eab3d07decca",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-truss_lower_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "711adaa6520e1e832d2b82d0187e1c2008640acff22a7f79131b65ce3ac60734",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-frame_upper_transverse_central_subdivided"
+    },
+    {
+      "section_vector_hash": "720c9d964ef8239af82583de79b65ad5661382e3546621a4af652311a90c4311",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-frame_lower_chord_transition"
+    },
+    {
+      "section_vector_hash": "724c8a5a266511231cc00e622d8dcc60111d856fe97282366a33e219aa6dfdb8",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-frame_lower_chord_transition"
+    },
+    {
+      "section_vector_hash": "730b151332e6ced4aa600061150e15482ef5b4b9d04465bde07a8716a05c7faa",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-frame_lower_chord_midspan"
+    },
+    {
+      "section_vector_hash": "745db11f446439e0ce1ee50d360d2f075e703431351669fad5d2331fbae9fca1",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-frame_lower_transverse_transition"
+    },
+    {
+      "section_vector_hash": "7497ea68acf9b1ada89a01c7e6cbc72d9e978ee1bf47cd171914d488f44b0afd",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-truss_lower_plan_bracing_end"
+    },
+    {
+      "section_vector_hash": "750957ed42a6ec3623c1fa52165d36e9860737e914c39291c488c2538b47a828",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-frame_vertical_end"
+    },
+    {
+      "section_vector_hash": "75ef8c43e6a95abcf25962770cbefc4c97f1df83cd49be48566c3cfe51a3a83e",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-frame_upper_chord_midspan"
+    },
+    {
+      "section_vector_hash": "77ba3dc166d23adda70f5304f8ea203ffdd0a287bb5cda980b05c555676dddbf",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-truss_lower_plan_bracing_end"
+    },
+    {
+      "section_vector_hash": "79bc7199736c6043594ac62d5ac0d67b2fa89c532067e3c41e57c51704bc644e",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-frame_end_diaphragm_short"
+    },
+    {
+      "section_vector_hash": "79e98ce7f8f3f6e32ccb56449a87ddd184283ca9ac501de1fa00d89ae1813fa1",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-truss_lower_plan_bracing_end"
+    },
+    {
+      "section_vector_hash": "7af76cb273c2c851a583e50716b418690d316177d893a24782a93589c593d15b",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-frame_vertical_end"
+    },
+    {
+      "section_vector_hash": "7c1efd468e209d5a0022a629577b0530949d3e2dccdfb84a68151df775ec52e5",
+      "first_seen_as": "J001-C1-frame_lower_chord_midspan--frame_upper_chord_midspan"
+    },
+    {
+      "section_vector_hash": "7c61d022fe7599cd70157557232fd82d1658ad8a3b47ff2e3c88e437d0c2463a",
+      "first_seen_as": "J001-C1-frame_lower_chord_transition--frame_lower_transverse_inner"
+    },
+    {
+      "section_vector_hash": "7da4a4658679d9e7bed42f55a97773c8af69367c7bf761f8aaf93551083897db",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-frame_central_vertical_subdivided"
+    },
+    {
+      "section_vector_hash": "7f3804096972e385af6380dbb07df283bfddfeedd084535ed178f44ea24b4fc5",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-frame_web_diagonal_end"
+    },
+    {
+      "section_vector_hash": "806ae0adb501fae6a9370117d3292ecc630399210e99184849d4bd9878651105",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-frame_end_diaphragm_short"
+    },
+    {
+      "section_vector_hash": "80b086507c86787a779259bf4e9d3837fb50b7bed9daa5ef010e7284fd96411c",
+      "first_seen_as": "J001-C1-frame_lower_chord_transition--truss_upper_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "81ca533dd02060d5f6eb552ce0434a4a19b0b87ba71a4e509669489e80b20db0",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-frame_upper_chord_midspan"
+    },
+    {
+      "section_vector_hash": "81e6d818aeb05887ea1fa6eaedad19140093de1846e7642b3e163779f3e5f56b",
+      "first_seen_as": "J001-C1-frame_lower_transverse_inner--frame_lower_transverse_transition"
+    },
+    {
+      "section_vector_hash": "82e687c4fa77482222775a85dde114fc412041a8ac1e8ae21f6aade8014508dd",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-frame_lower_transverse_end"
+    },
+    {
+      "section_vector_hash": "837f3e8f6a9544b70cda37db6f66f38520525ea4bbdcdf13c2c049bca8b75451",
+      "first_seen_as": "J001-C1-frame_lower_transverse_transition--frame_web_diagonal_end"
+    },
+    {
+      "section_vector_hash": "843d95acf71c7ee3dedcffb00c5bf4eaeccdadd1a648ca72f00988792828b1d7",
+      "first_seen_as": "J001-C1-frame_lower_transverse_transition--frame_upper_chord_midspan"
+    },
+    {
+      "section_vector_hash": "85022a83904e8b1b8fea1909fd11ddd493d0b37b15cb9325bc4f63e6b8e40040",
+      "first_seen_as": "J001-C1-frame_web_diagonal_transition--truss_upper_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "855c7c7e36e587a5ec408030a3fd35990c7c4d0f2beaf952f64806a21708c7c9",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-frame_central_vertical_subdivided"
+    },
+    {
+      "section_vector_hash": "85c51f17ac828696170f4a36602d792c8e150ba1fd81bf9f90d993c175cc82c1",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-frame_upper_chord_midspan"
+    },
+    {
+      "section_vector_hash": "8640a20337557769f0af0f39a47b085e997ffa14f9b3532b802c030a15910809",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-frame_lower_chord_midspan"
+    },
+    {
+      "section_vector_hash": "8883f02628650c2af4fc7208c9b0147e42bf1b8aa4f7380e6271eb886cf3e423",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-frame_end_diaphragm_long"
+    },
+    {
+      "section_vector_hash": "8896c800990bf5b999cc26a2734c84b9906abc31f4e5dde29d5ecfbb1469ea9c",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-frame_lower_transverse_transition"
+    },
+    {
+      "section_vector_hash": "88bb1bc7951af98c26c18b751688da34b63f2ed54b9e000882bc69da59909adf",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-frame_lower_transverse_central_subdivided"
+    },
+    {
+      "section_vector_hash": "88e610cd5c5eed264e9a4d12b1e0ff67033a8dc14a6704dbad77e47cd88d7c9c",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-frame_upper_chord_transition"
+    },
+    {
+      "section_vector_hash": "8a21103ce29c6a20c5a39e6cbea6473372fe09ea0fd2664aa4354afe520bbd17",
+      "first_seen_as": "J001-C1-frame_lower_chord_end--frame_upper_chord_midspan"
+    },
+    {
+      "section_vector_hash": "8adcb25fd24b766ce1e3b92eda3a5cbf2bd4b2a0ec3a3bf397a5ec94ec1b7bfd",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-truss_lower_plan_bracing_end"
+    },
+    {
+      "section_vector_hash": "8b1d0bb96a409abd65effb814cb3a0b9eaa257973b80d8b6dd66cf3f2958d064",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-truss_upper_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "8b973299364b5297de4adce66858dcf48be83a811a90c69938643dae84cf5be4",
+      "first_seen_as": "J001-C1-frame_upper_chord_midspan--truss_upper_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "8ba9f21c839a340b0bc4644f2e3f680ada83bb514079beabbc1f8c30a9fc8143",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-frame_upper_transverse_inner"
+    },
+    {
+      "section_vector_hash": "8be52743c8dcfe3e758ca6ed6a0093c586f3854af0f66380338fafe397fc4fcb",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-frame_vertical_transition"
+    },
+    {
+      "section_vector_hash": "8c87ab545c81eff7ad06487e1546a3b3f001ec70c5d93663ba19b4fa73648933",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-frame_lower_chord_end"
+    },
+    {
+      "section_vector_hash": "8e1fd18d37484935cebfd26213f075aa129bdb29d83b7c295dd4715611c49d05",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-truss_upper_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "8eaafbbb2a344a5b0803c58997a4249f62d962bfe65300e74e14fba8d0eb9369",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-frame_upper_chord_midspan"
+    },
+    {
+      "section_vector_hash": "8ecb464dd6e5b7368e3efcfa7c757d1dd4ca8b5534df491c68fb7dbd008c9df6",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-frame_web_diagonal_transition"
+    },
+    {
+      "section_vector_hash": "91a5764a7393f51fa07461a898036431db867a9219c0fb22fa05f9278ff1eb6b",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-frame_end_diaphragm_short"
+    },
+    {
+      "section_vector_hash": "92884a5842d3900aa2e552db0f7ed4d32d0ea13ddec66be5a8701b67417bffa8",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-frame_lower_transverse_inner"
+    },
+    {
+      "section_vector_hash": "935a563a45a9c9d2127d8d0980484e15e7319be5508c737b141e25697c878ddd",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-frame_web_diagonal_midspan"
+    },
+    {
+      "section_vector_hash": "93ad025c95ca084eadf6e9a9764892604a48b285e0be59bc7c8105f882c5bfec",
+      "first_seen_as": "J001-C1-frame_upper_chord_transition--truss_upper_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "941dc5d340361ef78365e45b6a1b16727044f0ad3748e8c8a8ab1d98cdb399ad",
+      "first_seen_as": "J001-C1-frame_lower_chord_transition--frame_upper_chord_midspan"
+    },
+    {
+      "section_vector_hash": "9521bbf5799aa404ee33fcdc960247828014571c3e0990100bbf24133f46d736",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-frame_web_diagonal_transition"
+    },
+    {
+      "section_vector_hash": "968f6d50c94b9de91b8831b71894cc12c14adc9448979facbfbe4d45958daab3",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-truss_lower_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "96ea44beb6f01cad61e5f4b402480804bf743ca058eb0ee87c4cd1522e683e2b",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-frame_lower_chord_midspan"
+    },
+    {
+      "section_vector_hash": "970fe432f1ae0fedb5756f70d266adb4bf70aaf9db3cbe7c6ee8fb27e7337cb4",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-truss_upper_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "9810aec501b96cb4af77e0b732748a9190fd09c149fe51dd35bdbd45a8cc40e4",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-frame_web_diagonal_transition"
+    },
+    {
+      "section_vector_hash": "988aa4d343b48b7ed1013096e82ace95cebd97f13b0a774cbb8797c923b65b76",
+      "first_seen_as": "J001-C1-truss_upper_plan_bracing_midspan--truss_upper_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "98ba98e0761cb6dabd400905c64e63cdb9bc7c9faf4e7faaf7ef91904a689203",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-frame_upper_transverse_outer"
+    },
+    {
+      "section_vector_hash": "98d32c1c392d47e7c580ec88a0839fa583fc353747e441c004e3501ebd329101",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-frame_upper_transverse_outer"
+    },
+    {
+      "section_vector_hash": "99354cf08dea3450997ce27590a15557c3cf9da387ef3b0ba17bcded52285abf",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-frame_lower_chord_midspan"
+    },
+    {
+      "section_vector_hash": "9a63b0705888dc4f19e0f65b59cfd61abb4b3e0c7cea60f2e0facc67e5fcc237",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-frame_vertical_transition"
+    },
+    {
+      "section_vector_hash": "9ae9a82ef425ca5020f64c5be8f1ae072801a0cab8062e9bd9593edac4f7c397",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-frame_lower_transverse_inner"
+    },
+    {
+      "section_vector_hash": "9d4914ffe3613ff2809cd1b22a4979c4ad7856b4cb59b4fc6b41c5bd3caec595",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-frame_upper_chord_transition"
+    },
+    {
+      "section_vector_hash": "9dd48fd39835155c2b1e8ed7db5e866df8474fdbd2b116dee76533fb396413d7",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-frame_lower_chord_end"
+    },
+    {
+      "section_vector_hash": "9fbb71d5c5c7c30b2d111bdf3ba1a65ab049ba3191bf5536806dcede6e97dec6",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-frame_lower_transverse_end"
+    },
+    {
+      "section_vector_hash": "a01eb683649ec8446f4011fefadae26c918ee9d8872888e72d69d48309c1b8e7",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-frame_vertical_midspan"
+    },
+    {
+      "section_vector_hash": "a0335dd0e5e1591b1db11cadfa2abb31400fab4706dc7b01dac9c9c36d84bca0",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-truss_lower_plan_bracing_end"
+    },
+    {
+      "section_vector_hash": "a054c2862cc56440397787d605ffff74068819512af72b7f3da9fba6ff9f11e6",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-frame_web_diagonal_midspan"
+    },
+    {
+      "section_vector_hash": "a0f8d0f50762cf94d3ec1764348517307c4c66558a7362022c3a3864b1001ae0",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-frame_lower_transverse_end"
+    },
+    {
+      "section_vector_hash": "a1b1521169024178a3922f7535d54cff85907b41e3b047f651bd93585ea77f1b",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-frame_lower_chord_end"
+    },
+    {
+      "section_vector_hash": "a1c5758aead66a158a63f9499167c10efe7436c0cd6ab419457142d34f787035",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-frame_lower_transverse_central_subdivided"
+    },
+    {
+      "section_vector_hash": "a28f19e20bfbf7ddb648fdf417d4fa0ae227aa4007687cb7ab558381b85ee9c4",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-frame_lower_transverse_transition"
+    },
+    {
+      "section_vector_hash": "a3231b202c2633a3d2c943f97b33d3f63e1732832ca023d0af75883759eca7e9",
+      "first_seen_as": "J001-C1-frame_web_diagonal_end--frame_web_diagonal_transition"
+    },
+    {
+      "section_vector_hash": "a37ab55a09a674ab114d418e6cae7b6617474a7d15772c42b281d659f5593f83",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-truss_lower_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "a38c92edb8c53ad85518e2bc0e3534f7a17ee5e69de54cd696cc2ab00b67fad2",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-frame_vertical_end"
+    },
+    {
+      "section_vector_hash": "a5ad6bf42d9388ba9ac11f7567f4a9d00b54422b21873628991e55bc2d608714",
+      "first_seen_as": "J001-C1-frame_lower_chord_end--frame_lower_chord_midspan"
+    },
+    {
+      "section_vector_hash": "a85cabaa96db22c916eb9e768a57b68b46cb5f474c313855dec1c55248ca6c0f",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-truss_lower_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "a95fbd9c1de343b29d63b6cf3f3db4cfe203caa7122285755ef6d05238de19bd",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-truss_lower_plan_bracing_end"
+    },
+    {
+      "section_vector_hash": "aa6293d607a93af1c7e3f605af8ff3e808b0e6170e69b5d7020070d57655a77e",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-truss_lower_plan_bracing_end"
+    },
+    {
+      "section_vector_hash": "ab3f69f5c69280742c932cd17cbb3b686cb1924fca6ae4d9f1087f8e167cbfbb",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-frame_lower_transverse_transition"
+    },
+    {
+      "section_vector_hash": "ab935f7c3c59c69d53e3ceffb32d0fbc1c18136a2b5860724368aee33036e2b2",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-frame_lower_chord_midspan"
+    },
+    {
+      "section_vector_hash": "abbf45a22b58b0a9848aa3cdce6ada18aaa2472df7ca306f3ddad7991809d6ca",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-frame_web_diagonal_midspan"
+    },
+    {
+      "section_vector_hash": "ac816231491e4ad5ed4fcc89c2236ffca7bdb9f336daf614218ced464ae812eb",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-truss_lower_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "ac818224e4f2fb76b83bcce7dadb843ab12b46dceadaf3836be9e1bce9fc2a36",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-truss_lower_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "acad2cf15d9519b03e965db7724c3bd8fd0f4f95be051b09374acb2f52496736",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-frame_vertical_midspan"
+    },
+    {
+      "section_vector_hash": "ad616b56a9af9afb684ca181dd625c448fd6da679e4b7880b881642d3cf8256a",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-frame_vertical_end"
+    },
+    {
+      "section_vector_hash": "ae58d04b8b2a149c5dd93f6ea882244f1850c30a683cabc118e20492e947e025",
+      "first_seen_as": "J001-C1-frame_lower_chord_end--frame_web_diagonal_transition"
+    },
+    {
+      "section_vector_hash": "b0689961ee95e0a81304f2f6e143ebd6dece6edf8672cfc6fd8e91cb07428673",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-frame_upper_transverse_outer"
+    },
+    {
+      "section_vector_hash": "b082b642586f110b5d7f41c61da22d7df64248264b6e0fcada02037e60b6d93d",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-frame_upper_chord_transition"
+    },
+    {
+      "section_vector_hash": "b0b317d2f342344d435e7e468b194bafba348443e77857e9c62d37a30c7f085b",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-frame_end_diaphragm_long"
+    },
+    {
+      "section_vector_hash": "b355fa7eae36f7c8afe8af2ed54210a796e06a26d0297a8093a93551679eec70",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-frame_upper_transverse_inner"
+    },
+    {
+      "section_vector_hash": "b534166e5c54b521266ead214faa2e5f5df5687eaae08103ebee4a7ce8e1a60d",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-frame_central_vertical_subdivided"
+    },
+    {
+      "section_vector_hash": "b549e9c958a32c0d2906b4ee53fc46b2990924a0f3a6823a0aa883f8a76e8ab5",
+      "first_seen_as": "J001-C1-frame_lower_chord_transition--frame_lower_transverse_transition"
+    },
+    {
+      "section_vector_hash": "b57ac27c935a93fe615d621442d66deba616769a9fdd1fcee7cfd937c05f7fa0",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-truss_upper_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "b6457ef141f8a21ee26b001cea58e5448e4f8409c38cd91adfa484152f00cc13",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-frame_central_vertical_subdivided"
+    },
+    {
+      "section_vector_hash": "b6646aa77ffcf7b6a0a949f1858b97c4dd74b2bc14138641da7940cf6fa27c1c",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-frame_lower_transverse_transition"
+    },
+    {
+      "section_vector_hash": "b7433a2d165fb8436e1e10f1445bf5bfda78202de12d344309cec9c6798a9c3c",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-frame_end_diaphragm_long"
+    },
+    {
+      "section_vector_hash": "b84fea4bfe02e228b23ff5a5da32d97c2d861e3c623b5987fc5737e1ffc3ee62",
+      "first_seen_as": "J001-C1-frame_lower_chord_end--frame_lower_chord_transition"
+    },
+    {
+      "section_vector_hash": "b9a1fd09c5a4dd2613fa456d4086b3109106d4e56228a9d605976c68d35a53e8",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-frame_web_diagonal_end"
+    },
+    {
+      "section_vector_hash": "b9d4209879ee8276652d87a2ebd60cc40873fa9ad530d99925fbfedf4648a18d",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-truss_lower_plan_bracing_end"
+    },
+    {
+      "section_vector_hash": "b9dbaffe663e3f0d834c34b3ac2dbc06096639808227dc8a6fd2e4c9acdaca0e",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-frame_web_diagonal_transition"
+    },
+    {
+      "section_vector_hash": "ba80d4f2238db4f881734a2a7937dbf07b688792e74787ff8dcf9c0bd863f153",
+      "first_seen_as": "J001-C1-frame_lower_transverse_inner--frame_upper_chord_midspan"
+    },
+    {
+      "section_vector_hash": "bace33ace46759b48f9ed4d3768503d0ab12f98ec50b7165a278b5e38adc3346",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-truss_lower_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "bb188b6dbfa2c2716337c1c2f74126f09e73acb08db51f35b6adef1fa004264d",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-frame_vertical_end"
+    },
+    {
+      "section_vector_hash": "bc4e37baf7ea2e25586060b23ee335667cc37ff5d9c9230c29cfb38b8454ad52",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-frame_lower_transverse_transition"
+    },
+    {
+      "section_vector_hash": "beafbb1d53390caa30ab8d8949bb3ca7f06c773eb140210990e24d7e77d5b166",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-frame_lower_transverse_central_subdivided"
+    },
+    {
+      "section_vector_hash": "bf4e4b9dd3552835860bc30e13ed92f2f06841c41a1fc4791cf16aa191cb565a",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-frame_lower_transverse_transition"
+    },
+    {
+      "section_vector_hash": "c0457e8165c4884339f00504105cb221f3b85de7c36b5f2286a7bf42ba93fd02",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-frame_upper_chord_transition"
+    },
+    {
+      "section_vector_hash": "c0db4350b39b94fa18388f87be3e6ee91c82bc3986bafec61bf2469ccfd70a55",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-frame_web_diagonal_midspan"
+    },
+    {
+      "section_vector_hash": "c19aa0e2e3240809dbe1e1407b043c39dfc02877811f361f30bb999fbd1584c7",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-frame_lower_transverse_inner"
+    },
+    {
+      "section_vector_hash": "c2abac40a721ecdf7b89bc76320ad76ac3922e0634e5e8c0dc2d57e401065334",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-frame_upper_chord_transition"
+    },
+    {
+      "section_vector_hash": "c2b97b80ede8696642943bbe36b0dc708ec28acd13fe33b3e94aef4a33aa32f6",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-frame_web_diagonal_end"
+    },
+    {
+      "section_vector_hash": "c4098ade7c409224d30502571d617b8a8f802355b4f663b85fa740c5e600cf79",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-frame_web_diagonal_midspan"
+    },
+    {
+      "section_vector_hash": "c51907f8411def698896550bb80df3bbccfff817683d81f6b4579722ae9c57d4",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-frame_upper_transverse_outer"
+    },
+    {
+      "section_vector_hash": "c541fefab4b9f6bcff9f4d1d3df9cc5714e717b21f8e4b7e0f53db591473e0c8",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-truss_lower_plan_bracing_end"
+    },
+    {
+      "section_vector_hash": "c779b9b1585e12fd1c9d50d0545f20f7efd7c153e3665af261a14d93dda3b876",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-truss_upper_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "c8aba163f93d874cadf5a677d8a487bc53f006199ef1b01ab90b624e62be5040",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-frame_vertical_midspan"
+    },
+    {
+      "section_vector_hash": "c91b6119d581886efb904f1fdabcdc8c38142b78cf024fa52dbf6a242fb8cdcf",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-frame_upper_transverse_outer"
+    },
+    {
+      "section_vector_hash": "ca0f64def160aff817f63a22d8bf278e8b9d16082bd79a199c3e5638c30346b0",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-frame_upper_chord_transition"
+    },
+    {
+      "section_vector_hash": "cb5f9e154b50234980c75ed06e919812779e9efdfbeacd1fb981835cc6ef1f9a",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-truss_upper_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "ccb0eed048361c4e444313751a3e66aafb70d2de3b5de88cd3d108a00abfe864",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-frame_lower_chord_end"
+    },
+    {
+      "section_vector_hash": "ccc7e50927089c7635e6542e1c9366b19f8c31f049434c4a36799b7498b47174",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-frame_lower_transverse_central_subdivided"
+    },
+    {
+      "section_vector_hash": "ccfcd7266ef4e4fe1ad5d13c2d764659caef4169579706b4b872b67356df5c68",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-frame_lower_chord_transition"
+    },
+    {
+      "section_vector_hash": "ce986c7bb8620daf6feb2a15bbee791898469b934908c77a819f9ce31e9684d1",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-frame_upper_transverse_inner"
+    },
+    {
+      "section_vector_hash": "cfcb2959b14acce6a93e2e21bdbf64fb035b432eb4c1ca0f4f345d51899b8385",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-frame_lower_chord_midspan"
+    },
+    {
+      "section_vector_hash": "cfef0abb1e4a019621662b2333094f90b5e6131f75b8ec993d42c21f3cf1376c",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-truss_upper_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "d027a24ce2a324b22005b0294c96fd9e0eae266b82b591e20183a81c061161b9",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-frame_web_diagonal_transition"
+    },
+    {
+      "section_vector_hash": "d0602ee77dc1f1a0990988f976c58414744cd4aa945cbd8484e6f99d1934c728",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-frame_upper_transverse_inner"
+    },
+    {
+      "section_vector_hash": "d0867a5e0e42d8785865eb4f0a2b38c7ed8c2339ffec1f2dbf27a082b41f6b9c",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-frame_web_diagonal_midspan"
+    },
+    {
+      "section_vector_hash": "d09b1d378cc31eb07f1519280c1c4502fbf2ebe30fe91c5f17288f1f0b6c4a12",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-frame_upper_transverse_central_subdivided"
+    },
+    {
+      "section_vector_hash": "d0f7f9311d1855c1f9c942dd77bc37a5025f4eafe08a288ae37d6800ab87e222",
+      "first_seen_as": "J001-C1-frame_lower_transverse_inner--truss_upper_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "d1f1e5533b3794e8f99703d32f4d92dd12c1fa4627be26102b38da1d0ba1a9ce",
+      "first_seen_as": "J001-C1-frame_upper_chord_midspan--frame_web_diagonal_transition"
+    },
+    {
+      "section_vector_hash": "d23f1ed2d3eae7ade11054d1cc6983f45755598d04552a9ff239b6f6239fb509",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-frame_upper_transverse_outer"
+    },
+    {
+      "section_vector_hash": "d2988a2faffc6613002d940629cfc34d6c01f6c5ec4278dc21141de59a075efb",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-frame_lower_transverse_end"
+    },
+    {
+      "section_vector_hash": "d328cbcf467c79fdb20edb904dadcd6e1f273e14bf3b2ef40b2819fcbd72644b",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-frame_upper_transverse_outer"
+    },
+    {
+      "section_vector_hash": "d449e0d385f521671492435f1c212e795d8db61bb596f864eb66760da542824a",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-frame_web_diagonal_transition"
+    },
+    {
+      "section_vector_hash": "d46201608129dfff0408450a9295df6a0a47489b2db171e87b5a6ae2cb286b1f",
+      "first_seen_as": "J001-C1-frame_lower_chord_end--truss_upper_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "d471d05da7bcf0f9b27d8696680ba37b2e0baca06a8a37eb3646adc027f25301",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_transition--U-frame_upper_transverse_outer"
+    },
+    {
+      "section_vector_hash": "d47930efed834f236495b2093ad53b004d5ed2ae8c827e3b629592c5586b77ef",
+      "first_seen_as": "J001-C1-frame_lower_transverse_transition--truss_upper_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "d4e6d3f83f844432f39145896e708a873e5e3ec7415abe743bcf0a447eedbb13",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-frame_lower_transverse_central_subdivided"
+    },
+    {
+      "section_vector_hash": "d68eb250f9c4d3018df1fe97382e1a7c68fc531450486db2fd681d9542f57444",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-frame_vertical_end"
+    },
+    {
+      "section_vector_hash": "d6a146f10352374ed8667170f6419cf0d4effa81ed7377db38863c6d9ccea8e1",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-frame_upper_transverse_inner"
+    },
+    {
+      "section_vector_hash": "d6ec6d1b970a205d77d7acdc6588de84743ec3f44f74afa37d1d62cf1ad893e5",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-truss_upper_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "d761a5655598709b9866a5edb7641fcd7816f0badd0db67d5ddae15cec93bc98",
+      "first_seen_as": "J001-C1-frame_upper_chord_transition--frame_web_diagonal_end"
+    },
+    {
+      "section_vector_hash": "d790fc51b16156ce08132f90b47222169c1a1a750fb25d990e375f75f4a275bd",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-frame_upper_transverse_central_subdivided"
+    },
+    {
+      "section_vector_hash": "d796b6144f5f37ee300716002ff6ffb71893ba086d74e74360beeef479de0a0e",
+      "first_seen_as": "J001-C1-frame_web_diagonal_end--truss_upper_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "d7a620bfdc7eb2045dd1dd09c2691ee42aa89ebc9945a90fefe500038632beaa",
+      "first_seen_as": "J001-C1-frame_lower_chord_transition--frame_web_diagonal_end"
+    },
+    {
+      "section_vector_hash": "d95521c1b0e3e2693d0bbfed6e5a0c78de1f826be621034d199fb40351acb66c",
+      "first_seen_as": "J001-C1-frame_lower_transverse_transition--truss_upper_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "d9a3c13e047c219c94042c5eaebb4d3619caaf6a9161444bc32e144db5f5b086",
+      "first_seen_as": "J001-C1-frame_lower_transverse_inner--truss_upper_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "da203a8782195dcac1300d3770a2d52a0932f2761e27554813ffbd81a0deee1a",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-truss_upper_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "dcbdf28eb51665576b2ef7537de5398b5869c4ba27ffe9fc0d88364b02f5336f",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-frame_vertical_end"
+    },
+    {
+      "section_vector_hash": "dd6e9fed0bf08a0aec7b6086aaa37f6f5fe43779702cb9dfa7e598b030c68285",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-frame_vertical_midspan"
+    },
+    {
+      "section_vector_hash": "dda38c13d89e8d71aed6834de08ddc140699212391b4d169a2322b86f08cb321",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-frame_web_diagonal_end"
+    },
+    {
+      "section_vector_hash": "de38086b545de8a07f65c15939d4110262f587b4161ed00233c58508f6052f08",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-frame_web_diagonal_midspan"
+    },
+    {
+      "section_vector_hash": "de4de439ded050a22485add86a20ed565e2aee8fd2762e62b373f235fd718d1f",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-truss_upper_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "df4ec08a38bce4055f1ec556dac83a2d91c9fe1e6928bd9a0435ebb2f024d2b0",
+      "first_seen_as": "BATCH_B_FINAL"
+    },
+    {
+      "section_vector_hash": "df70f06e86edfa513d87aaa817767ff4e6c6ab12668ba0380c8932311025dd03",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-frame_lower_chord_midspan"
+    },
+    {
+      "section_vector_hash": "e284d7e9a836b99c917fdcbd8e6efe03917573b442d61c4e988281899131e797",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-frame_central_vertical_subdivided"
+    },
+    {
+      "section_vector_hash": "e360b279a464f128c58f11137e5daa3eaa4d443f74263b792253b933d1e6408c",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-frame_end_diaphragm_short"
+    },
+    {
+      "section_vector_hash": "e38ea754a14fd4b77516722310d7282aef997f18f2c9990e7ad17e86569d9174",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-frame_upper_transverse_central_subdivided"
+    },
+    {
+      "section_vector_hash": "e471828140463818da33fd07a826db0d873609775a2509c0d7bd9b90cd8a42bc",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-frame_upper_transverse_inner"
+    },
+    {
+      "section_vector_hash": "e4bebf902c50bda97f4de37a4510dacbaab6fd67ca4b408ea87d488f7cfbf750",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-frame_upper_chord_midspan"
+    },
+    {
+      "section_vector_hash": "e4c5efd6e0e8708066038f3895a1f257d36a2a9d98ec101236ff7624e86ad88a",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-frame_vertical_transition"
+    },
+    {
+      "section_vector_hash": "e53695686ad4fc55859639ccb70dc35424c115495796f3a5135e022d933d5a7d",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-frame_upper_transverse_central_subdivided"
+    },
+    {
+      "section_vector_hash": "e5af7238c602ddd33ed2a088ec40cf193e8129f3e4dffefda5cbbdc723a79f0f",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-frame_lower_transverse_inner"
+    },
+    {
+      "section_vector_hash": "e664aaab05311fb7329447ab2013e419ac1a874b54c31e8c2356a1bb44c1dd68",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_transition--U-frame_upper_transverse_inner"
+    },
+    {
+      "section_vector_hash": "e68637cc2457be80fbd599f6a8e8b0ac0ec5e842b430034b2022d8ab0825f40a",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-frame_upper_chord_midspan"
+    },
+    {
+      "section_vector_hash": "e94d96fbd981ab5191d4bfc2f7db402742764c5707d53ce16eb7488fe9bf16c0",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-frame_web_diagonal_end"
+    },
+    {
+      "section_vector_hash": "e9b6f16bac3ca4ff44938726ef1fc0934d74882fff2504859f4b268e2dbf23b0",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-frame_web_diagonal_midspan"
+    },
+    {
+      "section_vector_hash": "ea5f739425333e8ef6d5645fdd7d3df4fd1f9937ce59a8b19767ae74b3e96dd3",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-frame_lower_chord_end"
+    },
+    {
+      "section_vector_hash": "eb25e8458131c8982bb0f7b21924fff87e224922fd2611abf7d9c7452b4ba309",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-truss_upper_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "ec98d4082de9b05e8c48174273f6f24f9aa1559e8aeb5e8783c48eaea56be1ae",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-frame_vertical_transition"
+    },
+    {
+      "section_vector_hash": "ef16ec28ce68b7fbd203793c3480bd522994013c9c7ace2f8a940e011d2f0faa",
+      "first_seen_as": "J001-C2-D-frame_upper_chord_midspan--U-truss_upper_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "ef4bdc45af0747668766209bc1455d3036699743503fe77557146e4c405d3ab6",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-frame_lower_chord_end"
+    },
+    {
+      "section_vector_hash": "f089eef94a27380c9afd8995bed78879f5fb70e9ca9c70edd067b9470094166f",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-truss_lower_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "f0c19a060616ad441777f48ed0a215c601f9c2ab8db697bf5be37ed8cc8f5698",
+      "first_seen_as": "J001-C1-frame_upper_chord_midspan--frame_web_diagonal_end"
+    },
+    {
+      "section_vector_hash": "f19c99e2e540ed9aff7ed2d79350bb9056451666bfbdc578b9f04d44768c2bd6",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-frame_lower_transverse_inner"
+    },
+    {
+      "section_vector_hash": "f1a79d64fb66f73d3a8adf11b6c813aa3ce0eec89e23df569d14b5d2fd11ae98",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_end--U-frame_lower_transverse_transition"
+    },
+    {
+      "section_vector_hash": "f266a1ba2af8c48582224b29a90e673852a3e2e05de885aabfd0e6bb05777a31",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_transition--U-frame_lower_chord_end"
+    },
+    {
+      "section_vector_hash": "f4e244799cae03683431e3ea077b4620a22e73308fdcb6e9f18aaf0760e5caa6",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-truss_upper_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "f4f1fb72b075aa677dc4641b937c0cf7624768e768dbc697da2e196c3a9d8fdd",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-frame_end_diaphragm_long"
+    },
+    {
+      "section_vector_hash": "f9160ab7c379834773c86710b3e5e31c90231d6f037a8567ccaa5e7607e10f74",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-truss_lower_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "f9ecacfb3bf877a5973f0894cb8443e39f5e064a794ed4c253391e444d7ad8a3",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-truss_upper_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "fa5db9926bfda35d73b178eede28ba783a4f20f5796e9bf83d78e5a48f532eb2",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_inner--U-frame_upper_transverse_central_subdivided"
+    },
+    {
+      "section_vector_hash": "fb67fdf781f0c77567a7eb8f0d8dd5e8102b9c9b99154941380a04e4723582d9",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_midspan--U-frame_lower_transverse_end"
+    },
+    {
+      "section_vector_hash": "fb6a206fba743065c3a00303961d1a13e83e3d5aa2f46a7048f1b49daac2544a",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-frame_web_diagonal_midspan"
+    },
+    {
+      "section_vector_hash": "fbae99aae88c5d753bd2f56632ac9b2572a98036aa4d0df6a0f95cdc4944f41e",
+      "first_seen_as": "J001-C1-frame_lower_chord_end--truss_upper_plan_bracing_transition"
+    },
+    {
+      "section_vector_hash": "fbd88c05c0061bc7a3e70df48a85868d2e5b683f89a2570842d0cf5499c2d62e",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-frame_vertical_midspan"
+    },
+    {
+      "section_vector_hash": "fc593c78ca6b847687efee2540cc7339353061c9acc306dcf55ffe3d93154941",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-frame_lower_transverse_central_subdivided"
+    },
+    {
+      "section_vector_hash": "fc6febdb0303be29d4bba3d874730738bad748dfc29f6cbeea4273ef0d4065fa",
+      "first_seen_as": "J001-C2-D-frame_lower_transverse_transition--U-truss_lower_plan_bracing_midspan"
+    },
+    {
+      "section_vector_hash": "fdefc6e04bb38377b81b55f2bac6a9853d5a1b4c65c8a85f4a501277bf03f506",
+      "first_seen_as": "J001-C2-D-frame_lower_chord_end--U-frame_lower_chord_transition"
+    },
+    {
+      "section_vector_hash": "fe2868aec8d8b82a775231b77d38bed8dcb2efb012fbff881c875d4ab4ced92d",
+      "first_seen_as": "J001-C2-D-truss_upper_plan_bracing_midspan--U-frame_lower_transverse_central_subdivided"
+    },
+    {
+      "section_vector_hash": "fe56945fd65960decc116d20307f2b67e967e1f0b5fb5a990921833621f5f12a",
+      "first_seen_as": "J001-C2-D-frame_web_diagonal_transition--U-frame_lower_chord_end"
+    },
+    {
+      "section_vector_hash": "ff51f0ae90f735260db2b6f52ffcb113d3ab8bdf9afef9295ff2a25bf9701810",
+      "first_seen_as": "J001-C1-frame_lower_chord_transition--frame_web_diagonal_transition"
+    },
+    {
+      "section_vector_hash": "ffd4999908a5753868aed0beb17bac1fb794654179e4b6894c0ac8092235b4bc",
+      "first_seen_as": "J001-C1-frame_upper_chord_midspan--frame_upper_chord_transition"
+    }
+  ]
+}

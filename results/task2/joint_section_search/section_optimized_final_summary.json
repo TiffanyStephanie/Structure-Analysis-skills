@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "status": "converged",
+  "search_method": "pair_downgrade_and_one_down_one_up_swap",
+  "optimum_claim": "local_feasible_optimum_in_pair_and_one-level-swap_neighborhood",
+  "global_optimum_claimed": false,
+  "M_Task1_kg": 3697.3522012636263,
+  "M_section_single_kg": 3500.872370657247,
+  "M_section_kg": 3500.872370657247,
+  "batch_b_reduction_percent": 5.314068552604469,
+  "batch_c_additional_reduction_kg": 0.0,
+  "fixed_topology_total_reduction_kg": 196.47983060637944,
+  "fixed_topology_total_reduction_percent": 5.314068552604469,
+  "accepted_steps": 0,
+  "generated_C1": 55,
+  "generated_C2": 275,
+  "mass_prefiltered_C2": 126,
+  "cache_hits": 0,
+  "actual_candidate_fem_solves": 204,
+  "rejection_reason_counts": {
+    "no_mass_reduction_prefilter": 126,
+    "stability_limit": 165,
+    "strength_limit": 66
+  },
+  "stop_reason": "complete_neighborhood_has_no_feasible_mass_reduction",
+  "groups_above_task1": [],
+  "final_evaluation": {
+    "total_mass_kg": 3500.872370657247,
+    "max_strength_utilization": 0.8997476169095316,
+    "max_strength_member_id": 5,
+    "max_stability_utilization": 0.9899861323818177,
+    "max_stability_member_id": 9,
+    "max_abs_UY_m": 0.04638297102714424,
+    "max_abs_UY_node_id": 27,
+    "member_record_count": 94,
+    "group_control_count": 26,
+    "rank_Kff": 164,
+    "size_Kff": 164,
+    "minimum_singular_value": 23681.162417766827,
+    "force_balance_error": 6.851716668763147e-15,
+    "moment_balance_error": 1.6470612041918199e-15,
+    "feasible": true,
+    "rejection_reasons": [],
+    "section_vector_hash": "df4ec08a38bce4055f1ec556dac83a2d91c9fe1e6928bd9a0435ebb2f024d2b0",
+    "result_hash": "87c9f90a837e0898aa7ce8445c88862097aefec672dc638530c9e3a30ac4175d"
+  },
+  "final_section_vector": [
+    {
+      "group_id": "frame_central_vertical_subdivided",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "frame_end_diaphragm_long",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "frame_end_diaphragm_short",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "frame_lower_chord_end",
+      "section_id": "CHS-60x5",
+      "section_index": 1
+    },
+    {
+      "group_id": "frame_lower_chord_midspan",
+      "section_id": "CHS-108x4",
+      "section_index": 4
+    },
+    {
+      "group_id": "frame_lower_chord_transition",
+      "section_id": "CHS-60x5",
+      "section_index": 1
+    },
+    {
+      "group_id": "frame_lower_transverse_central_subdivided",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "frame_lower_transverse_end",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "frame_lower_transverse_inner",
+      "section_id": "CHS-89x4",
+      "section_index": 3
+    },
+    {
+      "group_id": "frame_lower_transverse_transition",
+      "section_id": "CHS-89x4",
+      "section_index": 3
+    },
+    {
+      "group_id": "frame_upper_chord_midspan",
+      "section_id": "CHS-108x5",
+      "section_index": 5
+    },
+    {
+      "group_id": "frame_upper_chord_transition",
+      "section_id": "CHS-108x5",
+      "section_index": 5
+    },
+    {
+      "group_id": "frame_upper_transverse_central_subdivided",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "frame_upper_transverse_inner",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "frame_upper_transverse_outer",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "frame_vertical_end",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "frame_vertical_midspan",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "frame_vertical_transition",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "frame_web_diagonal_end",
+      "section_id": "CHS-159x4",
+      "section_index": 7
+    },
+    {
+      "group_id": "frame_web_diagonal_midspan",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "frame_web_diagonal_transition",
+      "section_id": "CHS-76x4",
+      "section_index": 2
+    },
+    {
+      "group_id": "truss_lower_plan_bracing_end",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "truss_lower_plan_bracing_midspan",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "truss_lower_plan_bracing_transition",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "truss_upper_plan_bracing_midspan",
+      "section_id": "CHS-76x4",
+      "section_index": 2
+    },
+    {
+      "group_id": "truss_upper_plan_bracing_transition",
+      "section_id": "CHS-76x4",
+      "section_index": 2
+    }
+  ]
+}

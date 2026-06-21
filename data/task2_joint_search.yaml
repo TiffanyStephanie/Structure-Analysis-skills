@@ -1,0 +1,19 @@
+schema_version: 1
+baseline_config: data/task2_optimization.yaml
+batch_b_summary: results/task2/section_search/section_optimized_summary.json
+
+search:
+  enable_pair_downgrade: true
+  enable_one_down_one_up_swap: true
+  topology_optimization_enabled: false
+  upgrade_cap_above_task1_levels: 1
+  mass_reduction_tolerance_kg: 1.0e-9
+  max_accepted_steps: 100
+  max_candidate_fem_solves: 25000
+  execution: serial_deterministic
+  candidate_type_order:
+    - C1_PAIR_DOWNGRADE
+    - C2_SWAP
+
+sensitivity:
+  K_1_2_is_hard_constraint: false

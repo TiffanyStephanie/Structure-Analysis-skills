@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "search_method": "pair_downgrade_and_one_down_one_up_swap",
+  "local_optimum_claim": "joint-pair and one-level swap neighborhood local feasible optimum",
+  "converged": true,
+  "stop_reason": "complete_neighborhood_has_no_feasible_mass_reduction",
+  "iterations": [
+    {
+      "iteration": 1,
+      "starting_mass_kg": 3500.872370657247,
+      "starting_section_vector_hash": "df4ec08a38bce4055f1ec556dac83a2d91c9fe1e6928bd9a0435ebb2f024d2b0",
+      "generated_pair_count": 55,
+      "generated_swap_count": 275,
+      "mass_prefiltered_swap_count": 126,
+      "candidate_fem_solves": 204,
+      "cache_hits": 0,
+      "feasible_candidate_ids": [],
+      "accepted_candidate_id": null
+    }
+  ]
+}

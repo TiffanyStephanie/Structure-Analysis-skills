@@ -38,3 +38,15 @@ results/task2/section_search/*
 !results/task2/section_search/section_optimized_assignments.csv
 !results/task2/section_search/section_optimized_member_checks.csv
 !results/task2/section_search/section_optimized_summary.json
+!results/task2/joint_section_search/
+results/task2/joint_section_search/*
+!results/task2/joint_section_search/baseline_from_batch_b.json
+!results/task2/joint_section_search/pair_candidate_evaluations.csv
+!results/task2/joint_section_search/swap_candidate_evaluations.csv
+!results/task2/joint_section_search/accepted_joint_steps.csv
+!results/task2/joint_section_search/rejected_joint_candidates.csv
+!results/task2/joint_section_search/visited_section_vectors.json
+!results/task2/joint_section_search/joint_search_history.json
+!results/task2/joint_section_search/section_optimized_final_assignments.csv
+!results/task2/joint_section_search/section_optimized_final_member_checks.csv
+!results/task2/joint_section_search/section_optimized_final_summary.json
