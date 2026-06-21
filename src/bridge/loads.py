@@ -18,6 +18,7 @@ class SelfWeightLoads:
 
     global_vector: FloatArray
     element_global_vectors: dict[int, FloatArray]
+    frame_local_line_loads: dict[int, FloatArray]
     frame_local_equivalent_vectors: dict[int, FloatArray]
     total_mass_kg: float
     expected_force_vector_N: FloatArray
@@ -68,6 +69,7 @@ def structural_self_weight(
         raise ValueError("gravity_vector_m_s2 must contain three finite values")
     global_vector = np.zeros(system.dof_map.ndof, dtype=float)
     element_vectors: dict[int, FloatArray] = {}
+    frame_line_loads: dict[int, FloatArray] = {}
     frame_local_vectors: dict[int, FloatArray] = {}
     coordinates = {
         node["id"]: np.asarray(node["xyz"], dtype=float) for node in system.model["nodes"]
@@ -93,6 +95,7 @@ def structural_self_weight(
             )
             element_global = state.transform.T @ local_equivalent
             frame_local_vectors[element_id] = local_equivalent
+            frame_line_loads[element_id] = local_line_load
         else:
             half_force = element_force / 2.0
             element_global = np.concatenate((half_force, half_force))
@@ -113,6 +116,7 @@ def structural_self_weight(
     return SelfWeightLoads(
         global_vector=global_vector,
         element_global_vectors=element_vectors,
+        frame_local_line_loads=frame_line_loads,
         frame_local_equivalent_vectors=frame_local_vectors,
         total_mass_kg=total_mass,
         expected_force_vector_N=expected_force,
