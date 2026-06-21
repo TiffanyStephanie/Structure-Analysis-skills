@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "M_Task1_kg": 3697.3522012636263,
+  "active_members": 94,
+  "design_groups": 26,
+  "iterations": 9,
+  "maximum_strength_utilization": 0.8936567313465552,
+  "maximum_strength_member_id": 5,
+  "maximum_stability_utilization": 0.9958726099625066,
+  "maximum_stability_member_id": 9,
+  "maximum_vertical_displacement_m": 0.045558043895423984,
+  "maximum_vertical_node_id": 27,
+  "sensitivity_K_1_2_warning": 1.4214607715040188,
+  "hashes": {
+    "model_sha256": "3efcd21d7a5d7d81d88e397db6740e2b47cdf42200a072382aa6a6116c439a96",
+    "m1_sha256": "1f67aa12865c56ed2a3340bd19c0806856b54491091be20cdbe4834fed1d8305",
+    "design_groups_sha256": "6d66b4ef42e8cc3ce2e33229cef9119860e69488dc2131bfca93ef23f493a807",
+    "final_section_vector_sha256": "3fae42e3f9901df80b7c811a7c2846c13b1a7f9a6676d1ff43d50cfd93674b97",
+    "report_sha256": "141eae53ef1f6e81a1daaa076aec28ae93669681cec67c92ede3efe4d86e3c09"
+  },
+  "artifact_consistency": true,
+  "report_consistency": true,
+  "course_level_not_full_code_design": true
+}
