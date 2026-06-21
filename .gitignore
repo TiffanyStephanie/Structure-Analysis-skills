@@ -6,3 +6,10 @@ __pycache__/
 .venv/
 results/*
 !results/.gitkeep
+!results/model_audit.json
+!results/model_audit.md
+!results/member_groups.csv
+!results/model_isometric.png
+!results/model_xy.png
+!results/model_xz.png
+!results/model_yz.png

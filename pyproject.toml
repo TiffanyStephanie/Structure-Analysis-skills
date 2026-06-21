@@ -7,13 +7,14 @@ name = "nianyuwan-bridge"
 version = "0.1.0"
 description = "Bootstrap infrastructure for the simplified Nianyuwan bridge project"
 requires-python = ">=3.11"
-dependencies = ["PyYAML>=6.0"]
+dependencies = ["matplotlib>=3.8", "PyYAML>=6.0"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0", "ruff>=0.5"]
 
 [project.scripts]
 nianyuwan-bridge = "bridge.cli:main"
+nianyuwan-audit = "bridge.audit:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
@@ -25,4 +26,3 @@ testpaths = ["tests"]
 [tool.ruff]
 line-length = 100
 target-version = "py311"
-
