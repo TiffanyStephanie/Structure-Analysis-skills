@@ -1,0 +1,32 @@
+schema_version: 1
+baseline_tag: task1-baseline-m1
+baseline_mass_kg: 3697.3522012636263
+
+constraints:
+  strength_limit: 1.0
+  stability_limit: 1.0
+  vertical_displacement_limit_m: 0.06
+  K_baseline: 1.0
+
+search:
+  max_single_group_steps: 24
+  enable_pair_search: true
+  enable_swap_search: true
+  topology_optimization_enabled: false
+
+cache:
+  enabled: true
+
+sensitivity:
+  K_values: [0.8, 1.0, 1.2]
+  K_1_2_is_hard_constraint: false
+
+numerical_tolerances:
+  utilization: 1.0e-9
+  displacement_m: 1.0e-9
+  matrix_symmetry_relative: 1.0e-12
+  solve_residual_relative: 1.0e-10
+  force_balance_relative: 1.0e-10
+  moment_balance_relative: 1.0e-10
+  self_weight_relative: 1.0e-12
+  reproduction_relative: 1.0e-10

@@ -25,3 +25,6 @@ results/task1/*
 !results/task1/sensitivity_results.csv
 !results/task1/sensitivity_results.json
 !results/task1/final_audit.json
+!results/task2/
+results/task2/*
+!results/task2/batch_a_baseline_gate.json
