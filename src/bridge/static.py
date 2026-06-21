@@ -90,7 +90,7 @@ def _recover_forces(system: AssembledSystem, displacement: FloatArray) -> tuple[
                 state.direction,
                 state.length,
                 system.material,
-                system.section,
+                state.section,
             )
             truss_forces.append(
                 {

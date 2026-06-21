@@ -14,3 +14,6 @@ results/*
 !results/model_xz.png
 !results/model_yz.png
 !results/m1_feasibility.json
+!results/task1/
+results/task1/*
+!results/task1/member_groups.csv
