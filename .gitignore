@@ -22,3 +22,5 @@ results/task1/*
 !results/task1/member_checks.csv
 !results/task1/group_controls.csv
 !results/task1/task1_design_raw.json
+!results/task1/sensitivity_results.csv
+!results/task1/sensitivity_results.json
