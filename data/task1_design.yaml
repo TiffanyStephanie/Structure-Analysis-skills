@@ -13,9 +13,11 @@ design_basis:
   vertical_deflection_limit_m: 0.06
 
 self_weight_iteration:
+  initial_section_index: 0
+  initial_section_reason: smallest legal section on the strictly property-dominating CHS chain
   convergence_mass_relative_tolerance: 1.0e-4
   stable_assignment_iterations: 2
-  maximum_iterations: 50
+  maximum_iterations: 100
   monotonic_upgrades_only: true
   allow_section_downgrade: false
 

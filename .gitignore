@@ -17,3 +17,8 @@ results/*
 !results/task1/
 results/task1/*
 !results/task1/member_groups.csv
+!results/task1/iteration_history.csv
+!results/task1/section_assignments.csv
+!results/task1/member_checks.csv
+!results/task1/group_controls.csv
+!results/task1/task1_design_raw.json
