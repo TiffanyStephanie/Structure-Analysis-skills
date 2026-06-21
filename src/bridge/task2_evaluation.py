@@ -49,6 +49,13 @@ class CandidateEvaluation:
     result_hash: str
 
 
+@dataclass(frozen=True)
+class CandidateAnalysis:
+    summary: CandidateEvaluation
+    member_checks_json: tuple[str, ...]
+    group_controls_json: tuple[str, ...]
+
+
 def _material(analysis: Mapping[str, Any]) -> Material:
     values = analysis["material"]
     return Material(
@@ -64,13 +71,13 @@ def _result_hash(values: dict[str, Any]) -> str:
     return hashlib.sha256(payload.encode()).hexdigest()
 
 
-def evaluate_task2_candidate(
+def evaluate_task2_candidate_detailed(
     baseline: Task2Baseline,
     effective_model: dict[str, Any],
     section_vector: tuple[GroupSectionAssignment, ...],
     analysis_config: Mapping[str, Any],
     K_factor: float,
-) -> CandidateEvaluation:
+) -> CandidateAnalysis:
     """Fully reanalyze one fixed-topology candidate without mutating inputs."""
 
     model = copy.deepcopy(effective_model)
@@ -176,7 +183,39 @@ def evaluate_task2_candidate(
         "rejection_reasons": tuple(reasons),
         "section_vector_hash": section_vector_hash(indices),
     }
-    return CandidateEvaluation(**values, result_hash=_result_hash(values))
+    summary = CandidateEvaluation(**values, result_hash=_result_hash(values))
+    member_checks_json = tuple(
+        json.dumps(record, sort_keys=True, separators=(",", ":"), allow_nan=False)
+        for record in sorted(design.members, key=lambda record: record["member_id"])
+    )
+    group_controls_json = tuple(
+        json.dumps(
+            {"group_id": group_id, **control},
+            sort_keys=True,
+            separators=(",", ":"),
+            allow_nan=False,
+        )
+        for group_id, control in sorted(design.group_controls.items())
+    )
+    return CandidateAnalysis(summary, member_checks_json, group_controls_json)
+
+
+def evaluate_task2_candidate(
+    baseline: Task2Baseline,
+    effective_model: dict[str, Any],
+    section_vector: tuple[GroupSectionAssignment, ...],
+    analysis_config: Mapping[str, Any],
+    K_factor: float,
+) -> CandidateEvaluation:
+    """Return the immutable summary for one complete candidate analysis."""
+
+    return evaluate_task2_candidate_detailed(
+        baseline,
+        effective_model,
+        section_vector,
+        analysis_config,
+        K_factor,
+    ).summary
 
 
 def run_batch_a_gate(project_root: str | Path) -> dict[str, Any]:

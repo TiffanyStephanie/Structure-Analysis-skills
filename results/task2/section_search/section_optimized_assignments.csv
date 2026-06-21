@@ -1,0 +1,27 @@
+group_id,section_id,section_index,element_family,member_ids,group_mass_kg
+frame_central_vertical_subdivided,CHS-60x4,0,FRAME3D,"[94, 95]",22.096706088289174
+frame_end_diaphragm_long,CHS-60x4,0,FRAME3D,"[51, 52, 55, 56]",118.99440398024959
+frame_end_diaphragm_short,CHS-60x4,0,FRAME3D,"[49, 50, 53, 54]",79.67080682018393
+frame_lower_chord_end,CHS-60x5,1,FRAME3D,"[1, 6, 25, 30]",108.51061025499149
+frame_lower_chord_midspan,CHS-108x4,4,FRAME3D,"[3, 4, 27, 28]",164.14695951300496
+frame_lower_chord_transition,CHS-60x5,1,FRAME3D,"[2, 5, 26, 29]",108.51061025499149
+frame_lower_transverse_central_subdivided,CHS-60x4,0,FRAME3D,"[89, 91]",33.14505913243376
+frame_lower_transverse_end,CHS-60x4,0,FRAME3D,"[59, 65]",66.29011826486752
+frame_lower_transverse_inner,CHS-89x4,3,FRAME3D,"[61, 63]",100.61892950917397
+frame_lower_transverse_transition,CHS-89x4,3,FRAME3D,"[60, 64]",100.61892950917397
+frame_upper_chord_midspan,CHS-108x5,5,FRAME3D,"[8, 9, 32, 33]",203.21077920480195
+frame_upper_chord_transition,CHS-108x5,5,FRAME3D,"[7, 10, 31, 34]",203.21077920480195
+frame_upper_transverse_central_subdivided,CHS-60x4,0,FRAME3D,"[90, 92]",33.14505913243376
+frame_upper_transverse_inner,CHS-60x4,0,FRAME3D,"[67, 69]",66.29011826486752
+frame_upper_transverse_outer,CHS-60x4,0,FRAME3D,"[66, 70]",66.29011826486752
+frame_vertical_end,CHS-60x4,0,FRAME3D,"[11, 15, 35, 39]",88.3868243531567
+frame_vertical_midspan,CHS-60x4,0,FRAME3D,"[13, 37]",44.19341217657835
+frame_vertical_transition,CHS-60x4,0,FRAME3D,"[12, 14, 36, 38]",88.3868243531567
+frame_web_diagonal_end,CHS-159x4,7,FRAME3D,"[16, 40, 57, 58]",345.9761801602687
+frame_web_diagonal_midspan,CHS-60x4,0,FRAME3D,"[18, 19, 22, 23, 42, 43, 46, 47]",249.99569147064554
+frame_web_diagonal_transition,CHS-76x4,2,FRAME3D,"[17, 20, 21, 24, 41, 44, 45, 48]",321.42303189082975
+truss_lower_plan_bracing_end,CHS-60x4,0,TRUSS3D,"[71, 76, 81, 96]",159.34161364036785
+truss_lower_plan_bracing_midspan,CHS-60x4,0,TRUSS3D,"[73, 74, 78, 79]",159.34161364036785
+truss_lower_plan_bracing_transition,CHS-60x4,0,TRUSS3D,"[72, 75, 77, 80]",159.34161364036785
+truss_upper_plan_bracing_midspan,CHS-76x4,2,TRUSS3D,"[83, 84, 86, 87]",204.8677889661871
+truss_upper_plan_bracing_transition,CHS-76x4,2,TRUSS3D,"[82, 85, 88, 97]",204.8677889661871

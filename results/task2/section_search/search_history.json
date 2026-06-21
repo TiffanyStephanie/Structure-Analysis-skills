@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "search_method": "single_group_one_level_greedy",
+  "local_optimum_claim": "single-step greedy locally feasible optimum",
+  "converged": true,
+  "iterations": [
+    {
+      "iteration": 1,
+      "starting_section_vector_hash": "3fae42e3f9901df80b7c811a7c2846c13b1a7f9a6676d1ff43d50cfd93674b97",
+      "starting_mass_kg": 3697.3522012636263,
+      "generated_candidate_ids": [
+        "S001-frame_lower_chord_end-CHS-60x4",
+        "S001-frame_lower_chord_midspan-CHS-89x4",
+        "S001-frame_lower_chord_transition-CHS-60x4",
+        "S001-frame_lower_transverse_central_subdivided-CHS-60x4",
+        "S001-frame_lower_transverse_inner-CHS-76x4",
+        "S001-frame_lower_transverse_transition-CHS-76x4",
+        "S001-frame_upper_chord_midspan-CHS-108x4",
+        "S001-frame_upper_chord_transition-CHS-108x4",
+        "S001-frame_web_diagonal_end-CHS-133x4",
+        "S001-frame_web_diagonal_midspan-CHS-60x4",
+        "S001-frame_web_diagonal_transition-CHS-76x4",
+        "S001-truss_upper_plan_bracing_midspan-CHS-76x4",
+        "S001-truss_upper_plan_bracing_transition-CHS-76x4"
+      ],
+      "no_lower_section_groups": [
+        "frame_central_vertical_subdivided",
+        "frame_end_diaphragm_long",
+        "frame_end_diaphragm_short",
+        "frame_lower_transverse_end",
+        "frame_upper_transverse_central_subdivided",
+        "frame_upper_transverse_inner",
+        "frame_upper_transverse_outer",
+        "frame_vertical_end",
+        "frame_vertical_midspan",
+        "frame_vertical_transition",
+        "truss_lower_plan_bracing_end",
+        "truss_lower_plan_bracing_midspan",
+        "truss_lower_plan_bracing_transition"
+      ],
+      "feasible_candidate_ids": [
+        "S001-frame_lower_transverse_central_subdivided-CHS-60x4",
+        "S001-frame_web_diagonal_midspan-CHS-60x4",
+        "S001-frame_web_diagonal_transition-CHS-76x4",
+        "S001-truss_upper_plan_bracing_midspan-CHS-76x4",
+        "S001-truss_upper_plan_bracing_transition-CHS-76x4"
+      ],
+      "rejected_candidate_ids": [
+        "S001-frame_lower_chord_end-CHS-60x4",
+        "S001-frame_lower_chord_midspan-CHS-89x4",
+        "S001-frame_lower_chord_transition-CHS-60x4",
+        "S001-frame_lower_transverse_inner-CHS-76x4",
+        "S001-frame_lower_transverse_transition-CHS-76x4",
+        "S001-frame_upper_chord_midspan-CHS-108x4",
+        "S001-frame_upper_chord_transition-CHS-108x4",
+        "S001-frame_web_diagonal_end-CHS-133x4"
+      ],
+      "accepted_candidate_id": "S001-frame_web_diagonal_transition-CHS-76x4"
+    },
+    {
+      "iteration": 2,
+      "starting_section_vector_hash": "9eda0ca955e66165b9d7d37db7da02758e3ff660e55dc2e311f8d0bcc7e16141",
+      "starting_mass_kg": 3639.3174871722254,
+      "generated_candidate_ids": [
+        "S002-frame_lower_chord_end-CHS-60x4",
+        "S002-frame_lower_chord_midspan-CHS-89x4",
+        "S002-frame_lower_chord_transition-CHS-60x4",
+        "S002-frame_lower_transverse_central_subdivided-CHS-60x4",
+        "S002-frame_lower_transverse_inner-CHS-76x4",
+        "S002-frame_lower_transverse_transition-CHS-76x4",
+        "S002-frame_upper_chord_midspan-CHS-108x4",
+        "S002-frame_upper_chord_transition-CHS-108x4",
+        "S002-frame_web_diagonal_end-CHS-133x4",
+        "S002-frame_web_diagonal_midspan-CHS-60x4",
+        "S002-frame_web_diagonal_transition-CHS-60x5",
+        "S002-truss_upper_plan_bracing_midspan-CHS-76x4",
+        "S002-truss_upper_plan_bracing_transition-CHS-76x4"
+      ],
+      "no_lower_section_groups": [
+        "frame_central_vertical_subdivided",
+        "frame_end_diaphragm_long",
+        "frame_end_diaphragm_short",
+        "frame_lower_transverse_end",
+        "frame_upper_transverse_central_subdivided",
+        "frame_upper_transverse_inner",
+        "frame_upper_transverse_outer",
+        "frame_vertical_end",
+        "frame_vertical_midspan",
+        "frame_vertical_transition",
+        "truss_lower_plan_bracing_end",
+        "truss_lower_plan_bracing_midspan",
+        "truss_lower_plan_bracing_transition"
+      ],
+      "feasible_candidate_ids": [
+        "S002-frame_lower_transverse_central_subdivided-CHS-60x4",
+        "S002-frame_web_diagonal_midspan-CHS-60x4",
+        "S002-truss_upper_plan_bracing_transition-CHS-76x4"
+      ],
+      "rejected_candidate_ids": [
+        "S002-frame_lower_chord_end-CHS-60x4",
+        "S002-frame_lower_chord_midspan-CHS-89x4",
+        "S002-frame_lower_chord_transition-CHS-60x4",
+        "S002-frame_lower_transverse_inner-CHS-76x4",
+        "S002-frame_lower_transverse_transition-CHS-76x4",
+        "S002-frame_upper_chord_midspan-CHS-108x4",
+        "S002-frame_upper_chord_transition-CHS-108x4",
+        "S002-frame_web_diagonal_end-CHS-133x4",
+        "S002-frame_web_diagonal_transition-CHS-60x5",
+        "S002-truss_upper_plan_bracing_midspan-CHS-76x4"
+      ],
+      "accepted_candidate_id": "S002-frame_web_diagonal_midspan-CHS-60x4"
+    },
+    {
+      "iteration": 3,
+      "starting_section_vector_hash": "96bab7739ce2f44ea03ff62a4f3f23d7e7e7370ea30f57b4d780929f48597e89",
+      "starting_mass_kg": 3582.398825274891,
+      "generated_candidate_ids": [
+        "S003-frame_lower_chord_end-CHS-60x4",
+        "S003-frame_lower_chord_midspan-CHS-89x4",
+        "S003-frame_lower_chord_transition-CHS-60x4",
+        "S003-frame_lower_transverse_central_subdivided-CHS-60x4",
+        "S003-frame_lower_transverse_inner-CHS-76x4",
+        "S003-frame_lower_transverse_transition-CHS-76x4",
+        "S003-frame_upper_chord_midspan-CHS-108x4",
+        "S003-frame_upper_chord_transition-CHS-108x4",
+        "S003-frame_web_diagonal_end-CHS-133x4",
+        "S003-frame_web_diagonal_transition-CHS-60x5",
+        "S003-truss_upper_plan_bracing_midspan-CHS-76x4",
+        "S003-truss_upper_plan_bracing_transition-CHS-76x4"
+      ],
+      "no_lower_section_groups": [
+        "frame_central_vertical_subdivided",
+        "frame_end_diaphragm_long",
+        "frame_end_diaphragm_short",
+        "frame_lower_transverse_end",
+        "frame_upper_transverse_central_subdivided",
+        "frame_upper_transverse_inner",
+        "frame_upper_transverse_outer",
+        "frame_vertical_end",
+        "frame_vertical_midspan",
+        "frame_vertical_transition",
+        "frame_web_diagonal_midspan",
+        "truss_lower_plan_bracing_end",
+        "truss_lower_plan_bracing_midspan",
+        "truss_lower_plan_bracing_transition"
+      ],
+      "feasible_candidate_ids": [
+        "S003-frame_lower_transverse_central_subdivided-CHS-60x4",
+        "S003-truss_upper_plan_bracing_midspan-CHS-76x4",
+        "S003-truss_upper_plan_bracing_transition-CHS-76x4"
+      ],
+      "rejected_candidate_ids": [
+        "S003-frame_lower_chord_end-CHS-60x4",
+        "S003-frame_lower_chord_midspan-CHS-89x4",
+        "S003-frame_lower_chord_transition-CHS-60x4",
+        "S003-frame_lower_transverse_inner-CHS-76x4",
+        "S003-frame_lower_transverse_transition-CHS-76x4",
+        "S003-frame_upper_chord_midspan-CHS-108x4",
+        "S003-frame_upper_chord_transition-CHS-108x4",
+        "S003-frame_web_diagonal_end-CHS-133x4",
+        "S003-frame_web_diagonal_transition-CHS-60x5"
+      ],
+      "accepted_candidate_id": "S003-truss_upper_plan_bracing_transition-CHS-76x4"
+    },
+    {
+      "iteration": 4,
+      "starting_section_vector_hash": "5983c72dcd5cc43e72079f60ae63e40abde57cdfc9e8de69a3b3bb159400bc39",
+      "starting_mass_kg": 3545.4088078226628,
+      "generated_candidate_ids": [
+        "S004-frame_lower_chord_end-CHS-60x4",
+        "S004-frame_lower_chord_midspan-CHS-89x4",
+        "S004-frame_lower_chord_transition-CHS-60x4",
+        "S004-frame_lower_transverse_central_subdivided-CHS-60x4",
+        "S004-frame_lower_transverse_inner-CHS-76x4",
+        "S004-frame_lower_transverse_transition-CHS-76x4",
+        "S004-frame_upper_chord_midspan-CHS-108x4",
+        "S004-frame_upper_chord_transition-CHS-108x4",
+        "S004-frame_web_diagonal_end-CHS-133x4",
+        "S004-frame_web_diagonal_transition-CHS-60x5",
+        "S004-truss_upper_plan_bracing_midspan-CHS-76x4",
+        "S004-truss_upper_plan_bracing_transition-CHS-60x5"
+      ],
+      "no_lower_section_groups": [
+        "frame_central_vertical_subdivided",
+        "frame_end_diaphragm_long",
+        "frame_end_diaphragm_short",
+        "frame_lower_transverse_end",
+        "frame_upper_transverse_central_subdivided",
+        "frame_upper_transverse_inner",
+        "frame_upper_transverse_outer",
+        "frame_vertical_end",
+        "frame_vertical_midspan",
+        "frame_vertical_transition",
+        "frame_web_diagonal_midspan",
+        "truss_lower_plan_bracing_end",
+        "truss_lower_plan_bracing_midspan",
+        "truss_lower_plan_bracing_transition"
+      ],
+      "feasible_candidate_ids": [
+        "S004-frame_lower_transverse_central_subdivided-CHS-60x4",
+        "S004-truss_upper_plan_bracing_midspan-CHS-76x4"
+      ],
+      "rejected_candidate_ids": [
+        "S004-frame_lower_chord_end-CHS-60x4",
+        "S004-frame_lower_chord_midspan-CHS-89x4",
+        "S004-frame_lower_chord_transition-CHS-60x4",
+        "S004-frame_lower_transverse_inner-CHS-76x4",
+        "S004-frame_lower_transverse_transition-CHS-76x4",
+        "S004-frame_upper_chord_midspan-CHS-108x4",
+        "S004-frame_upper_chord_transition-CHS-108x4",
+        "S004-frame_web_diagonal_end-CHS-133x4",
+        "S004-frame_web_diagonal_transition-CHS-60x5",
+        "S004-truss_upper_plan_bracing_transition-CHS-60x5"
+      ],
+      "accepted_candidate_id": "S004-truss_upper_plan_bracing_midspan-CHS-76x4"
+    },
+    {
+      "iteration": 5,
+      "starting_section_vector_hash": "8429bf3f67e97d3b1b2c26890524beffcec5f08153719321417734199811495e",
+      "starting_mass_kg": 3508.4187903704346,
+      "generated_candidate_ids": [
+        "S005-frame_lower_chord_end-CHS-60x4",
+        "S005-frame_lower_chord_midspan-CHS-89x4",
+        "S005-frame_lower_chord_transition-CHS-60x4",
+        "S005-frame_lower_transverse_central_subdivided-CHS-60x4",
+        "S005-frame_lower_transverse_inner-CHS-76x4",
+        "S005-frame_lower_transverse_transition-CHS-76x4",
+        "S005-frame_upper_chord_midspan-CHS-108x4",
+        "S005-frame_upper_chord_transition-CHS-108x4",
+        "S005-frame_web_diagonal_end-CHS-133x4",
+        "S005-frame_web_diagonal_transition-CHS-60x5",
+        "S005-truss_upper_plan_bracing_midspan-CHS-60x5",
+        "S005-truss_upper_plan_bracing_transition-CHS-60x5"
+      ],
+      "no_lower_section_groups": [
+        "frame_central_vertical_subdivided",
+        "frame_end_diaphragm_long",
+        "frame_end_diaphragm_short",
+        "frame_lower_transverse_end",
+        "frame_upper_transverse_central_subdivided",
+        "frame_upper_transverse_inner",
+        "frame_upper_transverse_outer",
+        "frame_vertical_end",
+        "frame_vertical_midspan",
+        "frame_vertical_transition",
+        "frame_web_diagonal_midspan",
+        "truss_lower_plan_bracing_end",
+        "truss_lower_plan_bracing_midspan",
+        "truss_lower_plan_bracing_transition"
+      ],
+      "feasible_candidate_ids": [
+        "S005-frame_lower_transverse_central_subdivided-CHS-60x4"
+      ],
+      "rejected_candidate_ids": [
+        "S005-frame_lower_chord_end-CHS-60x4",
+        "S005-frame_lower_chord_midspan-CHS-89x4",
+        "S005-frame_lower_chord_transition-CHS-60x4",
+        "S005-frame_lower_transverse_inner-CHS-76x4",
+        "S005-frame_lower_transverse_transition-CHS-76x4",
+        "S005-frame_upper_chord_midspan-CHS-108x4",
+        "S005-frame_upper_chord_transition-CHS-108x4",
+        "S005-frame_web_diagonal_end-CHS-133x4",
+        "S005-frame_web_diagonal_transition-CHS-60x5",
+        "S005-truss_upper_plan_bracing_midspan-CHS-60x5",
+        "S005-truss_upper_plan_bracing_transition-CHS-60x5"
+      ],
+      "accepted_candidate_id": "S005-frame_lower_transverse_central_subdivided-CHS-60x4"
+    },
+    {
+      "iteration": 6,
+      "starting_section_vector_hash": "df4ec08a38bce4055f1ec556dac83a2d91c9fe1e6928bd9a0435ebb2f024d2b0",
+      "starting_mass_kg": 3500.872370657247,
+      "generated_candidate_ids": [
+        "S006-frame_lower_chord_end-CHS-60x4",
+        "S006-frame_lower_chord_midspan-CHS-89x4",
+        "S006-frame_lower_chord_transition-CHS-60x4",
+        "S006-frame_lower_transverse_inner-CHS-76x4",
+        "S006-frame_lower_transverse_transition-CHS-76x4",
+        "S006-frame_upper_chord_midspan-CHS-108x4",
+        "S006-frame_upper_chord_transition-CHS-108x4",
+        "S006-frame_web_diagonal_end-CHS-133x4",
+        "S006-frame_web_diagonal_transition-CHS-60x5",
+        "S006-truss_upper_plan_bracing_midspan-CHS-60x5",
+        "S006-truss_upper_plan_bracing_transition-CHS-60x5"
+      ],
+      "no_lower_section_groups": [
+        "frame_central_vertical_subdivided",
+        "frame_end_diaphragm_long",
+        "frame_end_diaphragm_short",
+        "frame_lower_transverse_central_subdivided",
+        "frame_lower_transverse_end",
+        "frame_upper_transverse_central_subdivided",
+        "frame_upper_transverse_inner",
+        "frame_upper_transverse_outer",
+        "frame_vertical_end",
+        "frame_vertical_midspan",
+        "frame_vertical_transition",
+        "frame_web_diagonal_midspan",
+        "truss_lower_plan_bracing_end",
+        "truss_lower_plan_bracing_midspan",
+        "truss_lower_plan_bracing_transition"
+      ],
+      "feasible_candidate_ids": [],
+      "rejected_candidate_ids": [
+        "S006-frame_lower_chord_end-CHS-60x4",
+        "S006-frame_lower_chord_midspan-CHS-89x4",
+        "S006-frame_lower_chord_transition-CHS-60x4",
+        "S006-frame_lower_transverse_inner-CHS-76x4",
+        "S006-frame_lower_transverse_transition-CHS-76x4",
+        "S006-frame_upper_chord_midspan-CHS-108x4",
+        "S006-frame_upper_chord_transition-CHS-108x4",
+        "S006-frame_web_diagonal_end-CHS-133x4",
+        "S006-frame_web_diagonal_transition-CHS-60x5",
+        "S006-truss_upper_plan_bracing_midspan-CHS-60x5",
+        "S006-truss_upper_plan_bracing_transition-CHS-60x5"
+      ],
+      "accepted_candidate_id": null
+    }
+  ]
+}

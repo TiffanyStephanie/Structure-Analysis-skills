@@ -1,0 +1,164 @@
+{
+  "source_commit": "7cf80541d7877243720f1b6744ce71fc220562d8",
+  "source_tag": "task1-baseline-m1",
+  "M_Task1_kg": 3697.3522012636263,
+  "hashes": {
+    "model_hash": "3efcd21d7a5d7d81d88e397db6740e2b47cdf42200a072382aa6a6116c439a96",
+    "topology_hash": "1f67aa12865c56ed2a3340bd19c0806856b54491091be20cdbe4834fed1d8305",
+    "group_hash": "6d66b4ef42e8cc3ce2e33229cef9119860e69488dc2131bfca93ef23f493a807",
+    "section_vector_hash": "3fae42e3f9901df80b7c811a7c2846c13b1a7f9a6676d1ff43d50cfd93674b97",
+    "report_hash": "141eae53ef1f6e81a1daaa076aec28ae93669681cec67c92ede3efe4d86e3c09"
+  },
+  "section_assignments": [
+    {
+      "group_id": "frame_central_vertical_subdivided",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "frame_end_diaphragm_long",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "frame_end_diaphragm_short",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "frame_lower_chord_end",
+      "section_id": "CHS-60x5",
+      "section_index": 1
+    },
+    {
+      "group_id": "frame_lower_chord_midspan",
+      "section_id": "CHS-108x4",
+      "section_index": 4
+    },
+    {
+      "group_id": "frame_lower_chord_transition",
+      "section_id": "CHS-60x5",
+      "section_index": 1
+    },
+    {
+      "group_id": "frame_lower_transverse_central_subdivided",
+      "section_id": "CHS-60x5",
+      "section_index": 1
+    },
+    {
+      "group_id": "frame_lower_transverse_end",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "frame_lower_transverse_inner",
+      "section_id": "CHS-89x4",
+      "section_index": 3
+    },
+    {
+      "group_id": "frame_lower_transverse_transition",
+      "section_id": "CHS-89x4",
+      "section_index": 3
+    },
+    {
+      "group_id": "frame_upper_chord_midspan",
+      "section_id": "CHS-108x5",
+      "section_index": 5
+    },
+    {
+      "group_id": "frame_upper_chord_transition",
+      "section_id": "CHS-108x5",
+      "section_index": 5
+    },
+    {
+      "group_id": "frame_upper_transverse_central_subdivided",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "frame_upper_transverse_inner",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "frame_upper_transverse_outer",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "frame_vertical_end",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "frame_vertical_midspan",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "frame_vertical_transition",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "frame_web_diagonal_end",
+      "section_id": "CHS-159x4",
+      "section_index": 7
+    },
+    {
+      "group_id": "frame_web_diagonal_midspan",
+      "section_id": "CHS-60x5",
+      "section_index": 1
+    },
+    {
+      "group_id": "frame_web_diagonal_transition",
+      "section_id": "CHS-89x4",
+      "section_index": 3
+    },
+    {
+      "group_id": "truss_lower_plan_bracing_end",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "truss_lower_plan_bracing_midspan",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "truss_lower_plan_bracing_transition",
+      "section_id": "CHS-60x4",
+      "section_index": 0
+    },
+    {
+      "group_id": "truss_upper_plan_bracing_midspan",
+      "section_id": "CHS-89x4",
+      "section_index": 3
+    },
+    {
+      "group_id": "truss_upper_plan_bracing_transition",
+      "section_id": "CHS-89x4",
+      "section_index": 3
+    }
+  ],
+  "evaluation": {
+    "total_mass_kg": 3697.3522012636263,
+    "max_strength_utilization": 0.8936567313465552,
+    "max_strength_member_id": 5,
+    "max_stability_utilization": 0.9958726099625066,
+    "max_stability_member_id": 9,
+    "max_abs_UY_m": 0.045558043895423984,
+    "max_abs_UY_node_id": 27,
+    "member_record_count": 94,
+    "group_control_count": 26,
+    "rank_Kff": 164,
+    "size_Kff": 164,
+    "minimum_singular_value": 25110.75371328153,
+    "force_balance_error": 6.907369284880433e-15,
+    "moment_balance_error": 1.3553224663486025e-15,
+    "feasible": true,
+    "rejection_reasons": [],
+    "section_vector_hash": "3fae42e3f9901df80b7c811a7c2846c13b1a7f9a6676d1ff43d50cfd93674b97",
+    "result_hash": "3ff4e3b06c0871783551a546cf131fda8501bcaed3ba3d85fed2c2417c4cf2fa"
+  }
+}

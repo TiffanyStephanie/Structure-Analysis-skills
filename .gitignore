@@ -28,3 +28,13 @@ results/task1/*
 !results/task2/
 results/task2/*
 !results/task2/batch_a_baseline_gate.json
+!results/task2/section_search/
+results/task2/section_search/*
+!results/task2/section_search/baseline.json
+!results/task2/section_search/candidate_evaluations.csv
+!results/task2/section_search/accepted_steps.csv
+!results/task2/section_search/rejected_candidates.csv
+!results/task2/section_search/search_history.json
+!results/task2/section_search/section_optimized_assignments.csv
+!results/task2/section_search/section_optimized_member_checks.csv
+!results/task2/section_search/section_optimized_summary.json
