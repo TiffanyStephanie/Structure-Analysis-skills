@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "variant_id": "M1",
+  "description": "Selected baseline using subdivided members at central connection nodes",
+  "base_model": "data/model.json",
+  "base_model_sha256": "3efcd21d7a5d7d81d88e397db6740e2b47cdf42200a072382aa6a6116c439a96",
+  "inactive_element_ids": [62, 68, 93],
+  "inactive_elements": [
+    {
+      "element_id": 62,
+      "topology_status": "replaced_by_subdivided_members",
+      "replacement_members": [89, 91]
+    },
+    {
+      "element_id": 68,
+      "topology_status": "replaced_by_subdivided_members",
+      "replacement_members": [90, 92]
+    },
+    {
+      "element_id": 93,
+      "topology_status": "replaced_by_subdivided_members",
+      "replacement_members": [94, 95]
+    }
+  ],
+  "intentional_unconnected_crossings": [
+    [17, 21], [18, 22], [19, 23], [20, 24],
+    [41, 45], [42, 46], [43, 47], [44, 48],
+    [71, 96], [72, 77], [73, 78], [74, 79], [75, 80], [76, 81],
+    [82, 97], [83, 86], [84, 87], [85, 88]
+  ],
+  "element_family_overrides": {
+    "FRAME3D": [59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 89, 90, 91, 92, 94, 95],
+    "TRUSS3D": [71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 96, 97]
+  },
+  "expected": {
+    "active_elements": 94,
+    "FRAME3D": 74,
+    "TRUSS3D": 20,
+    "mechanism_count": 0
+  }
+}

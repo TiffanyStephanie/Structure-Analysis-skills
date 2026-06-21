@@ -13,3 +13,4 @@ results/*
 !results/model_xy.png
 !results/model_xz.png
 !results/model_yz.png
+!results/m1_feasibility.json

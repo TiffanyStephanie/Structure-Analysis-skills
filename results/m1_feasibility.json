@@ -1,0 +1,616 @@
+{
+  "status": "passed",
+  "scope": "M1 baseline feasibility only; not a section design or modal result",
+  "data_levels": {
+    "original_model_records": 97,
+    "m1_deduplicated_physical_members": 94,
+    "task2_optimization_removed_members": 0,
+    "deduplication_is_not_weight_optimization": true
+  },
+  "variant": {
+    "variant_id": "M1",
+    "base_model_sha256": "3efcd21d7a5d7d81d88e397db6740e2b47cdf42200a072382aa6a6116c439a96",
+    "variant_sha256": "1f67aa12865c56ed2a3340bd19c0806856b54491091be20cdbe4834fed1d8305",
+    "inactive_element_ids": [
+      62,
+      68,
+      93
+    ],
+    "inactive_elements": [
+      {
+        "element_id": 62,
+        "topology_status": "replaced_by_subdivided_members",
+        "replacement_members": [
+          89,
+          91
+        ]
+      },
+      {
+        "element_id": 68,
+        "topology_status": "replaced_by_subdivided_members",
+        "replacement_members": [
+          90,
+          92
+        ]
+      },
+      {
+        "element_id": 93,
+        "topology_status": "replaced_by_subdivided_members",
+        "replacement_members": [
+          94,
+          95
+        ]
+      }
+    ],
+    "intentional_unconnected_crossings": [
+      [
+        17,
+        21
+      ],
+      [
+        18,
+        22
+      ],
+      [
+        19,
+        23
+      ],
+      [
+        20,
+        24
+      ],
+      [
+        41,
+        45
+      ],
+      [
+        42,
+        46
+      ],
+      [
+        43,
+        47
+      ],
+      [
+        44,
+        48
+      ],
+      [
+        71,
+        96
+      ],
+      [
+        72,
+        77
+      ],
+      [
+        73,
+        78
+      ],
+      [
+        74,
+        79
+      ],
+      [
+        75,
+        80
+      ],
+      [
+        76,
+        81
+      ],
+      [
+        82,
+        97
+      ],
+      [
+        83,
+        86
+      ],
+      [
+        84,
+        87
+      ],
+      [
+        85,
+        88
+      ]
+    ],
+    "effective_counts": {
+      "active_elements": 94,
+      "FRAME3D": 74,
+      "TRUSS3D": 20
+    },
+    "expected_mechanism_count": 0
+  },
+  "variant_file": "data\\model_variants\\m1.json",
+  "variant_file_sha256": "1f67aa12865c56ed2a3340bd19c0806856b54491091be20cdbe4834fed1d8305",
+  "material": {
+    "E": 206000000000.0,
+    "nu": 0.3,
+    "rho": 7850.0,
+    "name": "Q235-debug"
+  },
+  "debug_section": {
+    "A": 0.028902652413026097,
+    "Iy": 0.0007659202889451911,
+    "Iz": 0.0007659202889451911,
+    "J": 0.0015318405778903823,
+    "name": "CHS-480x20-debug-only",
+    "debug_only": true
+  },
+  "dof_count": 174,
+  "free_dof_count": 164,
+  "active_element_count": 94,
+  "frame_element_count": 74,
+  "truss_element_count": 20,
+  "stiffness_diagnostics": {
+    "symmetric": true,
+    "symmetry_residual": 4.066947420263004e-18,
+    "rank": 164,
+    "eigen_rank": 164,
+    "size": 164,
+    "full_rank": true,
+    "zero_mode_count": 0,
+    "minimum_eigenvalue": 14921338.43486191,
+    "maximum_eigenvalue": 8979525203.13502,
+    "minimum_singular_value": 14921338.434862278,
+    "maximum_singular_value": 8979525203.135021,
+    "condition_number": 601.7908676446357,
+    "lowest_ten_eigenvalues": [
+      14921338.43486191,
+      38943324.81447916,
+      48257260.40583987,
+      52595713.77769291,
+      76759340.12436204,
+      84882715.86660306,
+      91931583.2409912,
+      99239997.25177076,
+      105171888.2156561,
+      133627192.28834353
+    ],
+    "lowest_ten_singular_values": [
+      14921338.434862278,
+      38943324.8144794,
+      48257260.40584093,
+      52595713.77769292,
+      76759340.12436137,
+      84882715.8666029,
+      91931583.24099115,
+      99239997.25177184,
+      105171888.21565568,
+      133627192.28834325
+    ],
+    "zero_tolerance": 0.008979525203135021,
+    "minimum_to_maximum_ratio": 0.0016617068383139482
+  },
+  "geometry_audit": {
+    "duplicate_node_pairs": [],
+    "zero_length_element_ids": [],
+    "isolated_node_ids": [],
+    "collinear_overlaps": [],
+    "intentional_unconnected_crossings": [
+      [
+        17,
+        21
+      ],
+      [
+        18,
+        22
+      ],
+      [
+        19,
+        23
+      ],
+      [
+        20,
+        24
+      ],
+      [
+        41,
+        45
+      ],
+      [
+        42,
+        46
+      ],
+      [
+        43,
+        47
+      ],
+      [
+        44,
+        48
+      ],
+      [
+        71,
+        96
+      ],
+      [
+        72,
+        77
+      ],
+      [
+        73,
+        78
+      ],
+      [
+        74,
+        79
+      ],
+      [
+        75,
+        80
+      ],
+      [
+        76,
+        81
+      ],
+      [
+        82,
+        97
+      ],
+      [
+        83,
+        86
+      ],
+      [
+        84,
+        87
+      ],
+      [
+        85,
+        88
+      ]
+    ],
+    "unapproved_intersections_without_node": [],
+    "missing_approved_crossings": []
+  },
+  "m0_failure_control": {
+    "active_element_count": 97,
+    "dof_count": 165,
+    "free_dof_count": 155,
+    "stiffness_diagnostics": {
+      "symmetric": true,
+      "symmetry_residual": 4.066947420263004e-18,
+      "rank": 150,
+      "eigen_rank": 150,
+      "size": 155,
+      "full_rank": false,
+      "zero_mode_count": 5,
+      "minimum_eigenvalue": -3.9709335498700875e-07,
+      "maximum_eigenvalue": 8930919595.625069,
+      "minimum_singular_value": 1.8661484811453708e-12,
+      "maximum_singular_value": 8930919595.62506,
+      "condition_number": 4.785749733131418e+21,
+      "lowest_ten_eigenvalues": [
+        -3.9709335498700875e-07,
+        -2.7524184762448573e-07,
+        -1.9291225207616546e-08,
+        3.473378708285175e-07,
+        4.709775270257635e-07,
+        18927768.92880873,
+        25615066.998516407,
+        41513799.55945354,
+        70560343.52001183,
+        94167473.95035778
+      ],
+      "lowest_ten_singular_values": [
+        1.8661484811453708e-12,
+        4.414191464907162e-08,
+        1.455399606845201e-07,
+        3.488830268294882e-07,
+        4.085008406130474e-07,
+        18927768.928807214,
+        25615066.998515233,
+        41513799.55945302,
+        70560343.52001034,
+        94167473.95036043
+      ],
+      "zero_tolerance": 0.008930919595625059,
+      "minimum_to_maximum_ratio": -4.446276228727115e-17
+    }
+  },
+  "diagnostic_load_cases": {
+    "baseline_vertical": {
+      "linear_residual": 2.6345165172030402e-14,
+      "maximum_translation_m": 0.001641055562524234,
+      "displacement_norm": 0.006916027252804638,
+      "spectral_bound": 0.12715793589052388,
+      "equilibrium": {
+        "force_vector_N": [
+          -2.9206394869557627e-09,
+          5.838955985382199e-10,
+          -3.4241046944529365e-11
+        ],
+        "moment_vector_Nm": [
+          -5.092220130814391e-09,
+          -7.457651498949148e-09,
+          1.3797891456534303e-08
+        ],
+        "relative_force_residual": 4.9643846916627e-15,
+        "relative_moment_residual": 1.1451577983133866e-15
+      },
+      "stiffness_diagnostics": {
+        "symmetric": true,
+        "symmetry_residual": 4.066947420263004e-18,
+        "rank": 164,
+        "eigen_rank": 164,
+        "size": 164,
+        "full_rank": true,
+        "zero_mode_count": 0,
+        "minimum_eigenvalue": 14921338.43486191,
+        "maximum_eigenvalue": 8979525203.13502,
+        "minimum_singular_value": 14921338.434862278,
+        "maximum_singular_value": 8979525203.135021,
+        "condition_number": 601.7908676446357,
+        "lowest_ten_eigenvalues": [
+          14921338.43486191,
+          38943324.81447916,
+          48257260.40583987,
+          52595713.77769291,
+          76759340.12436204,
+          84882715.86660306,
+          91931583.2409912,
+          99239997.25177076,
+          105171888.2156561,
+          133627192.28834353
+        ],
+        "lowest_ten_singular_values": [
+          14921338.434862278,
+          38943324.8144794,
+          48257260.40584093,
+          52595713.77769292,
+          76759340.12436137,
+          84882715.8666029,
+          91931583.24099115,
+          99239997.25177184,
+          105171888.21565568,
+          133627192.28834325
+        ],
+        "zero_tolerance": 0.008979525203135021,
+        "minimum_to_maximum_ratio": 0.0016617068383139482
+      }
+    },
+    "unit_longitudinal": {
+      "linear_residual": 9.793789621563171e-15,
+      "maximum_translation_m": 8.647374019935499e-09,
+      "displacement_norm": 4.564161283689896e-08,
+      "spectral_bound": 2.1192989315087316e-06,
+      "equilibrium": {
+        "force_vector_N": [
+          -1.2320006126387284e-14,
+          4.898859096158503e-15,
+          9.617323463384304e-16
+        ],
+        "moment_vector_Nm": [
+          -1.8804756826167262e-14,
+          -5.22064102241393e-14,
+          7.645706984193978e-14
+        ],
+        "relative_force_residual": 1.3293092210025052e-15,
+        "relative_moment_residual": 3.9363008925024237e-16
+      },
+      "stiffness_diagnostics": {
+        "symmetric": true,
+        "symmetry_residual": 4.066947420263004e-18,
+        "rank": 164,
+        "eigen_rank": 164,
+        "size": 164,
+        "full_rank": true,
+        "zero_mode_count": 0,
+        "minimum_eigenvalue": 14921338.43486191,
+        "maximum_eigenvalue": 8979525203.13502,
+        "minimum_singular_value": 14921338.434862278,
+        "maximum_singular_value": 8979525203.135021,
+        "condition_number": 601.7908676446357,
+        "lowest_ten_eigenvalues": [
+          14921338.43486191,
+          38943324.81447916,
+          48257260.40583987,
+          52595713.77769291,
+          76759340.12436204,
+          84882715.86660306,
+          91931583.2409912,
+          99239997.25177076,
+          105171888.2156561,
+          133627192.28834353
+        ],
+        "lowest_ten_singular_values": [
+          14921338.434862278,
+          38943324.8144794,
+          48257260.40584093,
+          52595713.77769292,
+          76759340.12436137,
+          84882715.8666029,
+          91931583.24099115,
+          99239997.25177184,
+          105171888.21565568,
+          133627192.28834325
+        ],
+        "zero_tolerance": 0.008979525203135021,
+        "minimum_to_maximum_ratio": 0.0016617068383139482
+      }
+    },
+    "unit_transverse": {
+      "linear_residual": 9.497536693028483e-15,
+      "maximum_translation_m": 1.2082914560148063e-08,
+      "displacement_norm": 3.7222062187581244e-08,
+      "spectral_bound": 2.1192989315087316e-06,
+      "equilibrium": {
+        "force_vector_N": [
+          2.09731899195175e-15,
+          3.5310451168569787e-16,
+          1.2996548282018239e-14
+        ],
+        "moment_vector_Nm": [
+          2.7619934868132413e-14,
+          -1.5764548303611895e-13,
+          2.764852906924011e-15
+        ],
+        "relative_force_residual": 1.3169422804246415e-15,
+        "relative_moment_residual": 6.669609185958109e-16
+      },
+      "stiffness_diagnostics": {
+        "symmetric": true,
+        "symmetry_residual": 4.066947420263004e-18,
+        "rank": 164,
+        "eigen_rank": 164,
+        "size": 164,
+        "full_rank": true,
+        "zero_mode_count": 0,
+        "minimum_eigenvalue": 14921338.43486191,
+        "maximum_eigenvalue": 8979525203.13502,
+        "minimum_singular_value": 14921338.434862278,
+        "maximum_singular_value": 8979525203.135021,
+        "condition_number": 601.7908676446357,
+        "lowest_ten_eigenvalues": [
+          14921338.43486191,
+          38943324.81447916,
+          48257260.40583987,
+          52595713.77769291,
+          76759340.12436204,
+          84882715.86660306,
+          91931583.2409912,
+          99239997.25177076,
+          105171888.2156561,
+          133627192.28834353
+        ],
+        "lowest_ten_singular_values": [
+          14921338.434862278,
+          38943324.8144794,
+          48257260.40584093,
+          52595713.77769292,
+          76759340.12436137,
+          84882715.8666029,
+          91931583.24099115,
+          99239997.25177184,
+          105171888.21565568,
+          133627192.28834325
+        ],
+        "zero_tolerance": 0.008979525203135021,
+        "minimum_to_maximum_ratio": 0.0016617068383139482
+      }
+    },
+    "unit_torsion": {
+      "linear_residual": 1.039929149686379e-14,
+      "maximum_translation_m": 1.1839397803064162e-08,
+      "displacement_norm": 4.5863356762600133e-08,
+      "spectral_bound": 2.1192989315087316e-06,
+      "equilibrium": {
+        "force_vector_N": [
+          -4.490758159346729e-15,
+          -1.196473578993362e-14,
+          6.652664530371055e-16
+        ],
+        "moment_vector_Nm": [
+          1.9982581071283096e-14,
+          -2.9214890022529715e-14,
+          -1.5333477768310907e-13
+        ],
+        "relative_force_residual": 1.2797046175668597e-15,
+        "relative_moment_residual": 6.556957632136332e-16
+      },
+      "stiffness_diagnostics": {
+        "symmetric": true,
+        "symmetry_residual": 4.066947420263004e-18,
+        "rank": 164,
+        "eigen_rank": 164,
+        "size": 164,
+        "full_rank": true,
+        "zero_mode_count": 0,
+        "minimum_eigenvalue": 14921338.43486191,
+        "maximum_eigenvalue": 8979525203.13502,
+        "minimum_singular_value": 14921338.434862278,
+        "maximum_singular_value": 8979525203.135021,
+        "condition_number": 601.7908676446357,
+        "lowest_ten_eigenvalues": [
+          14921338.43486191,
+          38943324.81447916,
+          48257260.40583987,
+          52595713.77769291,
+          76759340.12436204,
+          84882715.86660306,
+          91931583.2409912,
+          99239997.25177076,
+          105171888.2156561,
+          133627192.28834353
+        ],
+        "lowest_ten_singular_values": [
+          14921338.434862278,
+          38943324.8144794,
+          48257260.40584093,
+          52595713.77769292,
+          76759340.12436137,
+          84882715.8666029,
+          91931583.24099115,
+          99239997.25177184,
+          105171888.21565568,
+          133627192.28834325
+        ],
+        "zero_tolerance": 0.008979525203135021,
+        "minimum_to_maximum_ratio": 0.0016617068383139482
+      }
+    },
+    "unit_asymmetric_vertical": {
+      "linear_residual": 1.629760945626587e-14,
+      "maximum_translation_m": 1.9595161922567374e-08,
+      "displacement_norm": 6.202813202393714e-08,
+      "spectral_bound": 1.4985706458312287e-06,
+      "equilibrium": {
+        "force_vector_N": [
+          -7.40033034851706e-15,
+          2.6575963651964685e-15,
+          -1.2713354674565025e-15
+        ],
+        "moment_vector_Nm": [
+          8.694434061595757e-15,
+          -3.0433012880581867e-14,
+          2.3237292626527567e-14
+        ],
+        "relative_force_residual": 1.5930348593587143e-15,
+        "relative_moment_residual": 3.2720759054331955e-16
+      },
+      "stiffness_diagnostics": {
+        "symmetric": true,
+        "symmetry_residual": 4.066947420263004e-18,
+        "rank": 164,
+        "eigen_rank": 164,
+        "size": 164,
+        "full_rank": true,
+        "zero_mode_count": 0,
+        "minimum_eigenvalue": 14921338.43486191,
+        "maximum_eigenvalue": 8979525203.13502,
+        "minimum_singular_value": 14921338.434862278,
+        "maximum_singular_value": 8979525203.135021,
+        "condition_number": 601.7908676446357,
+        "lowest_ten_eigenvalues": [
+          14921338.43486191,
+          38943324.81447916,
+          48257260.40583987,
+          52595713.77769291,
+          76759340.12436204,
+          84882715.86660306,
+          91931583.2409912,
+          99239997.25177076,
+          105171888.2156561,
+          133627192.28834353
+        ],
+        "lowest_ten_singular_values": [
+          14921338.434862278,
+          38943324.8144794,
+          48257260.40584093,
+          52595713.77769292,
+          76759340.12436137,
+          84882715.8666029,
+          91931583.24099115,
+          99239997.25177184,
+          105171888.21565568,
+          133627192.28834325
+        ],
+        "zero_tolerance": 0.008979525203135021,
+        "minimum_to_maximum_ratio": 0.0016617068383139482
+      }
+    }
+  }
+}

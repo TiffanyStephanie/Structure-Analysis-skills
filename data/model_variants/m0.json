@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "variant_id": "M0",
+  "description": "Original audited model retained as the five-mechanism failure control",
+  "base_model": "data/model.json",
+  "base_model_sha256": "3efcd21d7a5d7d81d88e397db6740e2b47cdf42200a072382aa6a6116c439a96",
+  "inactive_element_ids": [],
+  "element_family_overrides": {
+    "FRAME3D": [],
+    "TRUSS3D": []
+  },
+  "expected": {
+    "active_elements": 97,
+    "FRAME3D": 58,
+    "TRUSS3D": 39,
+    "mechanism_count": 5
+  }
+}
