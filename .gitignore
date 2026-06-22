@@ -57,3 +57,17 @@ results/task2/topology_audit/*
 !results/task2/topology_audit/symmetry_groups.csv
 !results/task2/topology_audit/member_topology_metrics.csv
 !results/task2/topology_audit/topology_screening_rules.json
+!results/task2/topology_single_delete/
+results/task2/topology_single_delete/*
+!results/task2/topology_single_delete/baseline.json
+!results/task2/topology_single_delete/candidate_summary.csv
+!results/task2/topology_single_delete/quick_gate_results.csv
+!results/task2/topology_single_delete/matrix_gate_results.csv
+!results/task2/topology_single_delete/diagnostic_gate_results.csv
+!results/task2/topology_single_delete/stiffness_degradation_results.csv
+!results/task2/topology_single_delete/reoptimization_history.csv
+!results/task2/topology_single_delete/candidate_member_checks.csv
+!results/task2/topology_single_delete/candidate_section_assignments.csv
+!results/task2/topology_single_delete/candidate_results/
+!results/task2/topology_single_delete/candidate_results/**
+!results/task2/topology_single_delete/t1_summary.json

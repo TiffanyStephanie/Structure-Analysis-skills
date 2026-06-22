@@ -374,8 +374,10 @@ def evaluate_member_design(
                 system, state, displacement, section, group_id, fy, effective_k
             )
         records.append(record)
-    if len(records) != 94:
-        raise ValueError(f"Expected 94 member checks, found {len(records)}")
+    if len(records) != len(system.elements):
+        raise ValueError(
+            f"Expected {len(system.elements)} active member checks, found {len(records)}"
+        )
     controls = {
         group_id: {
             "member_id": control["member_id"],

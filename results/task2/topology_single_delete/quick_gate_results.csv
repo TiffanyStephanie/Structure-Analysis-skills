@@ -1,0 +1,13 @@
+topology_group_id,passed,reasons,remaining_member_count,expected_remaining_member_count
+BLUE_Y180_01A,True,[],92,92
+BLUE_Y180_01B,True,[],92,92
+BLUE_Y180_02A,True,[],92,92
+BLUE_Y180_02B,True,[],92,92
+BLUE_Y180_03A,True,[],92,92
+BLUE_Y180_03B,True,[],92,92
+BLUE_Y180_04A,True,[],92,92
+BLUE_Y180_04B,True,[],92,92
+RED_XZ_01,True,[],90,90
+RED_XZ_02,True,[],90,90
+RED_XZ_03,True,[],90,90
+RED_XZ_04,True,[],90,90

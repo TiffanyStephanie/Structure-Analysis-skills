@@ -1,0 +1,10 @@
+{
+  "algorithm_version": "t1-single-delete-v1",
+  "source_commit": "bb13c35d74e83b193ce42db5bbdb4a2b72f45b0d",
+  "config_hash": "0c7158ece8903ec6e19788e41491a5005f54828d9324b2296896164040554872",
+  "frozen_hashes_hash": "8d70c43f45d2aa32534b096c4bae0635efc0de7fae93a2276f9b532aa81b7cf1",
+  "topology_hash": "5f5245de79512426bd02b38632c81df544ab8feac25dfe6490f716dd46f4bc6b",
+  "section_vector_hash": "452c0b69a6f417b09c4d4f2950cbe703ca0f5323a59fe5b8db6975d5137427d0",
+  "result_hash": "8107739552e36d0bc2bc614d98a0e5cf48abc8f3b946f38acace50e408c3a126",
+  "status": "complete"
+}

@@ -1,0 +1,60 @@
+[
+  {
+    "case_id": "full_symmetric",
+    "force_balance_error": 4.466863130173366e-15,
+    "load_nodes": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "max_abs_UY_m": 0.04676209451656036,
+    "max_abs_UZ_m": 0.001803230304696935,
+    "max_translation_m": 0.04797762175406,
+    "moment_balance_error": 1.0477175514126306e-15,
+    "self_weight_N": 33550.52631600273,
+    "solve_residual_error": 2.220973688401998e-14
+  },
+  {
+    "case_id": "left_half_including_midspan",
+    "force_balance_error": 4.460101890417946e-15,
+    "load_nodes": [
+      2,
+      3,
+      4,
+      14,
+      15,
+      16
+    ],
+    "max_abs_UY_m": 0.03319664559853173,
+    "max_abs_UZ_m": 0.0011533118712403706,
+    "max_translation_m": 0.03420343418413858,
+    "moment_balance_error": 6.668872299815004e-16,
+    "self_weight_N": 33550.52631600273,
+    "solve_residual_error": 1.6912758242259455e-14
+  },
+  {
+    "case_id": "right_half_including_midspan",
+    "force_balance_error": 6.834419373991218e-15,
+    "load_nodes": [
+      4,
+      5,
+      6,
+      16,
+      17,
+      18
+    ],
+    "max_abs_UY_m": 0.03319665458320495,
+    "max_abs_UZ_m": 0.0012246305669857916,
+    "max_translation_m": 0.0338573901765724,
+    "moment_balance_error": 9.65876328999925e-16,
+    "self_weight_N": 33550.52631600273,
+    "solve_residual_error": 1.9360070213966838e-14
+  }
+]
