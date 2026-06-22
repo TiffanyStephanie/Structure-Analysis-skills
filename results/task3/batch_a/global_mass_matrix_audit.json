@@ -1,0 +1,33 @@
+{
+  "full_shape": [
+    174,
+    174
+  ],
+  "free_shape": [
+    164,
+    164
+  ],
+  "Kff_shape": [
+    164,
+    164
+  ],
+  "full_symmetry_relative": 1.2613449322000388e-17,
+  "free_symmetry_relative": 1.2613449322000389e-17,
+  "minimum_mass_eigenvalue": 0.00580248044293865,
+  "negative_mass_direction_count": 0,
+  "zero_mass_dof_count": 0,
+  "zero_tolerance": 2.523945675870734e-10,
+  "usable_by_symmetric_generalized_solver": true,
+  "physical_member_mass_kg": 3313.865928233487,
+  "full_directional_mass_kg": {
+    "UX": 3313.8659282334866,
+    "UY": 3313.8659282334866,
+    "UZ": 3313.8659282334866
+  },
+  "free_directional_mass_kg": {
+    "UX": 3074.3534123302406,
+    "UY": 2837.274143282116,
+    "UZ": 2842.696827932492
+  },
+  "directional_mass_explanation": "r_f^T Mff r_f excludes constrained support translations and need not equal physical member mass"
+}

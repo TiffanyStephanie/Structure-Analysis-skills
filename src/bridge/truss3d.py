@@ -26,7 +26,10 @@ def element_matrices(
         [[projection, -projection], [-projection, projection]]
     )
     total_mass = material.rho * section.A * length
-    mass = np.eye(6) * total_mass / 2.0
+    identity = np.eye(3)
+    mass = total_mass / 6.0 * np.block(
+        [[2.0 * identity, identity], [identity, 2.0 * identity]]
+    )
     return stiffness, mass, direction, length
 
 

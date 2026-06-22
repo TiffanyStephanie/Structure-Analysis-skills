@@ -1,0 +1,14 @@
+schema_version: 1
+source_tag: task2-final-topology
+source_commit: 8424563ecdca38267ba3a0db3e1d44be0afe8bab
+task2_final_config: data/task2_final.yaml
+task2_final_audit: results/task2/final/final_audit.json
+mass_assumption:
+  structural_members_only: true
+  include_deck_or_equipment: false
+  static_load_vectors_are_mass: false
+modal_equation: Kff_phi_equals_lambda_Mff_phi
+requested_modes: 5
+initial_eigenpairs: 15
+effective_modal_mass_formula: "(phi^T M r)^2 / (phi^T M phi)"
+algorithm_version: task3-batch-a-v1
