@@ -259,6 +259,7 @@ def analyze_dynamic_assignment(
     vertical_load_per_node_N: float,
     t0_rules: Mapping[str, Any],
     gates: Mapping[str, Any],
+    K_factor: float = 1.0,
 ) -> DynamicAnalysis:
     group_sections, element_sections = _element_sections(groups, indices, chain)
     system = assemble_system(model, _material(analysis_config), element_sections)
@@ -274,7 +275,7 @@ def analyze_dynamic_assignment(
     if matrix["full_rank"] and not matrix["isolated_free_dofs"]:
         design_config = {
             "design_groups": {key: list(value) for key, value in groups.items()},
-            "design_basis": {"fy_Pa": 235.0e6, "effective_length_factor_K": 1.0},
+            "design_basis": {"fy_Pa": 235.0e6, "effective_length_factor_K": K_factor},
         }
         for case_id, nodes in design_cases.items():
             loads = self_weight.global_vector.copy()
@@ -309,7 +310,7 @@ def analyze_dynamic_assignment(
                     frame_local_line_loads=self_weight.frame_local_line_loads,
                     frame_local_equivalent_loads=self_weight.frame_local_equivalent_vectors,
                 ),
-                K=1.0,
+                K=K_factor,
             )
             case_members[case_id] = design.members
             translations = {

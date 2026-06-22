@@ -84,3 +84,13 @@ results/task2/topology_pair_trial/*
 !results/task2/topology_pair_trial/candidate_results/
 !results/task2/topology_pair_trial/candidate_results/**
 !results/task2/topology_pair_trial/t2a_summary.json
+!results/task2/final/
+results/task2/final/*
+!results/task2/final/final_topology.json
+!results/task2/final/final_active_members.csv
+!results/task2/final/final_deleted_members.csv
+!results/task2/final/final_section_assignments.csv
+!results/task2/final/final_member_checks.csv
+!results/task2/final/final_design_case_envelope.csv
+!results/task2/final/final_sensitivity.csv
+!results/task2/final/final_audit.json

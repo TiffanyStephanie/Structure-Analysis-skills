@@ -1,0 +1,38 @@
+schema_version: 1
+source_commit: b65b84bf84cc5a18af19e6f64f6a65ec6ee9df62
+baseline_config: data/task2_optimization.yaml
+t0_candidates: results/task2/topology_audit/topology_candidate_groups.csv
+t0_mandatory: results/task2/topology_audit/mandatory_members.csv
+t0_rules: results/task2/topology_audit/topology_screening_rules.json
+t2a_summary: results/task2/topology_pair_trial/t2a_summary.json
+t2a_assignments: results/task2/topology_pair_trial/candidate_section_assignments.csv
+final_candidate_id: PAIR_RED_XZ_01__RED_XZ_03
+final_topology_groups: [RED_XZ_01, RED_XZ_03]
+course_frozen_masses:
+  M_Task1_kg: 3697.352201
+  M_section_kg: 3500.872371
+design_cases:
+  full_symmetric: [2, 3, 4, 5, 6, 14, 15, 16, 17, 18]
+  left_half_including_midspan: [2, 3, 4, 14, 15, 16]
+  right_half_including_midspan: [4, 5, 6, 16, 17, 18]
+sensitivity:
+  - {case_id: load_45_K_1_0, load_per_node_N: -45000.0, K: 1.0}
+  - {case_id: load_60_K_0_8, load_per_node_N: -60000.0, K: 0.8}
+  - {case_id: load_60_K_1_0, load_per_node_N: -60000.0, K: 1.0}
+  - {case_id: load_60_K_1_2, load_per_node_N: -60000.0, K: 1.2}
+gates:
+  strength_limit: 1.0
+  stability_limit: 1.0
+  vertical_displacement_limit_m: 0.06
+  force_balance_relative: 1.0e-10
+  moment_balance_relative: 1.0e-10
+  solve_residual_relative: 1.0e-10
+  matrix_symmetry_relative: 1.0e-12
+  minimum_singular_value: 21313.046175990145
+  coupling_baseline: 0.2732380385478417
+  coupling_limit_relative_10_percent: 0.3005618424026259
+tolerances:
+  mass_absolute_kg: 1.0e-6
+  displacement_absolute_m: 1.0e-9
+  utilization_absolute: 1.0e-9
+algorithm_version: task2-final-v1
