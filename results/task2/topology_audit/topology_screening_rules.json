@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "scope": "T0 audit only; no members deleted and no deleted-topology FEA",
+  "fixed_baseline": {
+    "M_section_kg": 3500.872370657247,
+    "stiffness_diagnostics": {
+      "symmetric": true,
+      "symmetry_residual": 1.165286606141773e-17,
+      "rank": 164,
+      "eigen_rank": 164,
+      "size": 164,
+      "full_rank": true,
+      "zero_mode_count": 0,
+      "minimum_eigenvalue": 23681.16241776667,
+      "maximum_eigenvalue": 369168861.0700984,
+      "minimum_singular_value": 23681.162417766827,
+      "maximum_singular_value": 369168861.0700986,
+      "condition_number": 15589.135978947093,
+      "lowest_ten_eigenvalues": [
+        23681.16241776667,
+        27261.929702850222,
+        36721.26876867119,
+        38769.4911243243,
+        52387.12198409764,
+        82796.51646258566,
+        95723.6195064152,
+        116082.58157848238,
+        116109.47488258078,
+        139996.1129834058
+      ],
+      "lowest_ten_singular_values": [
+        23681.162417766827,
+        27261.92970283498,
+        36721.268768670954,
+        38769.49112432457,
+        52387.121984097816,
+        82796.51646258618,
+        95723.61950641465,
+        116082.58157848043,
+        116109.474882579,
+        139996.11298340306
+      ],
+      "zero_tolerance": 0.0003691688610700986,
+      "minimum_to_maximum_ratio": 6.414723698288855e-05
+    },
+    "unit_load_flexibilities": {
+      "unit_transverse": 4.030467731496862e-06,
+      "unit_torsion": 3.543293045913979e-06,
+      "node_25_UX": 2.025770695815719e-05,
+      "node_25_UY": 1.1980489381761005e-05,
+      "node_25_UZ": 9.371967688930578e-08,
+      "node_26_UX": 1.9970653279205505e-05,
+      "node_26_UY": 1.1980296251805834e-05,
+      "node_26_UZ": 1.0668221936585877e-07,
+      "node_27_UX": 2.518353595425726e-05,
+      "node_27_UY": 1.1980396553965376e-05,
+      "node_27_UZ": 8.830798014540181e-06
+    },
+    "lateral_torsional_cross_flexibility": -1.0325769335863862e-06,
+    "lateral_torsional_coupling_coefficient": 0.2732380385478417,
+    "baseline_response_hash": "c93a47f68d643006c112b11d0e488b485745861919ee5c8d6d6a746743dc96e0"
+  },
+  "hard_gates_for_future_candidates": {
+    "minimum_singular_value_ratio": 0.9,
+    "minimum_singular_value_floor": 21313.046175990145,
+    "flexibility_limits": {
+      "unit_transverse": {
+        "baseline": 4.030467731496862e-06,
+        "absolute_tolerance": 9.376423378543361e-18,
+        "maximum_candidate": 4.433514504655925e-06
+      },
+      "unit_torsion": {
+        "baseline": 3.543293045913979e-06,
+        "absolute_tolerance": 9.376423378543361e-18,
+        "maximum_candidate": 3.897622350514754e-06
+      },
+      "node_25_UX": {
+        "baseline": 2.025770695815719e-05,
+        "absolute_tolerance": 2.0257706958157188e-17,
+        "maximum_candidate": 2.2283477653993168e-05
+      },
+      "node_25_UY": {
+        "baseline": 1.1980489381761005e-05,
+        "absolute_tolerance": 1.1980489381761005e-17,
+        "maximum_candidate": 1.3178538319949088e-05
+      },
+      "node_25_UZ": {
+        "baseline": 9.371967688930578e-08,
+        "absolute_tolerance": 9.376423378543361e-19,
+        "maximum_candidate": 1.03091644579174e-07
+      },
+      "node_26_UX": {
+        "baseline": 1.9970653279205505e-05,
+        "absolute_tolerance": 1.9970653279205504e-17,
+        "maximum_candidate": 2.1967718607146026e-05
+      },
+      "node_26_UY": {
+        "baseline": 1.1980296251805834e-05,
+        "absolute_tolerance": 1.1980296251805834e-17,
+        "maximum_candidate": 1.31783258769984e-05
+      },
+      "node_26_UZ": {
+        "baseline": 1.0668221936585877e-07,
+        "absolute_tolerance": 9.376423378543361e-19,
+        "maximum_candidate": 1.173504413033823e-07
+      },
+      "node_27_UX": {
+        "baseline": 2.518353595425726e-05,
+        "absolute_tolerance": 2.518353595425726e-17,
+        "maximum_candidate": 2.770188954970817e-05
+      },
+      "node_27_UY": {
+        "baseline": 1.1980396553965376e-05,
+        "absolute_tolerance": 1.1980396553965376e-17,
+        "maximum_candidate": 1.3178436209373894e-05
+      },
+      "node_27_UZ": {
+        "baseline": 8.830798014540181e-06,
+        "absolute_tolerance": 8.830798014540181e-18,
+        "maximum_candidate": 9.713877816003031e-06
+      }
+    },
+    "lateral_torsional_coupling_limit": 0.37323803854784166,
+    "each_direction_is_independent": true,
+    "no_automatic_relaxation_to_20_percent": true
+  },
+  "inactive_geometric_dedup": [
+    62,
+    68,
+    93
+  ],
+  "counts": {
+    "active_members": 94,
+    "mandatory_members": 62,
+    "candidate_members": 32,
+    "candidate_groups": 12
+  },
+  "frozen_file_hashes": {
+    "data/model.json": "3efcd21d7a5d7d81d88e397db6740e2b47cdf42200a072382aa6a6116c439a96",
+    "data/model_variants/m1.json": "1f67aa12865c56ed2a3340bd19c0806856b54491091be20cdbe4834fed1d8305",
+    "docs/TASK1_DESIGN_REPORT.md": "141eae53ef1f6e81a1daaa076aec28ae93669681cec67c92ede3efe4d86e3c09",
+    "results/task2/batch_a_baseline_gate.json": "523df312950da9f662ebfb3504c62d77c223b61f466cfac6ee935c339f4cd40a",
+    "results/task1/final_audit.json": "55fb22bac9d888dfe70d1857c5abc536b2f8395eed309d62bd59532fad914ae3",
+    "results/task1/group_controls.csv": "779a87c068eed8a2e7fdfc2216f70ec76797717cc737271a64e7721380c31a87",
+    "results/task1/iteration_history.csv": "52cb1ab3e3ae7dfae3c93559ba8339baa6b982b1f26c12fa259127a36c723309",
+    "results/task1/member_checks.csv": "42f32e4949a4e5cc3176faaf0cc11f546a300a5f195b31c73fb49d7012a016b4",
+    "results/task1/member_groups.csv": "245e3ff5df468bb1ec8c49cbe31d11e9b511b5f9e0329af53f52144d47d031ed",
+    "results/task1/section_assignments.csv": "3d79d02c9164db43f50400ee290773cb85ed9c048a6f568875c2c2b594e6557d",
+    "results/task1/sensitivity_results.csv": "921ef5a951c9700906930bd28b89922eaf4877fb7ef06e8e775050234830a203",
+    "results/task1/sensitivity_results.json": "44511f183f70976f03100b04ea9276f160a968d581b0a40227260a5a1651601f",
+    "results/task1/task1_design_raw.json": "e0ce88ba95ac84750c4312be113b44660749750953abaf3849d0f7acf113595c",
+    "results/task2/section_search/accepted_steps.csv": "3ff4560839a20c329a9de8fb161c4a467e61f1b1fe58a0da29f91120847c0069",
+    "results/task2/section_search/baseline.json": "c721928e3fc5082c6434045918d0264268e22e1a4ca2b9852e505cf1759dce59",
+    "results/task2/section_search/candidate_evaluations.csv": "242f6d341786a6c44100a7d8dab49a4d8e7cb8b8c467c460553261282561603a",
+    "results/task2/section_search/rejected_candidates.csv": "cf0591f123a6461aca6e569a887a8eec803ab36cd8942fb5f6addacf4a670ccd",
+    "results/task2/section_search/search_history.json": "57a8cc9bb9f747d6ae4a73792ec24a9c6ebaf488f3ef0d22c30706dbbd25c3e7",
+    "results/task2/section_search/section_optimized_assignments.csv": "8d41bb49ff3bada30a9ed495fbbe1c27390934d3a639190d1df48ca43541d79f",
+    "results/task2/section_search/section_optimized_member_checks.csv": "35209a2f7b2593f2becf64f96a4a8a4a184c7974f5dd5d530dadb9e923578777",
+    "results/task2/section_search/section_optimized_summary.json": "314c9e9085c9153729719f96831d4ae2cc582969d598b64a6b8fdc551362f07b",
+    "results/task2/joint_section_search/accepted_joint_steps.csv": "5f78dc7e3a586c18ea72f81ba417fc9c2c835a3208b0f23f59a0de086673c9fe",
+    "results/task2/joint_section_search/baseline_from_batch_b.json": "3989029dbf48adce4d13eb0abfd303a2d6906d43d4f0eb4bc046903cb912ad7e",
+    "results/task2/joint_section_search/joint_search_history.json": "7b31de29233b426e803fe1022b5039ea193d46a325218955f68a8c9897de6418",
+    "results/task2/joint_section_search/pair_candidate_evaluations.csv": "a03c727e8312db4ca54cdff853d88b7d6999a2d320fd4490e9fb30e35762b360",
+    "results/task2/joint_section_search/rejected_joint_candidates.csv": "55c1669be32744de4d8625f29124d575d8b375548e883e43de21d7efb7d6cfaf",
+    "results/task2/joint_section_search/section_optimized_final_assignments.csv": "8d41bb49ff3bada30a9ed495fbbe1c27390934d3a639190d1df48ca43541d79f",
+    "results/task2/joint_section_search/section_optimized_final_member_checks.csv": "35209a2f7b2593f2becf64f96a4a8a4a184c7974f5dd5d530dadb9e923578777",
+    "results/task2/joint_section_search/section_optimized_final_summary.json": "994d52a24b0587119f3882629477539a4aefb35bdce73303cb34eff6843a44fc",
+    "results/task2/joint_section_search/swap_candidate_evaluations.csv": "98e959487e319d9119fdb35a1516416bb15f180aff5988be8f7f111b548669a3",
+    "results/task2/joint_section_search/visited_section_vectors.json": "6e6ae55cd97cafa85ebc67a40a84ea4f8fb56a2a69afc54cfb8344eac1f636ed"
+  },
+  "fixed_section_vector_hash": "df4ec08a38bce4055f1ec556dac83a2d91c9fe1e6928bd9a0435ebb2f024d2b0",
+  "fixed_result_hash": "87c9f90a837e0898aa7ce8445c88862097aefec672dc638530c9e3a30ac4175d"
+}

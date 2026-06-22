@@ -1,0 +1,40 @@
+symmetry_group_id,member_ids,symmetry_basis,element_family,preserves_x_mirror,preserves_z_mirror,preserves_y_axis_180_rotation
+FULL_XZ_001,"[1, 6, 25, 30]",full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_002,"[2, 5, 26, 29]",full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_003,"[3, 4, 27, 28]",full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_007,"[7, 10, 31, 34]",full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_008,"[8, 9, 32, 33]",full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_011,"[11, 15, 35, 39]",full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_012,"[12, 14, 36, 38]",full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_013,"[13, 37]",full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_016,"[16, 40, 57, 58]",full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_017,"[17, 24, 41, 48]",full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_018,"[18, 23, 42, 47]",full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_019,"[19, 22, 43, 46]",full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_020,"[20, 21, 44, 45]",full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_049,"[49, 50, 53, 54]",full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_051,"[51, 52, 55, 56]",full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_059,"[59, 65]",full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_060,"[60, 64]",full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_061,"[61, 63]",full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_066,"[66, 70]",full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_067,"[67, 69]",full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_071,"[71, 76, 81, 96]",full_x_z_mirror,TRUSS3D,True,True,True
+FULL_XZ_072,"[72, 75, 77, 80]",full_x_z_mirror,TRUSS3D,True,True,True
+FULL_XZ_073,"[73, 74, 78, 79]",full_x_z_mirror,TRUSS3D,True,True,True
+FULL_XZ_082,"[82, 85, 88, 97]",full_x_z_mirror,TRUSS3D,True,True,True
+FULL_XZ_083,"[83, 84, 86, 87]",full_x_z_mirror,TRUSS3D,True,True,True
+FULL_XZ_089,"[89, 91]",full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_090,"[90, 92]",full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_094,[94],full_x_z_mirror,FRAME3D,True,True,True
+FULL_XZ_095,[95],full_x_z_mirror,FRAME3D,True,True,True
+BLUE_Y180_071,"[71, 76]",y_axis_180_rotation,TRUSS3D,False,False,True
+BLUE_Y180_072,"[72, 75]",y_axis_180_rotation,TRUSS3D,False,False,True
+BLUE_Y180_073,"[73, 74]",y_axis_180_rotation,TRUSS3D,False,False,True
+BLUE_Y180_077,"[77, 80]",y_axis_180_rotation,TRUSS3D,False,False,True
+BLUE_Y180_078,"[78, 79]",y_axis_180_rotation,TRUSS3D,False,False,True
+BLUE_Y180_081,"[81, 96]",y_axis_180_rotation,TRUSS3D,False,False,True
+BLUE_Y180_082,"[82, 85]",y_axis_180_rotation,TRUSS3D,False,False,True
+BLUE_Y180_083,"[83, 84]",y_axis_180_rotation,TRUSS3D,False,False,True
+BLUE_Y180_086,"[86, 87]",y_axis_180_rotation,TRUSS3D,False,False,True
+BLUE_Y180_088,"[88, 97]",y_axis_180_rotation,TRUSS3D,False,False,True

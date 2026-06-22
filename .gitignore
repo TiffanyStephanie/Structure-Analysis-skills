@@ -50,3 +50,10 @@ results/task2/joint_section_search/*
 !results/task2/joint_section_search/section_optimized_final_assignments.csv
 !results/task2/joint_section_search/section_optimized_final_member_checks.csv
 !results/task2/joint_section_search/section_optimized_final_summary.json
+!results/task2/topology_audit/
+results/task2/topology_audit/*
+!results/task2/topology_audit/mandatory_members.csv
+!results/task2/topology_audit/topology_candidate_groups.csv
+!results/task2/topology_audit/symmetry_groups.csv
+!results/task2/topology_audit/member_topology_metrics.csv
+!results/task2/topology_audit/topology_screening_rules.json
