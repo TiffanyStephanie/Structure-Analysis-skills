@@ -1,0 +1,4 @@
+candidate_id,passed,reasons,remaining_member_count,expected_remaining_member_count
+PAIR_RED_XZ_01__RED_XZ_02,True,[],86,86
+PAIR_RED_XZ_01__RED_XZ_03,True,[],86,86
+PAIR_RED_XZ_02__RED_XZ_03,False,"[""groups_mutually_exclusive""]",86,86

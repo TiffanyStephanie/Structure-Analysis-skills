@@ -1,0 +1,51 @@
+{
+  "candidate_id": "PAIR_RED_XZ_02__RED_XZ_03",
+  "topology_groups": [
+    "RED_XZ_02",
+    "RED_XZ_03"
+  ],
+  "removed_member_ids": [
+    18,
+    19,
+    22,
+    23,
+    42,
+    43,
+    46,
+    47
+  ],
+  "removed_member_count": 8,
+  "remaining_member_count": 86,
+  "expected_remaining_member_count": 86,
+  "removed_raw_mass_kg": 249.99569147064554,
+  "quick_gate_pass": false,
+  "matrix_gate_pass": false,
+  "fem_solved": false,
+  "sigma_ratio": null,
+  "lateral_flexibility_ratio": null,
+  "torsional_flexibility_ratio": null,
+  "worst_local_flexibility_ratio": null,
+  "coupling_abs": null,
+  "reoptimization_converged": false,
+  "reoptimized_mass_kg": null,
+  "net_reduction_from_M_section_kg": null,
+  "improvement_over_RED_XZ_02_kg": null,
+  "max_strength_utilization": null,
+  "strength_control_member": null,
+  "max_stability_utilization": null,
+  "stability_control_member": null,
+  "max_abs_UY_m": null,
+  "displacement_control_node": null,
+  "mechanically_feasible": false,
+  "improves_best_single": false,
+  "rejection_reasons": [
+    "groups_mutually_exclusive"
+  ],
+  "assignment_evaluations": 0,
+  "cache_hits": 0,
+  "topology_hash": "607677f43cba49dce975efd734b6d5d06a7b2707c92c26652ef475ee4958970f",
+  "section_vector_hash": null,
+  "result_hash": "04a4e6d8fd7a24c342c2e1f3303bc94ea41d25b4349baee42515e837e95002b4",
+  "preoptimization": {},
+  "final": {}
+}

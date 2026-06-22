@@ -1,0 +1,53 @@
+candidate_id,group_id,member_ids,section_id,section_index
+PAIR_RED_XZ_01__RED_XZ_02,frame_central_vertical_subdivided,"[94, 95]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_02,frame_end_diaphragm_long,"[51, 52, 55, 56]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_02,frame_end_diaphragm_short,"[49, 50, 53, 54]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_02,frame_lower_chord_end,"[1, 6, 25, 30]",CHS-60x5,1
+PAIR_RED_XZ_01__RED_XZ_02,frame_lower_chord_midspan,"[3, 4, 27, 28]",CHS-108x4,4
+PAIR_RED_XZ_01__RED_XZ_02,frame_lower_chord_transition,"[2, 5, 26, 29]",CHS-60x5,1
+PAIR_RED_XZ_01__RED_XZ_02,frame_lower_transverse_central_subdivided,"[89, 91]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_02,frame_lower_transverse_end,"[59, 65]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_02,frame_lower_transverse_inner,"[61, 63]",CHS-89x4,3
+PAIR_RED_XZ_01__RED_XZ_02,frame_lower_transverse_transition,"[60, 64]",CHS-89x4,3
+PAIR_RED_XZ_01__RED_XZ_02,frame_upper_chord_midspan,"[8, 9, 32, 33]",CHS-108x5,5
+PAIR_RED_XZ_01__RED_XZ_02,frame_upper_chord_transition,"[7, 10, 31, 34]",CHS-108x5,5
+PAIR_RED_XZ_01__RED_XZ_02,frame_upper_transverse_central_subdivided,"[90, 92]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_02,frame_upper_transverse_inner,"[67, 69]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_02,frame_upper_transverse_outer,"[66, 70]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_02,frame_vertical_end,"[11, 15, 35, 39]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_02,frame_vertical_midspan,"[13, 37]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_02,frame_vertical_transition,"[12, 14, 36, 38]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_02,frame_web_diagonal_end,"[16, 40, 57, 58]",CHS-159x4,7
+PAIR_RED_XZ_01__RED_XZ_02,frame_web_diagonal_midspan,"[19, 22, 43, 46]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_02,frame_web_diagonal_transition,"[20, 21, 44, 45]",CHS-76x4,2
+PAIR_RED_XZ_01__RED_XZ_02,truss_lower_plan_bracing_end,"[71, 76, 81, 96]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_02,truss_lower_plan_bracing_midspan,"[73, 74, 78, 79]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_02,truss_lower_plan_bracing_transition,"[72, 75, 77, 80]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_02,truss_upper_plan_bracing_midspan,"[83, 84, 86, 87]",CHS-76x4,2
+PAIR_RED_XZ_01__RED_XZ_02,truss_upper_plan_bracing_transition,"[82, 85, 88, 97]",CHS-76x4,2
+PAIR_RED_XZ_01__RED_XZ_03,frame_central_vertical_subdivided,"[94, 95]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_03,frame_end_diaphragm_long,"[51, 52, 55, 56]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_03,frame_end_diaphragm_short,"[49, 50, 53, 54]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_03,frame_lower_chord_end,"[1, 6, 25, 30]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_03,frame_lower_chord_midspan,"[3, 4, 27, 28]",CHS-108x5,5
+PAIR_RED_XZ_01__RED_XZ_03,frame_lower_chord_transition,"[2, 5, 26, 29]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_03,frame_lower_transverse_central_subdivided,"[89, 91]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_03,frame_lower_transverse_end,"[59, 65]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_03,frame_lower_transverse_inner,"[61, 63]",CHS-89x4,3
+PAIR_RED_XZ_01__RED_XZ_03,frame_lower_transverse_transition,"[60, 64]",CHS-89x4,3
+PAIR_RED_XZ_01__RED_XZ_03,frame_upper_chord_midspan,"[8, 9, 32, 33]",CHS-108x5,5
+PAIR_RED_XZ_01__RED_XZ_03,frame_upper_chord_transition,"[7, 10, 31, 34]",CHS-108x5,5
+PAIR_RED_XZ_01__RED_XZ_03,frame_upper_transverse_central_subdivided,"[90, 92]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_03,frame_upper_transverse_inner,"[67, 69]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_03,frame_upper_transverse_outer,"[66, 70]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_03,frame_vertical_end,"[11, 15, 35, 39]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_03,frame_vertical_midspan,"[13, 37]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_03,frame_vertical_transition,"[12, 14, 36, 38]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_03,frame_web_diagonal_end,"[16, 40, 57, 58]",CHS-159x4,7
+PAIR_RED_XZ_01__RED_XZ_03,frame_web_diagonal_midspan,"[18, 23, 42, 47]",CHS-108x4,4
+PAIR_RED_XZ_01__RED_XZ_03,frame_web_diagonal_transition,"[20, 21, 44, 45]",CHS-60x5,1
+PAIR_RED_XZ_01__RED_XZ_03,truss_lower_plan_bracing_end,"[71, 76, 81, 96]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_03,truss_lower_plan_bracing_midspan,"[73, 74, 78, 79]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_03,truss_lower_plan_bracing_transition,"[72, 75, 77, 80]",CHS-60x4,0
+PAIR_RED_XZ_01__RED_XZ_03,truss_upper_plan_bracing_midspan,"[83, 84, 86, 87]",CHS-76x4,2
+PAIR_RED_XZ_01__RED_XZ_03,truss_upper_plan_bracing_transition,"[82, 85, 88, 97]",CHS-76x4,2

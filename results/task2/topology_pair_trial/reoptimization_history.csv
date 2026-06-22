@@ -1,0 +1,12 @@
+candidate_id,stage,iteration,mass_kg,section_vector_hash,upgraded_groups,converged,step,accepted
+PAIR_RED_XZ_01__RED_XZ_03,R1,1,3215.1630089765104,df4ec08a38bce4055f1ec556dac83a2d91c9fe1e6928bd9a0435ebb2f024d2b0,"[""frame_lower_chord_midspan"", ""frame_web_diagonal_midspan""]",False,,
+PAIR_RED_XZ_01__RED_XZ_03,R1,2,3282.6861596169742,8d725b6933e694eff9fb93008c7936eee7eebf40e8ef10e4ba5b801c2127ce04,"[""frame_web_diagonal_midspan""]",False,,
+PAIR_RED_XZ_01__RED_XZ_03,R1,3,3289.940498878399,deb83318626e41e3517e98a133453d4e235c7e39fd4df16a99f77eef6304a377,"[""frame_web_diagonal_midspan""]",False,,
+PAIR_RED_XZ_01__RED_XZ_03,R1,4,3318.957855924099,52c1c434797060127d638af0db616957b3c736a433647a7a01ece2b57a5fd5a1,"[""frame_web_diagonal_midspan""]",False,,
+PAIR_RED_XZ_01__RED_XZ_03,R1,5,3361.367839298583,a8180f1e2d534cbfe84e8bf99e3f28cce8df0b55940efdfb92fc699455c91dd6,[],False,,
+PAIR_RED_XZ_01__RED_XZ_03,R1,6,3361.367839298583,a8180f1e2d534cbfe84e8bf99e3f28cce8df0b55940efdfb92fc699455c91dd6,[],True,,
+PAIR_RED_XZ_01__RED_XZ_03,R2,,3341.244053396748,de938f4157061344dc63d2fb9acd69030798cb5527d991b5327ee1719821dbc6,,False,1,frame_lower_chord_transition
+PAIR_RED_XZ_01__RED_XZ_03,R2,,3321.120267494913,e1e854cbcdaada8e9f2fa5af5cb100ff9648be499c4d66ef379150c0415ac90d,,False,2,frame_lower_chord_end
+PAIR_RED_XZ_01__RED_XZ_03,R2,,3313.8659282334884,733e4c909a3325fcf84e8a71e1a42559cd0aaf49892c99273a0b95c54a66309d,,False,3,frame_web_diagonal_transition
+PAIR_RED_XZ_01__RED_XZ_03,R2,,3313.8659282334884,,,True,4,
+PAIR_RED_XZ_01__RED_XZ_03,R3,,3313.8659282334884,,,True,1,

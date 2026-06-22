@@ -1,0 +1,10 @@
+{
+  "algorithm_version": "t2a-red-pair-trial-v1",
+  "source_commit": "8002d400f813cec1db6d7e321261fe9841ccc9eb",
+  "config_hash": "4f9f31bdb03ac8ba67b32672406c9544b4d544f72fe84a5034ff2fc1f47c7d1c",
+  "frozen_hashes_hash": "53bb134e034f0f3950a1f89369a11120139d2a92be10f8ea557a6560bb863d23",
+  "topology_hash": "75fc8d0e9b864bb7825fdd2274202ef8ca80e0792999d369a71ec4daafe48f3b",
+  "section_vector_hash": "733e4c909a3325fcf84e8a71e1a42559cd0aaf49892c99273a0b95c54a66309d",
+  "result_hash": "c160d8e7b9ab94a0b70472229f48a058f1ddcb728cfc99541fb21ae604c32e5e",
+  "status": "complete"
+}

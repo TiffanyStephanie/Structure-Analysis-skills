@@ -71,3 +71,16 @@ results/task2/topology_single_delete/*
 !results/task2/topology_single_delete/candidate_results/
 !results/task2/topology_single_delete/candidate_results/**
 !results/task2/topology_single_delete/t1_summary.json
+!results/task2/topology_pair_trial/
+results/task2/topology_pair_trial/*
+!results/task2/topology_pair_trial/baseline.json
+!results/task2/topology_pair_trial/pair_candidate_summary.csv
+!results/task2/topology_pair_trial/quick_gate_results.csv
+!results/task2/topology_pair_trial/matrix_gate_results.csv
+!results/task2/topology_pair_trial/stiffness_gate_results.csv
+!results/task2/topology_pair_trial/reoptimization_history.csv
+!results/task2/topology_pair_trial/candidate_member_checks.csv
+!results/task2/topology_pair_trial/candidate_section_assignments.csv
+!results/task2/topology_pair_trial/candidate_results/
+!results/task2/topology_pair_trial/candidate_results/**
+!results/task2/topology_pair_trial/t2a_summary.json

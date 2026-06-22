@@ -1,0 +1,53 @@
+schema_version: 1
+source_commit: 8002d400f813cec1db6d7e321261fe9841ccc9eb
+baseline_config: data/task2_optimization.yaml
+fixed_summary: results/task2/joint_section_search/section_optimized_final_summary.json
+t0_candidates: results/task2/topology_audit/topology_candidate_groups.csv
+t0_mandatory: results/task2/topology_audit/mandatory_members.csv
+t0_rules: results/task2/topology_audit/topology_screening_rules.json
+t1_summary: results/task2/topology_single_delete/t1_summary.json
+t1_candidate_summary: results/task2/topology_single_delete/candidate_summary.csv
+
+scope:
+  independent_pair_trials: true
+  auto_accept_topology: false
+  triple_group_search: false
+  include_red_xz_04: false
+  include_blue_groups: false
+  modal_analysis: false
+
+approved_pairs:
+  - [RED_XZ_01, RED_XZ_02]
+  - [RED_XZ_01, RED_XZ_03]
+  - [RED_XZ_02, RED_XZ_03]
+
+design_cases:
+  full_symmetric: [2, 3, 4, 5, 6, 14, 15, 16, 17, 18]
+  left_half_including_midspan: [2, 3, 4, 14, 15, 16]
+  right_half_including_midspan: [4, 5, 6, 16, 17, 18]
+  vertical_load_per_node_N: -60000.0
+
+gates:
+  strength_limit: 1.0
+  stability_limit: 1.0
+  vertical_displacement_limit_m: 0.06
+  force_balance_relative: 1.0e-10
+  moment_balance_relative: 1.0e-10
+  solve_residual_relative: 1.0e-10
+  matrix_symmetry_relative: 1.0e-12
+  minimum_singular_value: 21313.046175990145
+  coupling_baseline: 0.2732380385478417
+  coupling_limit_relative_10_percent: 0.3005618424026259
+
+classification:
+  mechanically_feasible_mass_limit_kg: 3500.872371
+  improves_best_single_mass_limit_kg: 3459.557201
+
+resources:
+  maximum_repair_iterations: 100
+  maximum_single_accepts: 100
+  maximum_joint_accepts: 100
+  maximum_assignment_evaluations_per_candidate: 5000
+  maximum_assignment_evaluations_total: 15000
+
+algorithm_version: t2a-red-pair-trial-v1
