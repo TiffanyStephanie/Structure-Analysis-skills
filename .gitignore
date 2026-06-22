@@ -112,3 +112,7 @@ results/task3/batch_b/*
 !results/task3/batch_b/element_mass_matrix_validation.csv
 !results/task3/batch_b/zero_mass_dofs.csv
 !results/task3/batch_b/batch_b_audit.json
+!results/task3/batch_c/
+results/task3/batch_c/*
+!results/task3/batch_c/analytical_validation.csv
+!results/task3/batch_c/solver_validation.json

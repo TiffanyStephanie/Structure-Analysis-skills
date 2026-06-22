@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "final_bridge_modal_solution_performed": false,
+  "solver": "scipy.linalg.eigh symmetric generalized",
+  "uses_inverse_M_times_K": false,
+  "target_modes_in_validation": 1,
+  "near_root_relative_gap": 0.001,
+  "mass_normalization": "phi^T M phi = 1",
+  "effective_modal_mass_formula": "(phi^T M r)^2 / (phi^T M phi)",
+  "validation_case_count": 3,
+  "mesh_levels": [
+    2,
+    4,
+    8
+  ],
+  "maximum_refined_relative_error": 0.0016071457197379306,
+  "maximum_refined_relative_error_ratio": 0.0016071457197379306,
+  "maximum_refined_relative_error_percent": 0.16071457197379307,
+  "maximum_residual": 2.6810083960488386e-11,
+  "relative_residual_formula": "norm(K*phi-lambda*M*phi)/(norm(K*phi)+abs(lambda)*norm(M*phi))",
+  "eigenvalue_zero_tolerance": "max(n*eps, 1e-12) * max_abs_candidate_eigenvalue",
+  "eigenvalue_filter_is_relative_to_spectral_scale": true
+}

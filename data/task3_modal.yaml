@@ -12,3 +12,8 @@ requested_modes: 5
 initial_eigenpairs: 15
 effective_modal_mass_formula: "(phi^T M r)^2 / (phi^T M phi)"
 algorithm_version: task3-batch-a-v1
+modal_numerical_audit:
+  eigenvalue_zero_tolerance: "max(n*eps, 1e-12) * max_abs_candidate_eigenvalue"
+  residual_formula: "norm(K*phi-lambda*M*phi)/(norm(K*phi)+abs(lambda)*norm(M*phi))"
+  residual_limit: 1.0e-9
+  near_root_relative_frequency_gap: 1.0e-3

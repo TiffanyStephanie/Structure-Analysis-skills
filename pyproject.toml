@@ -7,7 +7,7 @@ name = "nianyuwan-bridge"
 version = "0.1.0"
 description = "Bootstrap infrastructure for the simplified Nianyuwan bridge project"
 requires-python = ">=3.11"
-dependencies = ["matplotlib>=3.8", "numpy>=2.0", "PyYAML>=6.0"]
+dependencies = ["matplotlib>=3.8", "numpy>=2.0", "PyYAML>=6.0", "scipy>=1.13"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0", "ruff>=0.5"]
