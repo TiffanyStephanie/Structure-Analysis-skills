@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "status": "pass",
+  "scope": "read-only visualization audit; no modal solve; no formal figure overwrite",
+  "batch_d_hashes_before": {
+    "results/task3/modal_candidates.csv": "36d1e0ae24e5933b0a7b908e78134cf5a232acb3a9a2908a80f2969b5464a746",
+    "results/task3/modal_frequencies.csv": "15fc29484d5fa0c5c034bbafd8e6f870681df8ddaaeb560e82cb0da12230f43a",
+    "results/task3/modal_shapes.json": "f21b21e44aadd6bb92a878d300048b4adc377f72f5de798426c86166a094e12d",
+    "results/task3/modal_residuals.csv": "501b3ec078697ba05099e81e4478f798c07ddf17b433e62a1db8c254db38a9c3",
+    "results/task3/modal_orthogonality.csv": "ccc7d22ebe64210eabff4c9e2eb036ca166e703f2263b3d5c7dc79c5aa550a2b",
+    "results/task3/modal_participation.csv": "b1dec251fc20ed887f390dc81ced09fb1e1030363b8c851d6d5787d8344ece41",
+    "results/task3/modal_energy_metrics.csv": "90a1ca836ea9f55f80ff381081c52425ece3830e0059f62d7b75aef3bf014e9d",
+    "results/task3/modal_d_audit.json": "2ebb4430e547336ce31e5daa888b6f9a40348c1729adee01c7fb85110dccfe5a"
+  },
+  "batch_d_hashes_after": {
+    "results/task3/modal_candidates.csv": "36d1e0ae24e5933b0a7b908e78134cf5a232acb3a9a2908a80f2969b5464a746",
+    "results/task3/modal_frequencies.csv": "15fc29484d5fa0c5c034bbafd8e6f870681df8ddaaeb560e82cb0da12230f43a",
+    "results/task3/modal_shapes.json": "f21b21e44aadd6bb92a878d300048b4adc377f72f5de798426c86166a094e12d",
+    "results/task3/modal_residuals.csv": "501b3ec078697ba05099e81e4478f798c07ddf17b433e62a1db8c254db38a9c3",
+    "results/task3/modal_orthogonality.csv": "ccc7d22ebe64210eabff4c9e2eb036ca166e703f2263b3d5c7dc79c5aa550a2b",
+    "results/task3/modal_participation.csv": "b1dec251fc20ed887f390dc81ced09fb1e1030363b8c851d6d5787d8344ece41",
+    "results/task3/modal_energy_metrics.csv": "90a1ca836ea9f55f80ff381081c52425ece3830e0059f62d7b75aef3bf014e9d",
+    "results/task3/modal_d_audit.json": "2ebb4430e547336ce31e5daa888b6f9a40348c1729adee01c7fb85110dccfe5a"
+  },
+  "batch_d_hashes_unchanged": true,
+  "dof_mapping_audit": {
+    "status": "pass",
+    "node_id_recovery": "by explicit node_components keys",
+    "component_order": [
+      "UX",
+      "UY",
+      "UZ",
+      "RX",
+      "RY",
+      "RZ"
+    ],
+    "translation_components_used_for_plotting": [
+      "UX",
+      "UY",
+      "UZ"
+    ],
+    "rotation_components_used_for_metrics_only": [
+      "RX",
+      "RY",
+      "RZ"
+    ],
+    "constrained_dof_backfill_zero_tolerance": 1e-12,
+    "max_constrained_backfill_abs_value": 0.0,
+    "model_node_count": 29,
+    "endpoint_node_count": 29,
+    "endpoint_references_valid": true,
+    "global_translation_coordinates_only": true,
+    "local_global_coordinate_mix_detected": false
+  },
+  "scale_rule": {
+    "display_ratios": [
+      0.01,
+      0.03,
+      0.05
+    ],
+    "bbox_diagonal_m": 25.059928172283335,
+    "scale_formula": "scale = display_ratio * D / max_node_translation",
+    "plot_formula": "x_plot = x_original + scale * phi_translation"
+  },
+  "mode_metrics": [
+    {
+      "mode": 1,
+      "frequency_hz": 6.663961104104659,
+      "max_translation": 0.16118828921253134,
+      "max_node_id": 27,
+      "max_ux": 0.11984728134913894,
+      "max_uy": -0.10778818920680958,
+      "max_uz": 1.2068802773840402e-15,
+      "second_node_id": 25,
+      "second_translation": 0.13663012114304143,
+      "third_node_id": 26,
+      "third_translation": 0.13447713770762573,
+      "median_translation": 0.0016273811582038329,
+      "max_to_median_ratio": 99.04765604539595,
+      "max_to_second_ratio": 1.1797419768352497,
+      "translation_norm": 0.2505732863240584,
+      "rotation_norm": 0.045003197297586436,
+      "localization_index": 0.41380661985201217
+    },
+    {
+      "mode": 2,
+      "frequency_hz": 6.691778332179082,
+      "max_translation": 0.16836271295668787,
+      "max_node_id": 27,
+      "max_ux": 0.14039974236953662,
+      "max_uy": 0.09291886491291107,
+      "max_uz": -1.2788175810028796e-15,
+      "second_node_id": 25,
+      "second_translation": 0.13509067825590065,
+      "third_node_id": 26,
+      "third_translation": 0.13207134277634602,
+      "median_translation": 0.0007780199471124186,
+      "max_to_median_ratio": 216.39896712360334,
+      "max_to_second_ratio": 1.246294082836422,
+      "translation_norm": 0.2530792227495654,
+      "rotation_norm": 0.04860383198929003,
+      "localization_index": 0.44256681542168713
+    },
+    {
+      "mode": 3,
+      "frequency_hz": 8.919306671254873,
+      "max_translation": 0.1721511568625207,
+      "max_node_id": 26,
+      "max_ux": 0.17215115686144547,
+      "max_uy": -6.084402959119032e-07,
+      "max_uz": -2.0529954475044868e-17,
+      "second_node_id": 25,
+      "second_translation": 0.16829752222612807,
+      "third_node_id": 27,
+      "third_translation": 0.004299208730698648,
+      "median_translation": 4.5389470121212726e-05,
+      "max_to_median_ratio": 3792.7553770244613,
+      "max_to_second_ratio": 1.0228977502783125,
+      "translation_norm": 0.24078746100479673,
+      "rotation_norm": 0.13255303314896633,
+      "localization_index": 0.5111544622528784
+    },
+    {
+      "mode": 4,
+      "frequency_hz": 9.769640004398978,
+      "max_translation": 0.005341083618892161,
+      "max_node_id": 27,
+      "max_ux": -0.002213402283408555,
+      "max_uy": 0.004860866646576512,
+      "max_uz": 6.608212230937192e-17,
+      "second_node_id": 25,
+      "second_translation": 0.004960773455469882,
+      "third_node_id": 26,
+      "third_translation": 0.004920412720594267,
+      "median_translation": 0.00264653371658074,
+      "max_to_median_ratio": 2.01814304704673,
+      "max_to_second_ratio": 1.076663481377675,
+      "translation_norm": 0.014968084605603596,
+      "rotation_norm": 0.15979850218376443,
+      "localization_index": 0.12732869731439084
+    },
+    {
+      "mode": 5,
+      "frequency_hz": 10.019342247703111,
+      "max_translation": 0.009071083161814235,
+      "max_node_id": 25,
+      "max_ux": -0.009071034889467564,
+      "max_uy": 2.9593286602161345e-05,
+      "max_uz": -4.547627675747392e-16,
+      "second_node_id": 26,
+      "second_translation": 0.008756464376859112,
+      "third_node_id": 6,
+      "third_translation": 0.0005720471992759884,
+      "median_translation": 0.0002938656371128521,
+      "max_to_median_ratio": 30.86813160917723,
+      "max_to_second_ratio": 1.0359298880706431,
+      "translation_norm": 0.012721713323598676,
+      "rotation_norm": 0.16518428277105787,
+      "localization_index": 0.5084252225617144
+    }
+  ],
+  "scale_outputs": [
+    {
+      "mode": 1,
+      "display_ratio": 0.01,
+      "scale_formula": "scale = display_ratio * bbox_diagonal / max_node_translation",
+      "bbox_diagonal_m": 25.059928172283335,
+      "max_node_translation": 0.16118828921253134,
+      "scale": 1.5546990600068413,
+      "output": "results/final/mode_visual_audit/mode_01_scale_01.png"
+    },
+    {
+      "mode": 1,
+      "display_ratio": 0.03,
+      "scale_formula": "scale = display_ratio * bbox_diagonal / max_node_translation",
+      "bbox_diagonal_m": 25.059928172283335,
+      "max_node_translation": 0.16118828921253134,
+      "scale": 4.664097180020524,
+      "output": "results/final/mode_visual_audit/mode_01_scale_03.png"
+    },
+    {
+      "mode": 1,
+      "display_ratio": 0.05,
+      "scale_formula": "scale = display_ratio * bbox_diagonal / max_node_translation",
+      "bbox_diagonal_m": 25.059928172283335,
+      "max_node_translation": 0.16118828921253134,
+      "scale": 7.773495300034208,
+      "output": "results/final/mode_visual_audit/mode_01_scale_05.png"
+    },
+    {
+      "mode": 2,
+      "display_ratio": 0.01,
+      "scale_formula": "scale = display_ratio * bbox_diagonal / max_node_translation",
+      "bbox_diagonal_m": 25.059928172283335,
+      "max_node_translation": 0.16836271295668787,
+      "scale": 1.48844882172516,
+      "output": "results/final/mode_visual_audit/mode_02_scale_01.png"
+    },
+    {
+      "mode": 2,
+      "display_ratio": 0.03,
+      "scale_formula": "scale = display_ratio * bbox_diagonal / max_node_translation",
+      "bbox_diagonal_m": 25.059928172283335,
+      "max_node_translation": 0.16836271295668787,
+      "scale": 4.465346465175479,
+      "output": "results/final/mode_visual_audit/mode_02_scale_03.png"
+    },
+    {
+      "mode": 2,
+      "display_ratio": 0.05,
+      "scale_formula": "scale = display_ratio * bbox_diagonal / max_node_translation",
+      "bbox_diagonal_m": 25.059928172283335,
+      "max_node_translation": 0.16836271295668787,
+      "scale": 7.4422441086258,
+      "output": "results/final/mode_visual_audit/mode_02_scale_05.png"
+    },
+    {
+      "mode": 3,
+      "display_ratio": 0.01,
+      "scale_formula": "scale = display_ratio * bbox_diagonal / max_node_translation",
+      "bbox_diagonal_m": 25.059928172283335,
+      "max_node_translation": 0.1721511568625207,
+      "scale": 1.4556932772921245,
+      "output": "results/final/mode_visual_audit/mode_03_scale_01.png"
+    },
+    {
+      "mode": 3,
+      "display_ratio": 0.03,
+      "scale_formula": "scale = display_ratio * bbox_diagonal / max_node_translation",
+      "bbox_diagonal_m": 25.059928172283335,
+      "max_node_translation": 0.1721511568625207,
+      "scale": 4.3670798318763735,
+      "output": "results/final/mode_visual_audit/mode_03_scale_03.png"
+    },
+    {
+      "mode": 3,
+      "display_ratio": 0.05,
+      "scale_formula": "scale = display_ratio * bbox_diagonal / max_node_translation",
+      "bbox_diagonal_m": 25.059928172283335,
+      "max_node_translation": 0.1721511568625207,
+      "scale": 7.278466386460623,
+      "output": "results/final/mode_visual_audit/mode_03_scale_05.png"
+    },
+    {
+      "mode": 4,
+      "display_ratio": 0.01,
+      "scale_formula": "scale = display_ratio * bbox_diagonal / max_node_translation",
+      "bbox_diagonal_m": 25.059928172283335,
+      "max_node_translation": 0.005341083618892161,
+      "scale": 46.91918337253298,
+      "output": "results/final/mode_visual_audit/mode_04_scale_01.png"
+    },
+    {
+      "mode": 4,
+      "display_ratio": 0.03,
+      "scale_formula": "scale = display_ratio * bbox_diagonal / max_node_translation",
+      "bbox_diagonal_m": 25.059928172283335,
+      "max_node_translation": 0.005341083618892161,
+      "scale": 140.75755011759892,
+      "output": "results/final/mode_visual_audit/mode_04_scale_03.png"
+    },
+    {
+      "mode": 4,
+      "display_ratio": 0.05,
+      "scale_formula": "scale = display_ratio * bbox_diagonal / max_node_translation",
+      "bbox_diagonal_m": 25.059928172283335,
+      "max_node_translation": 0.005341083618892161,
+      "scale": 234.59591686266492,
+      "output": "results/final/mode_visual_audit/mode_04_scale_05.png"
+    },
+    {
+      "mode": 5,
+      "display_ratio": 0.01,
+      "scale_formula": "scale = display_ratio * bbox_diagonal / max_node_translation",
+      "bbox_diagonal_m": 25.059928172283335,
+      "max_node_translation": 0.009071083161814235,
+      "scale": 27.626169582234652,
+      "output": "results/final/mode_visual_audit/mode_05_scale_01.png"
+    },
+    {
+      "mode": 5,
+      "display_ratio": 0.03,
+      "scale_formula": "scale = display_ratio * bbox_diagonal / max_node_translation",
+      "bbox_diagonal_m": 25.059928172283335,
+      "max_node_translation": 0.009071083161814235,
+      "scale": 82.87850874670396,
+      "output": "results/final/mode_visual_audit/mode_05_scale_03.png"
+    },
+    {
+      "mode": 5,
+      "display_ratio": 0.05,
+      "scale_formula": "scale = display_ratio * bbox_diagonal / max_node_translation",
+      "bbox_diagonal_m": 25.059928172283335,
+      "max_node_translation": 0.009071083161814235,
+      "scale": 138.13084791117328,
+      "output": "results/final/mode_visual_audit/mode_05_scale_05.png"
+    }
+  ],
+  "judgment": {
+    "display_amplification_issue_only": false,
+    "dof_mapping_issue_detected": false,
+    "single_node_anomaly_detected": false,
+    "single_node_anomaly_modes": [],
+    "real_localized_mode_suspected": true,
+    "localized_modes": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "formal_plot_program_revision_needed": false,
+    "modal_calculation_reaudit_needed": false,
+    "judgment_basis": "No DOF mapping failure. Single-node anomaly uses max/second>3. Localization uses localization_index>0.4 or max/median>50."
+  }
+}

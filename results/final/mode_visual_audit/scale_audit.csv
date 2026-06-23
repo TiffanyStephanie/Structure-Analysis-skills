@@ -1,0 +1,16 @@
+mode,display_ratio,scale_formula,bbox_diagonal_m,max_node_translation,scale,output
+1,0.01,scale = display_ratio * bbox_diagonal / max_node_translation,25.059928172283335,0.16118828921253134,1.5546990600068413,results/final/mode_visual_audit/mode_01_scale_01.png
+1,0.03,scale = display_ratio * bbox_diagonal / max_node_translation,25.059928172283335,0.16118828921253134,4.664097180020524,results/final/mode_visual_audit/mode_01_scale_03.png
+1,0.05,scale = display_ratio * bbox_diagonal / max_node_translation,25.059928172283335,0.16118828921253134,7.773495300034208,results/final/mode_visual_audit/mode_01_scale_05.png
+2,0.01,scale = display_ratio * bbox_diagonal / max_node_translation,25.059928172283335,0.16836271295668787,1.48844882172516,results/final/mode_visual_audit/mode_02_scale_01.png
+2,0.03,scale = display_ratio * bbox_diagonal / max_node_translation,25.059928172283335,0.16836271295668787,4.465346465175479,results/final/mode_visual_audit/mode_02_scale_03.png
+2,0.05,scale = display_ratio * bbox_diagonal / max_node_translation,25.059928172283335,0.16836271295668787,7.4422441086258,results/final/mode_visual_audit/mode_02_scale_05.png
+3,0.01,scale = display_ratio * bbox_diagonal / max_node_translation,25.059928172283335,0.1721511568625207,1.4556932772921245,results/final/mode_visual_audit/mode_03_scale_01.png
+3,0.03,scale = display_ratio * bbox_diagonal / max_node_translation,25.059928172283335,0.1721511568625207,4.3670798318763735,results/final/mode_visual_audit/mode_03_scale_03.png
+3,0.05,scale = display_ratio * bbox_diagonal / max_node_translation,25.059928172283335,0.1721511568625207,7.278466386460623,results/final/mode_visual_audit/mode_03_scale_05.png
+4,0.01,scale = display_ratio * bbox_diagonal / max_node_translation,25.059928172283335,0.005341083618892161,46.91918337253298,results/final/mode_visual_audit/mode_04_scale_01.png
+4,0.03,scale = display_ratio * bbox_diagonal / max_node_translation,25.059928172283335,0.005341083618892161,140.75755011759892,results/final/mode_visual_audit/mode_04_scale_03.png
+4,0.05,scale = display_ratio * bbox_diagonal / max_node_translation,25.059928172283335,0.005341083618892161,234.59591686266492,results/final/mode_visual_audit/mode_04_scale_05.png
+5,0.01,scale = display_ratio * bbox_diagonal / max_node_translation,25.059928172283335,0.009071083161814235,27.626169582234652,results/final/mode_visual_audit/mode_05_scale_01.png
+5,0.03,scale = display_ratio * bbox_diagonal / max_node_translation,25.059928172283335,0.009071083161814235,82.87850874670396,results/final/mode_visual_audit/mode_05_scale_03.png
+5,0.05,scale = display_ratio * bbox_diagonal / max_node_translation,25.059928172283335,0.009071083161814235,138.13084791117328,results/final/mode_visual_audit/mode_05_scale_05.png
