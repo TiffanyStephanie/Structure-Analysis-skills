@@ -1,6 +1,6 @@
 import { WebGLRenderer } from "three";
 import "./style.css";
-import { loadViewerData } from "./data/loader";
+import { loadViewerData, loadViewerSummary } from "./data/loader";
 import { createCamera } from "./scene/createCamera";
 import { createControls } from "./scene/createControls";
 import { createRenderer } from "./scene/createRenderer";
@@ -10,7 +10,17 @@ import { applyViewPreset, VIEW_DIRECTIONS } from "./scene/viewPresets";
 import { createMembers } from "./structure/createMembers";
 import { createNodes } from "./structure/createNodes";
 import { calculateModelBounds } from "./structure/modelBounds";
+import {
+  countVariantMembers,
+  getVariantMemberSets,
+  validateVariantSets,
+  type StructureVariantState
+} from "./structure/structureVariants";
+import { updateStructureState, type LayerVisibilityState } from "./structure/updateStructureState";
 import { createControlPanel } from "./ui/createControlPanel";
+import { createMemberInfoPanel } from "./ui/memberInfo";
+import { createResultsPanel } from "./ui/resultsPanel";
+import { createVariantControls } from "./ui/variantControls";
 
 const app = document.querySelector<HTMLDivElement>("#app");
 
@@ -43,7 +53,7 @@ function renderError(error: unknown): void {
 }
 
 async function main(): Promise<void> {
-  const data = await loadViewerData();
+  const [data, summary] = await Promise.all([loadViewerData(), loadViewerSummary()]);
   renderViewer();
 
   const shell = document.querySelector<HTMLDivElement>(".viewer-shell");
@@ -58,14 +68,33 @@ async function main(): Promise<void> {
   const controls = createControls(camera, renderer, bounds.center);
   const sceneObjects = createScene(bounds);
   const nodeObjects = createNodes(data.nodes);
-  const memberObjects = createMembers(data.m1Members, data.nodeById);
+  const variantSets = getVariantMemberSets(data.structures.members);
+  validateVariantSets(variantSets);
+  const memberObjects = createMembers(data.structures.members, data.nodeById);
 
   sceneObjects.scene.add(memberObjects.group, nodeObjects.group);
+  const initialObjectCount = sceneObjects.scene.children.length;
+  let currentVariant: StructureVariantState = "m1";
+  const layerVisibility: LayerVisibilityState = {
+    frame: true,
+    truss: true,
+    deleted: true
+  };
 
   const updateDiagnostics = () => {
+    const counts = countVariantMembers(variantSets, currentVariant);
+    const visibleMembers =
+      currentVariant === "deleted" && !layerVisibility.deleted
+        ? counts.members - counts.deleted
+        : counts.members;
     sceneRoot.dataset.nodeCount = String(nodeObjects.count);
-    sceneRoot.dataset.frameCount = String(memberObjects.frameCount);
-    sceneRoot.dataset.trussCount = String(memberObjects.trussCount);
+    sceneRoot.dataset.variant = currentVariant;
+    sceneRoot.dataset.memberCount = String(visibleMembers);
+    sceneRoot.dataset.frameCount = String(counts.frame);
+    sceneRoot.dataset.trussCount = String(counts.truss);
+    sceneRoot.dataset.deletedCount = String(counts.deleted);
+    sceneRoot.dataset.sceneObjectCount = String(sceneObjects.scene.children.length);
+    sceneRoot.dataset.initialSceneObjectCount = String(initialObjectCount);
     sceneRoot.dataset.boundsMin = JSON.stringify(bounds.box.min.toArray());
     sceneRoot.dataset.boundsMax = JSON.stringify(bounds.box.max.toArray());
     sceneRoot.dataset.cameraPosition = JSON.stringify(camera.position.toArray());
@@ -80,15 +109,28 @@ async function main(): Promise<void> {
   setView("isometric");
 
   const resetView = () => setView("isometric");
+  const memberInfo = createMemberInfoPanel();
+  const variantControls = createVariantControls(currentVariant, (variant) => {
+    setVariant(variant);
+  });
   const panel = createControlPanel(data, {
     onToggleNodes: (visible) => {
       nodeObjects.group.visible = visible;
     },
     onToggleFrame: (visible) => {
-      memberObjects.frameLines.visible = visible;
+      layerVisibility.frame = visible;
+      updateStructureState(memberObjects, currentVariant, layerVisibility);
+      updateDiagnostics();
     },
     onToggleTruss: (visible) => {
-      memberObjects.trussLines.visible = visible;
+      layerVisibility.truss = visible;
+      updateStructureState(memberObjects, currentVariant, layerVisibility);
+      updateDiagnostics();
+    },
+    onToggleDeleted: (visible) => {
+      layerVisibility.deleted = visible;
+      updateStructureState(memberObjects, currentVariant, layerVisibility);
+      updateDiagnostics();
     },
     onToggleGrid: (visible) => {
       sceneObjects.grid.visible = visible;
@@ -100,7 +142,24 @@ async function main(): Promise<void> {
     },
     onReset: resetView
   });
-  shell.prepend(panel);
+
+  function setVariant(variant: StructureVariantState): void {
+    currentVariant = variant;
+    updateStructureState(memberObjects, currentVariant, layerVisibility);
+    const counts = countVariantMembers(variantSets, currentVariant);
+    panel.setVariantLabel(currentVariant, counts);
+    variantControls.setActiveVariant(currentVariant);
+    if (currentVariant === "deleted") {
+      memberInfo.showDeletedInfo(variantSets.deletedMembers, memberInfo.showMember);
+    } else {
+      memberInfo.clear();
+    }
+    updateDiagnostics();
+  }
+
+  panel.element.append(variantControls.element, createResultsPanel(summary), memberInfo.element);
+  shell.prepend(panel.element);
+  setVariant("m1");
 
   window.addEventListener("resize", () => {
     resizeRenderer(renderer, sceneRoot);

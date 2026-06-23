@@ -110,8 +110,11 @@ def test_w1_frontend_uses_node_id_map_and_only_allowed_json_sources() -> None:
     assert "./data/project_manifest.json" in loader
     assert "./data/nodes.json" in loader
     assert "./data/structures.json" in loader
-    assert "./data/modal_shapes.json" not in loader.split("loadViewerData", maxsplit=1)[1]
-    assert "./data/results_summary.json" not in loader.split("loadViewerData", maxsplit=1)[1]
+    viewer_data_function = loader.split("export async function loadViewerData", maxsplit=1)[1].split(
+        "export async function", maxsplit=1
+    )[0]
+    assert "./data/modal_shapes.json" not in viewer_data_function
+    assert "./data/results_summary.json" not in viewer_data_function
     assert "nodeById.get(member.nodeI)" in members
     assert "nodeById.get(member.nodeJ)" in members
 

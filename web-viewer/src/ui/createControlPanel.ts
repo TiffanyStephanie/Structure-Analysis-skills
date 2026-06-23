@@ -1,15 +1,22 @@
 import type { LoadedViewerData } from "../data/schema";
 import { resolveM1ElementType } from "../structure/memberType";
+import type { StructureVariantState, VariantCounts } from "../structure/structureVariants";
 import { createLegend } from "./createLegend";
 
 export interface ControlPanelCallbacks {
   onToggleNodes: (visible: boolean) => void;
   onToggleFrame: (visible: boolean) => void;
   onToggleTruss: (visible: boolean) => void;
+  onToggleDeleted: (visible: boolean) => void;
   onToggleGrid: (visible: boolean) => void;
   onView: (view: "isometric" | "xy" | "xz" | "yz") => void;
   onFit: () => void;
   onReset: () => void;
+}
+
+export interface ControlPanel {
+  element: HTMLElement;
+  setVariantLabel: (variant: StructureVariantState, counts: VariantCounts) => void;
 }
 
 function checkbox(label: string, checked: boolean, onChange: (checked: boolean) => void): HTMLElement {
@@ -31,7 +38,7 @@ function button(label: string, onClick: () => void): HTMLButtonElement {
   return element;
 }
 
-export function createControlPanel(data: LoadedViewerData, callbacks: ControlPanelCallbacks): HTMLElement {
+export function createControlPanel(data: LoadedViewerData, callbacks: ControlPanelCallbacks): ControlPanel {
   const frameCount = data.m1Members.filter((member) => resolveM1ElementType(member) === "FRAME3D").length;
   const trussCount = data.m1Members.filter((member) => resolveM1ElementType(member) === "TRUSS3D").length;
 
@@ -41,12 +48,13 @@ export function createControlPanel(data: LoadedViewerData, callbacks: ControlPan
     <header>
       <p class="eyebrow">Current model: M1</p>
       <h1>Nianyuwan Bridge Structural Viewer</h1>
+      <p class="variant-status" data-variant-status>State: M1 Structure</p>
     </header>
     <dl class="metrics">
       <div><dt>Nodes</dt><dd>${data.nodes.length}</dd></div>
-      <div><dt>Members</dt><dd>${data.m1Members.length}</dd></div>
-      <div><dt>FRAME3D</dt><dd>${frameCount}</dd></div>
-      <div><dt>TRUSS3D</dt><dd>${trussCount}</dd></div>
+      <div><dt>Members</dt><dd data-member-count>${data.m1Members.length}</dd></div>
+      <div><dt>FRAME3D</dt><dd data-frame-count>${frameCount}</dd></div>
+      <div><dt>TRUSS3D</dt><dd data-truss-count>${trussCount}</dd></div>
     </dl>
     <section>
       <h2>Coordinates</h2>
@@ -67,6 +75,7 @@ export function createControlPanel(data: LoadedViewerData, callbacks: ControlPan
     checkbox("Nodes", true, callbacks.onToggleNodes),
     checkbox("FRAME3D", true, callbacks.onToggleFrame),
     checkbox("TRUSS3D", true, callbacks.onToggleTruss),
+    checkbox("Deleted members", true, callbacks.onToggleDeleted),
     checkbox("Grid", true, callbacks.onToggleGrid)
   );
 
@@ -86,5 +95,18 @@ export function createControlPanel(data: LoadedViewerData, callbacks: ControlPan
   viewSection.append(viewTitle, viewButtons);
 
   panel.append(legendSection, toggleSection, viewSection);
-  return panel;
+  const setVariantLabel = (variant: StructureVariantState, counts: VariantCounts) => {
+    const labels: Record<StructureVariantState, string> = {
+      m1: "M1 Structure",
+      final: "Final Structure",
+      deleted: "Deleted Members"
+    };
+    panel.querySelector<HTMLElement>("[data-variant-status]")!.textContent =
+      `State: ${labels[variant]}`;
+    panel.querySelector<HTMLElement>("[data-member-count]")!.textContent = String(counts.members);
+    panel.querySelector<HTMLElement>("[data-frame-count]")!.textContent = String(counts.frame);
+    panel.querySelector<HTMLElement>("[data-truss-count]")!.textContent = String(counts.truss);
+  };
+
+  return { element: panel, setVariantLabel };
 }

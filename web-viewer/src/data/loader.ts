@@ -38,3 +38,7 @@ export async function loadViewerData(): Promise<LoadedViewerData> {
 
   return validateViewerData(manifest, nodes, structures);
 }
+
+export async function loadViewerSummary(): Promise<ProjectSummary> {
+  return loadJson<ProjectSummary>("./data/results_summary.json");
+}

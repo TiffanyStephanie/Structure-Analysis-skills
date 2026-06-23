@@ -147,6 +147,15 @@ dd {
   background: #d06b2c;
 }
 
+.swatch.retained {
+  background: #9aa7b3;
+}
+
+.swatch.deleted {
+  height: 6px;
+  background: #d11f3d;
+}
+
 .swatch.node {
   width: 10px;
   height: 10px;
@@ -183,6 +192,17 @@ dd {
   gap: 8px;
 }
 
+.variant-status {
+  margin-top: 10px;
+  color: #0c3b5d;
+  font-weight: 700;
+}
+
+.variant-buttons {
+  display: grid;
+  gap: 8px;
+}
+
 button {
   min-height: 36px;
   border: 1px solid #b9c5d0;
@@ -195,6 +215,54 @@ button {
 
 button:hover {
   background: #edf4f8;
+}
+
+button.active {
+  border-color: #0c3b5d;
+  background: #dfeef6;
+  color: #0c3b5d;
+  font-weight: 700;
+}
+
+.results-list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+
+.results-list div {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  align-items: baseline;
+  padding: 7px 0;
+  border-bottom: 1px solid #e5ebf0;
+}
+
+.results-list dd {
+  margin: 0;
+  color: #1f2937;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: right;
+}
+
+.member-info {
+  min-height: 1px;
+}
+
+.member-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.member-chip {
+  min-height: 30px;
+  min-width: 42px;
+  border-color: #d11f3d;
+  color: #9f1239;
 }
 
 .extent {
