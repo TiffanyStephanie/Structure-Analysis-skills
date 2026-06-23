@@ -99,7 +99,8 @@ export function createControlPanel(data: LoadedViewerData, callbacks: ControlPan
     const labels: Record<StructureVariantState, string> = {
       m1: "M1 Structure",
       final: "Final Structure",
-      deleted: "Deleted Members"
+      deleted: "Deleted Members",
+      modal: "Modal Analysis"
     };
     panel.querySelector<HTMLElement>("[data-variant-status]")!.textContent =
       `State: ${labels[variant]}`;

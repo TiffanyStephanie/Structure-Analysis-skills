@@ -1,7 +1,7 @@
 import type { MemberData } from "../data/schema";
 import { resolveM1ElementType } from "./memberType";
 
-export type StructureVariantState = "m1" | "final" | "deleted";
+export type StructureVariantState = "m1" | "final" | "deleted" | "modal";
 
 export const DELETED_MEMBER_IDS = [17, 19, 22, 24, 41, 43, 46, 48] as const;
 export const DELETED_MEMBER_GROUPS = "RED_XZ_01 + RED_XZ_03";
@@ -38,6 +38,9 @@ export function getVariantMemberSets(members: MemberData[]): VariantMemberSets {
 
 export function membersForVariant(sets: VariantMemberSets, variant: StructureVariantState): MemberData[] {
   if (variant === "final") {
+    return sets.finalMembers;
+  }
+  if (variant === "modal") {
     return sets.finalMembers;
   }
   return sets.m1Members;

@@ -94,7 +94,7 @@ def test_w2_scene_layers_are_constant_and_camera_state_is_preserved() -> None:
         ROOT / "web-viewer" / "src" / "structure" / "createMembers.ts"
     ).read_text(encoding="utf-8")
 
-    assert "sceneObjects.scene.add(memberObjects.group, nodeObjects.group)" in source
+    assert "sceneObjects.scene.add(memberObjects.group, modalObjects.group, nodeObjects.group)" in source
     assert "sceneObjects.scene.children.length" in source
     assert "updateStructureState(memberObjects, currentVariant, layerVisibility)" in source
     assert "applyViewPreset(view, camera, controls, bounds)" in source

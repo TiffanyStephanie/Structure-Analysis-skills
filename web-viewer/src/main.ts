@@ -1,12 +1,17 @@
-import { WebGLRenderer } from "three";
+import { Mesh, Vector3, WebGLRenderer } from "three";
 import "./style.css";
-import { loadViewerData, loadViewerSummary } from "./data/loader";
+import { loadViewerData, loadViewerModalShapes, loadViewerSummary } from "./data/loader";
 import { createCamera } from "./scene/createCamera";
 import { createControls } from "./scene/createControls";
 import { createRenderer } from "./scene/createRenderer";
 import { createScene } from "./scene/createScene";
 import { fitCameraToBounds } from "./scene/fitCamera";
 import { applyViewPreset, VIEW_DIRECTIONS } from "./scene/viewPresets";
+import { deformedNodePositions } from "./modal/applyModalShape";
+import { calculateModalMetrics } from "./modal/modalScaling";
+import { createDefaultModalState, updateMode, updatePhase, updateRatio } from "./modal/modalState";
+import type { DisplayRatio, ModalPhase } from "./modal/modalTypes";
+import { createModalObjects, updateModalGeometry } from "./modal/updateModalGeometry";
 import { createMembers } from "./structure/createMembers";
 import { createNodes } from "./structure/createNodes";
 import { calculateModelBounds } from "./structure/modelBounds";
@@ -19,6 +24,8 @@ import {
 import { updateStructureState, type LayerVisibilityState } from "./structure/updateStructureState";
 import { createControlPanel } from "./ui/createControlPanel";
 import { createMemberInfoPanel } from "./ui/memberInfo";
+import { createModalControls } from "./ui/modalControls";
+import { createModalInfoPanel } from "./ui/modalInfoPanel";
 import { createResultsPanel } from "./ui/resultsPanel";
 import { createVariantControls } from "./ui/variantControls";
 
@@ -37,6 +44,16 @@ function resizeRenderer(renderer: WebGLRenderer, container: HTMLElement): void {
   renderer.setSize(container.clientWidth, container.clientHeight);
 }
 
+function setNodePositions(nodeObjects: ReturnType<typeof createNodes>, positions: Map<number, Vector3>): void {
+  for (const child of nodeObjects.group.children) {
+    const nodeId = child.userData.nodeId as number | undefined;
+    const position = nodeId === undefined ? undefined : positions.get(nodeId);
+    if (position && child instanceof Mesh) {
+      child.position.copy(position);
+    }
+  }
+}
+
 function renderError(error: unknown): void {
   if (!app) {
     return;
@@ -53,7 +70,11 @@ function renderError(error: unknown): void {
 }
 
 async function main(): Promise<void> {
-  const [data, summary] = await Promise.all([loadViewerData(), loadViewerSummary()]);
+  const [data, summary, modalShapes] = await Promise.all([
+    loadViewerData(),
+    loadViewerSummary(),
+    loadViewerModalShapes()
+  ]);
   renderViewer();
 
   const shell = document.querySelector<HTMLDivElement>(".viewer-shell");
@@ -71,15 +92,21 @@ async function main(): Promise<void> {
   const variantSets = getVariantMemberSets(data.structures.members);
   validateVariantSets(variantSets);
   const memberObjects = createMembers(data.structures.members, data.nodeById);
+  const modalObjects = createModalObjects(variantSets.finalMembers, data.nodeById);
 
-  sceneObjects.scene.add(memberObjects.group, nodeObjects.group);
+  sceneObjects.scene.add(memberObjects.group, modalObjects.group, nodeObjects.group);
   const initialObjectCount = sceneObjects.scene.children.length;
   let currentVariant: StructureVariantState = "m1";
+  let modalState = createDefaultModalState(modalShapes);
   const layerVisibility: LayerVisibilityState = {
     frame: true,
     truss: true,
     deleted: true
   };
+  const originalNodePositions = new Map<number, Vector3>(
+    data.nodes.map((node) => [node.nodeId, new Vector3(node.x, node.y, node.z)])
+  );
+  const bboxDiagonal = bounds.size.length();
 
   const updateDiagnostics = () => {
     const counts = countVariantMembers(variantSets, currentVariant);
@@ -99,6 +126,9 @@ async function main(): Promise<void> {
     sceneRoot.dataset.boundsMax = JSON.stringify(bounds.box.max.toArray());
     sceneRoot.dataset.cameraPosition = JSON.stringify(camera.position.toArray());
     sceneRoot.dataset.controlsTarget = JSON.stringify(controls.target.toArray());
+    sceneRoot.dataset.modalMode = String(modalState.mode);
+    sceneRoot.dataset.modalPhase = String(modalState.phase);
+    sceneRoot.dataset.modalRatio = String(modalState.ratio);
   };
 
   const setView = (view: "isometric" | "xy" | "xz" | "yz") => {
@@ -110,6 +140,7 @@ async function main(): Promise<void> {
 
   const resetView = () => setView("isometric");
   const memberInfo = createMemberInfoPanel();
+  const modalInfo = createModalInfoPanel();
   const variantControls = createVariantControls(currentVariant, (variant) => {
     setVariant(variant);
   });
@@ -120,11 +151,17 @@ async function main(): Promise<void> {
     onToggleFrame: (visible) => {
       layerVisibility.frame = visible;
       updateStructureState(memberObjects, currentVariant, layerVisibility);
+      if (currentVariant === "modal") {
+        applyModalState();
+      }
       updateDiagnostics();
     },
     onToggleTruss: (visible) => {
       layerVisibility.truss = visible;
       updateStructureState(memberObjects, currentVariant, layerVisibility);
+      if (currentVariant === "modal") {
+        applyModalState();
+      }
       updateDiagnostics();
     },
     onToggleDeleted: (visible) => {
@@ -143,21 +180,99 @@ async function main(): Promise<void> {
     onReset: resetView
   });
 
-  function setVariant(variant: StructureVariantState): void {
-    currentVariant = variant;
-    updateStructureState(memberObjects, currentVariant, layerVisibility);
-    const counts = countVariantMembers(variantSets, currentVariant);
-    panel.setVariantLabel(currentVariant, counts);
-    variantControls.setActiveVariant(currentVariant);
-    if (currentVariant === "deleted") {
-      memberInfo.showDeletedInfo(variantSets.deletedMembers, memberInfo.showMember);
-    } else {
-      memberInfo.clear();
+  const modalControls = createModalControls({
+    onMode: (mode) => {
+      modalState = updateMode(modalState, mode);
+      applyModalState();
+    },
+    onPhase: (phase: ModalPhase) => {
+      modalState = updatePhase(modalState, phase);
+      applyModalState();
+    },
+    onRatio: (ratio: DisplayRatio) => {
+      modalState = updateRatio(modalState, ratio);
+      applyModalState();
+    },
+    onToggleDeformed: (visible) => {
+      modalState = { ...modalState, showDeformed: visible };
+      applyModalState();
+    },
+    onToggleOverlay: (visible) => {
+      modalState = { ...modalState, showUndeformedOverlay: visible };
+      applyModalState();
+    }
+  });
+
+  function activeModalShape() {
+    const shape = modalShapes.find((item) => item.mode === modalState.mode);
+    if (!shape) {
+      throw new Error(`Mode ${modalState.mode} is not available`);
+    }
+    return shape;
+  }
+
+  function restoreOriginalNodePositions(): void {
+    setNodePositions(nodeObjects, originalNodePositions);
+  }
+
+  function applyModalState(): void {
+    try {
+      const shape = activeModalShape();
+      const metrics = calculateModalMetrics(shape, data.nodes, bboxDiagonal, modalState.ratio);
+      const positions = deformedNodePositions(
+        data.nodes,
+        shape,
+        bboxDiagonal,
+        modalState.phase,
+        modalState.ratio
+      );
+      setNodePositions(nodeObjects, positions);
+      updateModalGeometry(
+        modalObjects,
+        variantSets.finalMembers,
+        positions,
+        layerVisibility.frame,
+        layerVisibility.truss,
+        modalState.showDeformed,
+        modalState.showUndeformedOverlay
+      );
+      modalInfo.update(metrics, modalState.ratio);
+    } catch (error) {
+      modalInfo.showError(error instanceof Error ? error.message : String(error));
+      modalObjects.group.visible = false;
     }
     updateDiagnostics();
   }
 
-  panel.element.append(variantControls.element, createResultsPanel(summary), memberInfo.element);
+  function setVariant(variant: StructureVariantState): void {
+    currentVariant = variant;
+    updateStructureState(memberObjects, currentVariant, layerVisibility);
+    modalObjects.group.visible = currentVariant === "modal";
+    const counts = countVariantMembers(variantSets, currentVariant);
+    panel.setVariantLabel(currentVariant, counts);
+    variantControls.setActiveVariant(currentVariant);
+    if (currentVariant === "deleted") {
+      restoreOriginalNodePositions();
+      memberInfo.showDeletedInfo(variantSets.deletedMembers, memberInfo.showMember);
+      modalInfo.clear();
+    } else if (currentVariant === "modal") {
+      memberInfo.clear();
+      applyModalState();
+    } else {
+      restoreOriginalNodePositions();
+      memberInfo.clear();
+      modalInfo.clear();
+    }
+    updateDiagnostics();
+  }
+
+  panel.element.append(
+    variantControls.element,
+    createResultsPanel(summary),
+    modalControls,
+    modalInfo.element,
+    memberInfo.element
+  );
   shell.prepend(panel.element);
   setVariant("m1");
 

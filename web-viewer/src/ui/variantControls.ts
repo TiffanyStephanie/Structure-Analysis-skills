@@ -8,7 +8,8 @@ export interface VariantControls {
 const LABELS: Record<StructureVariantState, string> = {
   m1: "M1 Structure",
   final: "Final Structure",
-  deleted: "Deleted Members"
+  deleted: "Deleted Members",
+  modal: "Modal Analysis"
 };
 
 export function createVariantControls(

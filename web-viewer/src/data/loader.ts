@@ -42,3 +42,7 @@ export async function loadViewerData(): Promise<LoadedViewerData> {
 export async function loadViewerSummary(): Promise<ProjectSummary> {
   return loadJson<ProjectSummary>("./data/results_summary.json");
 }
+
+export async function loadViewerModalShapes(): Promise<ModalShape[]> {
+  return loadJson<ModalShape[]>("./data/modal_shapes.json");
+}
