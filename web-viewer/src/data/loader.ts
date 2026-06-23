@@ -1,12 +1,13 @@
 import type {
   LoadedProjectData,
+  LoadedViewerData,
   ModalShape,
   NodeData,
   ProjectManifest,
   ProjectSummary,
   StructuresData
 } from "./schema";
-import { validateProjectData } from "./validator";
+import { validateProjectData, validateViewerData } from "./validator";
 
 async function loadJson<T>(path: string): Promise<T> {
   const response = await fetch(path, { cache: "no-store" });
@@ -26,4 +27,14 @@ export async function loadProjectData(): Promise<LoadedProjectData> {
   ]);
 
   return validateProjectData(manifest, nodes, structures, modalShapes, summary);
+}
+
+export async function loadViewerData(): Promise<LoadedViewerData> {
+  const [manifest, nodes, structures] = await Promise.all([
+    loadJson<ProjectManifest>("./data/project_manifest.json"),
+    loadJson<NodeData[]>("./data/nodes.json"),
+    loadJson<StructuresData>("./data/structures.json")
+  ]);
+
+  return validateViewerData(manifest, nodes, structures);
 }

@@ -83,7 +83,9 @@ def test_tags_and_frozen_hashes_are_checked() -> None:
     assert exported.manifest["tagCommits"]["task3-final-modal"] == (
         "c8e1adc2d29a6c34fe74f6ea443de5ffb954e075"
     )
-    assert exported.manifest["tagCommits"]["course-project-final"] == exported.manifest["head"]
+    assert exported.manifest["tagCommits"]["course-project-final"] == (
+        "f2ed482bfbf7cfbed01c338a2a9990979cc216ea"
+    )
     assert exported.manifest["checkedFrozenFileHashes"]["data/model.json"] == (
         "3efcd21d7a5d7d81d88e397db6740e2b47cdf42200a072382aa6a6116c439a96"
     )

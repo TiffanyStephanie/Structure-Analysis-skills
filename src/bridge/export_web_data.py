@@ -120,6 +120,17 @@ def git_head(root: Path) -> str:
     return completed.stdout.strip()
 
 
+def git_is_ancestor(root: Path, ancestor: str, descendant: str) -> bool:
+    completed = subprocess.run(
+        ["git", "merge-base", "--is-ancestor", ancestor, descendant],
+        cwd=root,
+        check=False,
+        capture_output=True,
+        text=True,
+    )
+    return completed.returncode == 0
+
+
 def _int_set_from_rows(rows: list[dict[str, str]], column: str) -> set[int]:
     return {int(row[column]) for row in rows}
 
@@ -203,8 +214,8 @@ def _validate_tags(root: Path, frozen_artifacts: dict[str, Any]) -> dict[str, st
 
     course_commit = git_commit_for_tag(root, "course-project-final")
     actual["course-project-final"] = course_commit
-    if course_commit != git_head(root):
-        raise ValueError("course-project-final does not point to the current W0 branch point")
+    if not git_is_ancestor(root, course_commit, git_head(root)):
+        raise ValueError("course-project-final is not an ancestor of the current branch")
 
     return actual
 

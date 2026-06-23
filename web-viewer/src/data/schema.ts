@@ -96,3 +96,12 @@ export interface LoadedProjectData {
   nodeById: Map<number, NodeData>;
   memberById: Map<number, MemberData>;
 }
+
+export interface LoadedViewerData {
+  manifest: ProjectManifest;
+  nodes: NodeData[];
+  structures: StructuresData;
+  nodeById: Map<number, NodeData>;
+  memberById: Map<number, MemberData>;
+  m1Members: MemberData[];
+}

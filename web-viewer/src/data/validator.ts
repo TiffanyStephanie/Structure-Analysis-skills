@@ -1,5 +1,6 @@
 import type {
   LoadedProjectData,
+  LoadedViewerData,
   MemberData,
   ModalShape,
   NodeData,
@@ -7,6 +8,7 @@ import type {
   ProjectSummary,
   StructuresData
 } from "./schema";
+import { resolveM1ElementType } from "../structure/memberType";
 
 const EXPECTED_DELETED_MEMBERS = [17, 19, 22, 24, 41, 43, 46, 48];
 
@@ -126,5 +128,46 @@ export function validateProjectData(
     summary,
     nodeById,
     memberById
+  };
+}
+
+export function validateViewerData(
+  manifest: ProjectManifest,
+  nodes: NodeData[],
+  structures: StructuresData
+): LoadedViewerData {
+  assert(manifest.schemaVersion === 1, "unsupported manifest schema");
+  assert(nodes.length === 29, "nodes.json must contain 29 nodes");
+
+  const nodeById = new Map<number, NodeData>();
+  for (const node of nodes) {
+    validateNode(node);
+    assert(!nodeById.has(node.nodeId), `duplicate nodeId ${node.nodeId}`);
+    nodeById.set(node.nodeId, node);
+  }
+
+  const memberById = new Map<number, MemberData>();
+  const nodeIds = new Set(nodeById.keys());
+  for (const member of structures.members) {
+    validateMember(member, nodeIds);
+    assert(!memberById.has(member.memberId), `duplicate memberId ${member.memberId}`);
+    memberById.set(member.memberId, member);
+  }
+
+  const m1Members = structures.members.filter((member) => member.activeInM1);
+  const frameCount = m1Members.filter((member) => resolveM1ElementType(member) === "FRAME3D").length;
+  const trussCount = m1Members.filter((member) => resolveM1ElementType(member) === "TRUSS3D").length;
+
+  assert(m1Members.length === 94, "M1 active member count must be 94");
+  assert(frameCount === 74, "M1 FRAME3D count must be 74");
+  assert(trussCount === 20, "M1 TRUSS3D count must be 20");
+
+  return {
+    manifest,
+    nodes,
+    structures,
+    nodeById,
+    memberById,
+    m1Members
   };
 }
