@@ -116,3 +116,11 @@ results/task3/batch_b/*
 results/task3/batch_c/*
 !results/task3/batch_c/analytical_validation.csv
 !results/task3/batch_c/solver_validation.json
+!results/task3/modal_candidates.csv
+!results/task3/modal_frequencies.csv
+!results/task3/modal_shapes.json
+!results/task3/modal_residuals.csv
+!results/task3/modal_orthogonality.csv
+!results/task3/modal_participation.csv
+!results/task3/modal_energy_metrics.csv
+!results/task3/modal_d_audit.json

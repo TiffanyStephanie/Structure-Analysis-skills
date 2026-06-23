@@ -17,6 +17,7 @@ class ModalResult:
     circular_frequencies_rad_s: FloatArray
     frequencies_hz: FloatArray
     modes: FloatArray
+    modal_mass_before_normalization: FloatArray
     residuals: FloatArray
     mass_norm_errors: FloatArray
     mass_orthogonality_error: float
@@ -73,8 +74,11 @@ def solve_symmetric_modes(
     selected = positive_indices[:target_modes]
     eigenvalues = values[selected].copy()
     modes = vectors[:, selected].copy()
+    modal_mass_before = np.asarray([
+        float(modes[:, index] @ M @ modes[:, index]) for index in range(target_modes)
+    ])
     for index in range(target_modes):
-        norm = float(np.sqrt(modes[:, index] @ M @ modes[:, index]))
+        norm = float(np.sqrt(modal_mass_before[index]))
         modes[:, index] /= norm
     frequencies = np.sqrt(eigenvalues) / (2.0 * np.pi)
     gaps: list[float | None] = []
@@ -110,6 +114,7 @@ def solve_symmetric_modes(
         circular_frequencies_rad_s=np.sqrt(eigenvalues),
         frequencies_hz=frequencies,
         modes=modes,
+        modal_mass_before_normalization=modal_mass_before,
         residuals=residuals,
         mass_norm_errors=np.abs(np.diag(mass_gram) - 1.0),
         mass_orthogonality_error=float(np.max(np.abs(mass_gram - np.eye(target_modes)))),
