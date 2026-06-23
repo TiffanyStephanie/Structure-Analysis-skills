@@ -124,3 +124,12 @@ results/task3/batch_c/*
 !results/task3/modal_participation.csv
 !results/task3/modal_energy_metrics.csv
 !results/task3/modal_d_audit.json
+!results/task3/final_mode_classification.csv
+!results/task3/m1_modal_candidates.csv
+!results/task3/m1_modal_frequencies.csv
+!results/task3/m1_modal_shapes.json
+!results/task3/m1_modal_participation.csv
+!results/task3/modal_mac_comparison.csv
+!results/task3/modal_pairing.csv
+!results/task3/modal_comparison.csv
+!results/task3/task3_final_audit.json

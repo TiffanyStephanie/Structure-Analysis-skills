@@ -127,4 +127,3 @@ def test_energy_metrics_are_objective_and_not_classified():
             assert set(json.loads(row[key])) == {"UX", "UY", "UZ", "RX", "RY", "RZ"}
     assert audit["mode_classification_performed"] is False
     assert audit["task1_comparison_performed"] is False
-    assert not (ROOT / "docs" / "TASK3_MODAL_REPORT.md").exists()
