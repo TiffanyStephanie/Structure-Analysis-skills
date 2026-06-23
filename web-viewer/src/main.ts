@@ -1,16 +1,19 @@
 import { Mesh, Vector3, WebGLRenderer } from "three";
 import "./style.css";
 import { loadViewerData, loadViewerModalShapes, loadViewerSummary } from "./data/loader";
+import { setAnimationLoop, setAnimationSpeed, pauseAnimation, playAnimation, stopAnimation } from "./modal/animationState";
 import { createCamera } from "./scene/createCamera";
 import { createControls } from "./scene/createControls";
 import { createRenderer } from "./scene/createRenderer";
 import { createScene } from "./scene/createScene";
 import { fitCameraToBounds } from "./scene/fitCamera";
 import { applyViewPreset, VIEW_DIRECTIONS } from "./scene/viewPresets";
-import { deformedNodePositions } from "./modal/applyModalShape";
-import { calculateModalMetrics } from "./modal/modalScaling";
+import { writeDeformedNodePositionsAtPhase } from "./modal/applyModalShape";
+import { displayPeriodSeconds } from "./modal/animationClock";
+import { ModalAnimator } from "./modal/modalAnimator";
+import { calculateModalMetricsFromVectors, modalVectorByNode } from "./modal/modalScaling";
 import { createDefaultModalState, updateMode, updatePhase, updateRatio } from "./modal/modalState";
-import type { DisplayRatio, ModalPhase } from "./modal/modalTypes";
+import type { AnimationSpeed, DisplayRatio, ModalPhase } from "./modal/modalTypes";
 import { createModalObjects, updateModalGeometry } from "./modal/updateModalGeometry";
 import { createMembers } from "./structure/createMembers";
 import { createNodes } from "./structure/createNodes";
@@ -24,6 +27,7 @@ import {
 import { updateStructureState, type LayerVisibilityState } from "./structure/updateStructureState";
 import { createControlPanel } from "./ui/createControlPanel";
 import { createMemberInfoPanel } from "./ui/memberInfo";
+import { createModalAnimationControls } from "./ui/modalAnimationControls";
 import { createModalControls } from "./ui/modalControls";
 import { createModalInfoPanel } from "./ui/modalInfoPanel";
 import { createResultsPanel } from "./ui/resultsPanel";
@@ -96,8 +100,10 @@ async function main(): Promise<void> {
 
   sceneObjects.scene.add(memberObjects.group, modalObjects.group, nodeObjects.group);
   const initialObjectCount = sceneObjects.scene.children.length;
+  const rafLoopCount = 1;
   let currentVariant: StructureVariantState = "m1";
   let modalState = createDefaultModalState(modalShapes);
+  const modalAnimator = new ModalAnimator();
   const layerVisibility: LayerVisibilityState = {
     frame: true,
     truss: true,
@@ -106,6 +112,10 @@ async function main(): Promise<void> {
   const originalNodePositions = new Map<number, Vector3>(
     data.nodes.map((node) => [node.nodeId, new Vector3(node.x, node.y, node.z)])
   );
+  const modalNodePositions = new Map<number, Vector3>(
+    data.nodes.map((node) => [node.nodeId, new Vector3(node.x, node.y, node.z)])
+  );
+  const modalVectorsByMode = new Map(modalShapes.map((shape) => [shape.mode, modalVectorByNode(shape)]));
   const bboxDiagonal = bounds.size.length();
 
   const updateDiagnostics = () => {
@@ -128,7 +138,13 @@ async function main(): Promise<void> {
     sceneRoot.dataset.controlsTarget = JSON.stringify(controls.target.toArray());
     sceneRoot.dataset.modalMode = String(modalState.mode);
     sceneRoot.dataset.modalPhase = String(modalState.phase);
+    sceneRoot.dataset.modalAnimationPhase = String(modalState.animationPhaseRadians);
+    sceneRoot.dataset.modalPlaying = String(modalState.isPlaying);
+    sceneRoot.dataset.modalLoop = String(modalState.loop);
+    sceneRoot.dataset.modalSpeed = String(modalState.speed);
+    sceneRoot.dataset.modalDisplayPeriodSeconds = String(displayPeriodSeconds(modalState.speed));
     sceneRoot.dataset.modalRatio = String(modalState.ratio);
+    sceneRoot.dataset.rafLoopCount = String(rafLoopCount);
   };
 
   const setView = (view: "isometric" | "xy" | "xz" | "yz") => {
@@ -183,11 +199,15 @@ async function main(): Promise<void> {
   const modalControls = createModalControls({
     onMode: (mode) => {
       modalState = updateMode(modalState, mode);
+      modalAnimator.resetClock();
       applyModalState();
+      syncModalAnimationControls();
     },
     onPhase: (phase: ModalPhase) => {
       modalState = updatePhase(modalState, phase);
+      modalAnimator.resetClock();
       applyModalState();
+      syncModalAnimationControls();
     },
     onRatio: (ratio: DisplayRatio) => {
       modalState = updateRatio(modalState, ratio);
@@ -202,6 +222,45 @@ async function main(): Promise<void> {
       applyModalState();
     }
   });
+  const modalAnimationControls = createModalAnimationControls({
+    onPlay: () => {
+      if (currentVariant !== "modal") {
+        setVariant("modal");
+      }
+      modalState = playAnimation(modalState);
+      modalAnimator.resetClock();
+      syncModalAnimationControls();
+      updateDiagnostics();
+    },
+    onPause: () => {
+      modalState = pauseAnimation(modalState);
+      modalAnimator.resetClock();
+      syncModalAnimationControls();
+      updateDiagnostics();
+    },
+    onStop: () => {
+      modalState = stopAnimation(modalState);
+      modalAnimator.resetClock();
+      applyModalState();
+      syncModalAnimationControls();
+    },
+    onLoop: (enabled) => {
+      modalState = setAnimationLoop(modalState, enabled);
+      syncModalAnimationControls();
+      updateDiagnostics();
+    },
+    onSpeed: (speed: AnimationSpeed) => {
+      modalState = setAnimationSpeed(modalState, speed);
+      syncModalAnimationControls();
+      updateDiagnostics();
+    }
+  });
+
+  function syncModalAnimationControls(): void {
+    modalAnimationControls.setPlaying(modalState.isPlaying);
+    modalAnimationControls.setLoop(modalState.loop);
+    modalAnimationControls.setSpeed(modalState.speed);
+  }
 
   function activeModalShape() {
     const shape = modalShapes.find((item) => item.mode === modalState.mode);
@@ -218,19 +277,29 @@ async function main(): Promise<void> {
   function applyModalState(): void {
     try {
       const shape = activeModalShape();
-      const metrics = calculateModalMetrics(shape, data.nodes, bboxDiagonal, modalState.ratio);
-      const positions = deformedNodePositions(
-        data.nodes,
+      const vectors = modalVectorsByMode.get(shape.mode);
+      if (!vectors) {
+        throw new Error(`Mode ${shape.mode} vectors are not available`);
+      }
+      const metrics = calculateModalMetricsFromVectors(
         shape,
+        data.nodes,
         bboxDiagonal,
-        modalState.phase,
-        modalState.ratio
+        modalState.ratio,
+        vectors
       );
-      setNodePositions(nodeObjects, positions);
+      writeDeformedNodePositionsAtPhase(
+        data.nodes,
+        vectors,
+        metrics.scale,
+        modalState.animationPhaseRadians,
+        modalNodePositions
+      );
+      setNodePositions(nodeObjects, modalNodePositions);
       updateModalGeometry(
         modalObjects,
         variantSets.finalMembers,
-        positions,
+        modalNodePositions,
         layerVisibility.frame,
         layerVisibility.truss,
         modalState.showDeformed,
@@ -245,7 +314,13 @@ async function main(): Promise<void> {
   }
 
   function setVariant(variant: StructureVariantState): void {
+    const wasModal = currentVariant === "modal";
     currentVariant = variant;
+    if (wasModal && currentVariant !== "modal") {
+      modalState = stopAnimation(modalState);
+      modalAnimator.resetClock();
+      syncModalAnimationControls();
+    }
     updateStructureState(memberObjects, currentVariant, layerVisibility);
     modalObjects.group.visible = currentVariant === "modal";
     const counts = countVariantMembers(variantSets, currentVariant);
@@ -257,6 +332,9 @@ async function main(): Promise<void> {
       modalInfo.clear();
     } else if (currentVariant === "modal") {
       memberInfo.clear();
+      modalState = pauseAnimation(modalState);
+      modalAnimator.resetClock();
+      syncModalAnimationControls();
       applyModalState();
     } else {
       restoreOriginalNodePositions();
@@ -270,6 +348,7 @@ async function main(): Promise<void> {
     variantControls.element,
     createResultsPanel(summary),
     modalControls,
+    modalAnimationControls.element,
     modalInfo.element,
     memberInfo.element
   );
@@ -284,12 +363,18 @@ async function main(): Promise<void> {
     updateDiagnostics();
   });
 
-  const animate = () => {
+  const animate = (timestampMs: number) => {
+    const animationUpdate = modalAnimator.update(timestampMs, modalState, currentVariant === "modal");
+    if (animationUpdate.changed) {
+      modalState = animationUpdate.state;
+      applyModalState();
+      syncModalAnimationControls();
+    }
     controls.update();
     renderer.render(sceneObjects.scene, camera);
     requestAnimationFrame(animate);
   };
-  animate();
+  requestAnimationFrame(animate);
 
   updateDiagnostics();
 }

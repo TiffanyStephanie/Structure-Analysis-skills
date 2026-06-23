@@ -138,7 +138,7 @@ def test_w3a_modal_implementation_does_not_accumulate_or_reset_camera() -> None:
     assert "currentVariant === \"modal\"" in main
     assert "variantSets.finalMembers" in main
     assert "restoreOriginalNodePositions()" in main
-    assert "deformedNodePositions(" in main
+    assert "writeDeformedNodePositionsAtPhase(" in main
     assert "sceneObjects.scene.children.length" in main
     modal_switch_body = main.split("function setVariant", maxsplit=1)[1].split(
         "panel.element.append", maxsplit=1
@@ -146,14 +146,17 @@ def test_w3a_modal_implementation_does_not_accumulate_or_reset_camera() -> None:
     assert "applyViewPreset" not in modal_switch_body
     assert "camera.position" not in modal_switch_body
     assert "controls.target" not in modal_switch_body
-    assert "node.x + phase * metrics.scale * vector.ux" in apply_modal
-    assert "node.y + phase * metrics.scale * vector.uy" in apply_modal
-    assert "node.z + phase * metrics.scale * vector.uz" in apply_modal
+    assert "node.x + phaseFactor * metrics.scale * vector.ux" in apply_modal
+    assert "node.y + phaseFactor * metrics.scale * vector.uy" in apply_modal
+    assert "node.z + phaseFactor * metrics.scale * vector.uz" in apply_modal
+    assert "writeDeformedNodePositionsAtPhase" in apply_modal
+    assert "Math.sin(animationPhaseRadians)" in apply_modal
     assert "rx" not in apply_modal.lower()
     assert "ry" not in apply_modal.lower()
     assert "rz" not in apply_modal.lower()
     assert updater.count("new LineSegments") == 3
-    assert "attribute.array.set(values)" in updater
+    assert "attribute.array.set(values)" not in updater
+    assert "values[offset]" in updater
 
 
 def test_w3a_modal_info_contains_required_warnings() -> None:

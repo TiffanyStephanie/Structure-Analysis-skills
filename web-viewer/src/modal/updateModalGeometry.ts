@@ -34,17 +34,23 @@ function updateGeometry(
   members: MemberData[],
   positionsByNode: Map<number, { x: number; y: number; z: number }>
 ): void {
-  const values: number[] = [];
+  const attribute = line.geometry.getAttribute("position") as BufferAttribute;
+  const values = attribute.array;
+  let offset = 0;
   for (const member of members) {
     const nodeI = positionsByNode.get(member.nodeI);
     const nodeJ = positionsByNode.get(member.nodeJ);
     if (!nodeI || !nodeJ) {
       throw new Error(`Member ${member.memberId} references a missing modal endpoint`);
     }
-    values.push(nodeI.x, nodeI.y, nodeI.z, nodeJ.x, nodeJ.y, nodeJ.z);
+    values[offset] = nodeI.x;
+    values[offset + 1] = nodeI.y;
+    values[offset + 2] = nodeI.z;
+    values[offset + 3] = nodeJ.x;
+    values[offset + 4] = nodeJ.y;
+    values[offset + 5] = nodeJ.z;
+    offset += 6;
   }
-  const attribute = line.geometry.getAttribute("position") as BufferAttribute;
-  attribute.array.set(values);
   attribute.needsUpdate = true;
   line.geometry.computeBoundingSphere();
 }

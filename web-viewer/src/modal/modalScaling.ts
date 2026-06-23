@@ -16,13 +16,13 @@ export function modalVectorByNode(shape: ModalShape): Map<number, { ux: number; 
   return vectors;
 }
 
-export function calculateModalMetrics(
+export function calculateModalMetricsFromVectors(
   shape: ModalShape,
   nodes: NodeData[],
   bboxDiagonal: number,
-  ratio: DisplayRatio
+  ratio: DisplayRatio,
+  vectors: Map<number, { ux: number; uy: number; uz: number }>
 ): ModalMetrics {
-  const vectors = modalVectorByNode(shape);
   let phiMax = 0;
   let maxNodeId = nodes[0]?.nodeId ?? 0;
 
@@ -48,4 +48,19 @@ export function calculateModalMetrics(
     maxNodeId,
     scale: (ratio * bboxDiagonal) / phiMax
   };
+}
+
+export function calculateModalMetrics(
+  shape: ModalShape,
+  nodes: NodeData[],
+  bboxDiagonal: number,
+  ratio: DisplayRatio
+): ModalMetrics {
+  return calculateModalMetricsFromVectors(
+    shape,
+    nodes,
+    bboxDiagonal,
+    ratio,
+    modalVectorByNode(shape)
+  );
 }
