@@ -30,7 +30,7 @@ function checkbox(label: string, checked: boolean, onChange: (checked: boolean) 
 export function createModalControls(callbacks: ModalControlCallbacks): HTMLElement {
   const section = document.createElement("section");
   section.className = "modal-controls";
-  section.innerHTML = "<h2>Modal Analysis</h2>";
+  section.innerHTML = "<h2>Modal controls</h2>";
 
   const modes = document.createElement("div");
   modes.className = "view-buttons";

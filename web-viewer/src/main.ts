@@ -25,22 +25,36 @@ import {
   type StructureVariantState
 } from "./structure/structureVariants";
 import { updateStructureState, type LayerVisibilityState } from "./structure/updateStructureState";
+import { createAppLayout } from "./ui/appLayout";
 import { createControlPanel } from "./ui/createControlPanel";
+import { createFooter } from "./ui/footer";
+import { createHeader } from "./ui/header";
+import { createHelpPanel } from "./ui/helpPanel";
 import { createMemberInfoPanel } from "./ui/memberInfo";
 import { createModalAnimationControls } from "./ui/modalAnimationControls";
 import { createModalControls } from "./ui/modalControls";
 import { createModalInfoPanel } from "./ui/modalInfoPanel";
+import { createNavigation, type NavigationState } from "./ui/navigation";
+import { createOverviewPanel } from "./ui/overviewPanel";
+import { createProjectSummaryModel } from "./ui/projectSummary";
 import { createResultsPanel } from "./ui/resultsPanel";
+import { annotateResponsiveState } from "./ui/responsive";
 import { createVariantControls } from "./ui/variantControls";
 
 const app = document.querySelector<HTMLDivElement>("#app");
 
-function renderViewer(): void {
+function renderLoading(): void {
   if (!app) {
     throw new Error("Application root was not found");
   }
 
-  app.innerHTML = `<div class="viewer-shell"><div id="scene-root" class="scene-root"></div></div>`;
+  app.innerHTML = `
+    <section class="status-panel loading" aria-live="polite">
+      <p class="eyebrow">Frozen results</p>
+      <h1>Nianyuwan Bridge Structural Viewer</h1>
+      <p>Loading frozen visualization data...</p>
+    </section>
+  `;
 }
 
 function resizeRenderer(renderer: WebGLRenderer, container: HTMLElement): void {
@@ -74,27 +88,32 @@ function renderError(error: unknown): void {
 }
 
 async function main(): Promise<void> {
+  renderLoading();
+  if (new URLSearchParams(window.location.search).has("w4aError")) {
+    throw new Error("W4A test error state: frozen data could not be loaded.");
+  }
   const [data, summary, modalShapes] = await Promise.all([
     loadViewerData(),
     loadViewerSummary(),
     loadViewerModalShapes()
   ]);
-  renderViewer();
-
-  const shell = document.querySelector<HTMLDivElement>(".viewer-shell");
-  const sceneRoot = document.querySelector<HTMLDivElement>("#scene-root");
-  if (!shell || !sceneRoot) {
-    throw new Error("Viewer containers were not created");
-  }
 
   const bounds = calculateModelBounds(data.nodes);
+  const variantSets = getVariantMemberSets(data.structures.members);
+  validateVariantSets(variantSets);
+  const projectModel = createProjectSummaryModel(data, summary, modalShapes, variantSets);
+  if (!app) {
+    throw new Error("Application root was not found");
+  }
+  const layout = createAppLayout(app, projectModel);
+  annotateResponsiveState(layout.shell);
+  const shell = layout.shell;
+  const sceneRoot = layout.sceneRoot;
   const renderer = createRenderer(sceneRoot);
   const camera = createCamera(sceneRoot, bounds);
   const controls = createControls(camera, renderer, bounds.center);
   const sceneObjects = createScene(bounds);
   const nodeObjects = createNodes(data.nodes);
-  const variantSets = getVariantMemberSets(data.structures.members);
-  validateVariantSets(variantSets);
   const memberObjects = createMembers(data.structures.members, data.nodeById);
   const modalObjects = createModalObjects(variantSets.finalMembers, data.nodeById);
 
@@ -155,10 +174,17 @@ async function main(): Promise<void> {
   setView("isometric");
 
   const resetView = () => setView("isometric");
+  let currentNavigation: NavigationState = "overview";
+  const appHeader = createHeader(projectModel);
+  const overviewPanel = createOverviewPanel(projectModel);
+  const appFooter = createFooter(projectModel);
   const memberInfo = createMemberInfoPanel();
   const modalInfo = createModalInfoPanel();
   const variantControls = createVariantControls(currentVariant, (variant) => {
-    setVariant(variant);
+    setNavigation(variant);
+  });
+  const navigation = createNavigation(currentNavigation, (state) => {
+    setNavigation(state);
   });
   const panel = createControlPanel(data, {
     onToggleNodes: (visible) => {
@@ -344,16 +370,31 @@ async function main(): Promise<void> {
     updateDiagnostics();
   }
 
+  function setNavigation(state: NavigationState): void {
+    currentNavigation = state;
+    navigation.setActive(state);
+    appHeader.setState(state);
+    overviewPanel.setState(state);
+    if (state === "overview") {
+      setVariant("m1");
+      return;
+    }
+    setVariant(state);
+  }
+
   panel.element.append(
     variantControls.element,
-    createResultsPanel(summary),
+    createResultsPanel(summary, projectModel),
     modalControls,
     modalAnimationControls.element,
-    modalInfo.element,
-    memberInfo.element
+    modalInfo.element
   );
-  shell.prepend(panel.element);
-  setVariant("m1");
+  layout.headerSlot.append(appHeader.element);
+  layout.navSlot.append(navigation.element);
+  layout.controlSlot.append(panel.element);
+  layout.detailsSlot.append(overviewPanel.element, createHelpPanel(), memberInfo.element);
+  layout.footerSlot.append(appFooter);
+  setNavigation("overview");
 
   window.addEventListener("resize", () => {
     resizeRenderer(renderer, sceneRoot);

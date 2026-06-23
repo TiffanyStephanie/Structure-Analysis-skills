@@ -47,7 +47,7 @@ export function createControlPanel(data: LoadedViewerData, callbacks: ControlPan
   panel.innerHTML = `
     <header>
       <p class="eyebrow">Current model: M1</p>
-      <h1>Nianyuwan Bridge Structural Viewer</h1>
+      <h2>Layer visibility</h2>
       <p class="variant-status" data-variant-status>State: M1 Structure</p>
     </header>
     <dl class="metrics">
@@ -69,7 +69,7 @@ export function createControlPanel(data: LoadedViewerData, callbacks: ControlPan
 
   const toggleSection = document.createElement("section");
   const toggleTitle = document.createElement("h2");
-  toggleTitle.textContent = "Visibility";
+  toggleTitle.textContent = "Layer visibility";
   toggleSection.append(
     toggleTitle,
     checkbox("Nodes", true, callbacks.onToggleNodes),
@@ -81,7 +81,7 @@ export function createControlPanel(data: LoadedViewerData, callbacks: ControlPan
 
   const viewSection = document.createElement("section");
   const viewTitle = document.createElement("h2");
-  viewTitle.textContent = "Views";
+  viewTitle.textContent = "View controls";
   const viewButtons = document.createElement("div");
   viewButtons.className = "view-buttons";
   viewButtons.append(

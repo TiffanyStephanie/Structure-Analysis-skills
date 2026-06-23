@@ -18,7 +18,7 @@ export function createVariantControls(
 ): VariantControls {
   const section = document.createElement("section");
   const title = document.createElement("h2");
-  title.textContent = "Topology";
+  title.textContent = "Structure states";
   const buttons = document.createElement("div");
   buttons.className = "variant-buttons";
 
