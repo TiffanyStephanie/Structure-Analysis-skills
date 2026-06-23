@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "figures": [
+    "deleted_members_highlight.png",
+    "final_modal_frequencies.png",
+    "mass_comparison.png",
+    "mode_01.png",
+    "mode_02.png",
+    "mode_03.png",
+    "mode_04.png",
+    "mode_05.png",
+    "topology_comparison_isometric.png",
+    "topology_comparison_xz.png"
+  ],
+  "data_sources": {
+    "topology": [
+      "data/model.json",
+      "data/model_variants/m1.json",
+      "results/task2/final/final_active_members.csv"
+    ],
+    "deleted_members": [
+      "results/task2/final/final_deleted_members.csv",
+      "data/model.json"
+    ],
+    "mass": [
+      "results/task1/final_audit.json",
+      "results/task2/final/final_audit.json"
+    ],
+    "frequencies": [
+      "results/task3/modal_frequencies.csv",
+      "results/task3/final_mode_classification.csv"
+    ],
+    "mode_shapes": [
+      "results/task3/modal_shapes.json",
+      "results/task3/final_mode_classification.csv"
+    ]
+  },
+  "no_solver_rerun": true
+}

@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "project": "Nianyuwan mixed FRAME3D/TRUSS3D steel trestle course project",
+  "source_tags": {
+    "task1-baseline-m1": "7cf80541d7877243720f1b6744ce71fc220562d8",
+    "task2-final-topology": "8424563ecdca38267ba3a0db3e1d44be0afe8bab",
+    "task3-final-modal": "c8e1adc2d29a6c34fe74f6ea443de5ffb954e075",
+    "HEAD": "c8e1adc2d29a6c34fe74f6ea443de5ffb954e075"
+  },
+  "original_model": {
+    "nodes": 29,
+    "element_records": 97
+  },
+  "m1_model": {
+    "active_members": 94,
+    "FRAME3D": 74,
+    "TRUSS3D": 20,
+    "inactive": [
+      62,
+      68,
+      93
+    ]
+  },
+  "task1": {
+    "M_Task1_kg": 3697.3522012636263,
+    "max_strength_utilization": 0.8936567313465552,
+    "max_stability_utilization": 0.9958726099625066,
+    "max_vertical_displacement_m": 0.045558043895423984
+  },
+  "task2": {
+    "final_deleted_groups": [
+      "RED_XZ_01",
+      "RED_XZ_03"
+    ],
+    "final_deleted_members": [
+      17,
+      19,
+      22,
+      24,
+      41,
+      43,
+      46,
+      48
+    ],
+    "active_members": 86,
+    "FRAME3D": 66,
+    "TRUSS3D": 20,
+    "M_topology_kg": 3313.8659282334884,
+    "total_reduction_kg": 383.4862727665118,
+    "total_reduction_percent": 10.371916223258163,
+    "max_strength_utilization": 0.9995762630664775,
+    "max_stability_utilization": 0.9691069191954093,
+    "max_abs_UY_m": 0.048218215064759054
+  },
+  "task3": {
+    "final_frequencies_hz": [
+      6.663961104104659,
+      6.691778332179082,
+      8.919306671254873,
+      9.769640004398978,
+      10.019342247703111
+    ],
+    "mode_classification": [
+      {
+        "mode": 1,
+        "frequency_hz": 6.663961104104659,
+        "classification": "竖向整体弯曲",
+        "dominant_translation_direction": "UY",
+        "dominant_energy_component": "bending"
+      },
+      {
+        "mode": 2,
+        "frequency_hz": 6.691778332179082,
+        "classification": "竖向整体弯曲",
+        "dominant_translation_direction": "UY",
+        "dominant_energy_component": "bending"
+      },
+      {
+        "mode": 3,
+        "frequency_hz": 8.919306671254873,
+        "classification": "纵向主导的弯曲耦合模态",
+        "dominant_translation_direction": "UX",
+        "dominant_energy_component": "bending"
+      },
+      {
+        "mode": 4,
+        "frequency_hz": 9.769640004398978,
+        "classification": "弯扭耦合",
+        "dominant_translation_direction": "UY",
+        "dominant_energy_component": "bending"
+      },
+      {
+        "mode": 5,
+        "frequency_hz": 10.019342247703111,
+        "classification": "纵向主导的弯曲耦合模态",
+        "dominant_translation_direction": "UX",
+        "dominant_energy_component": "bending"
+      }
+    ],
+    "reliable_mac_pairing": [
+      {
+        "baseline_mode": "1",
+        "optimized_mode": "1",
+        "baseline_frequency_hz": "6.5928326661938685",
+        "optimized_frequency_hz": "6.663961104104659",
+        "frequency_change_percent": "1.0788752196838869",
+        "MAC": "0.6632853471337099",
+        "MAC_type": "common_translation_UX_UY_UZ",
+        "baseline_classification": "竖向整体弯曲",
+        "optimized_classification": "竖向整体弯曲",
+        "classification_changed": "False",
+        "pairing_confidence": "medium",
+        "pairing_status": "paired",
+        "reliable_frequency_change": "True",
+        "pairing_evidence": "{\"baseline_dominant_translation\": \"UY\", \"baseline_energy\": \"bending\", \"best_15x15_candidate\": true, \"not_frequency_only\": true, \"optimized_dominant_translation\": \"UY\", \"optimized_energy\": \"bending\", \"shared_baseline_candidate\": false, \"translation_dof_labels\": [[\"1\", \"UX\"], [\"1\", \"UY\"], [\"1\", \"UZ\"], [\"2\", \"UX\"], [\"2\", \"UY\"], [\"2\", \"UZ\"], [\"3\", \"UX\"], [\"3\", \"UY\"], [\"3\", \"UZ\"], [\"4\", \"UX\"], [\"4\", \"UY\"], [\"4\", \"UZ\"], [\"5\", \"UX\"], [\"5\", \"UY\"], [\"5\", \"UZ\"], [\"6\", \"UX\"], [\"6\", \"UY\"], [\"6\", \"UZ\"], [\"7\", \"UX\"], [\"7\", \"UY\"], [\"7\", \"UZ\"], [\"8\", \"UX\"], [\"8\", \"UY\"], [\"8\", \"UZ\"], [\"9\", \"UX\"], [\"9\", \"UY\"], [\"9\", \"UZ\"], [\"10\", \"UX\"], [\"10\", \"UY\"], [\"10\", \"UZ\"], [\"11\", \"UX\"], [\"11\", \"UY\"], [\"11\", \"UZ\"], [\"12\", \"UX\"], [\"12\", \"UY\"], [\"12\", \"UZ\"], [\"13\", \"UX\"], [\"13\", \"UY\"], [\"13\", \"UZ\"], [\"14\", \"UX\"], [\"14\", \"UY\"], [\"14\", \"UZ\"], [\"15\", \"UX\"], [\"15\", \"UY\"], [\"15\", \"UZ\"], [\"16\", \"UX\"], [\"16\", \"UY\"], [\"16\", \"UZ\"], [\"17\", \"UX\"], [\"17\", \"UY\"], [\"17\", \"UZ\"], [\"18\", \"UX\"], [\"18\", \"UY\"], [\"18\", \"UZ\"], [\"19\", \"UX\"], [\"19\", \"UY\"], [\"19\", \"UZ\"], [\"20\", \"UX\"], [\"20\", \"UY\"], [\"20\", \"UZ\"], [\"21\", \"UX\"], [\"21\", \"UY\"], [\"21\", \"UZ\"], [\"22\", \"UX\"], [\"22\", \"UY\"], [\"22\", \"UZ\"], [\"23\", \"UX\"], [\"23\", \"UY\"], [\"23\", \"UZ\"], [\"24\", \"UX\"], [\"24\", \"UY\"], [\"24\", \"UZ\"], [\"25\", \"UX\"], [\"25\", \"UY\"], [\"25\", \"UZ\"], [\"26\", \"UX\"], [\"26\", \"UY\"], [\"26\", \"UZ\"], [\"27\", \"UX\"], [\"27\", \"UY\"], [\"27\", \"UZ\"], [\"28\", \"UX\"], [\"28\", \"UY\"], [\"28\", \"UZ\"], [\"29\", \"UX\"], [\"29\", \"UY\"], [\"29\", \"UZ\"]]}"
+      },
+      {
+        "baseline_mode": "2",
+        "optimized_mode": "2",
+        "baseline_frequency_hz": "6.72926398410075",
+        "optimized_frequency_hz": "6.691778332179082",
+        "frequency_change_percent": "-0.5570542634415209",
+        "MAC": "0.6932255597229342",
+        "MAC_type": "common_translation_UX_UY_UZ",
+        "baseline_classification": "纵向主导的弯曲耦合模态",
+        "optimized_classification": "竖向整体弯曲",
+        "classification_changed": "True",
+        "pairing_confidence": "medium",
+        "pairing_status": "paired",
+        "reliable_frequency_change": "True",
+        "pairing_evidence": "{\"baseline_dominant_translation\": \"UX\", \"baseline_energy\": \"bending\", \"best_15x15_candidate\": true, \"not_frequency_only\": true, \"optimized_dominant_translation\": \"UY\", \"optimized_energy\": \"bending\", \"shared_baseline_candidate\": false, \"translation_dof_labels\": [[\"1\", \"UX\"], [\"1\", \"UY\"], [\"1\", \"UZ\"], [\"2\", \"UX\"], [\"2\", \"UY\"], [\"2\", \"UZ\"], [\"3\", \"UX\"], [\"3\", \"UY\"], [\"3\", \"UZ\"], [\"4\", \"UX\"], [\"4\", \"UY\"], [\"4\", \"UZ\"], [\"5\", \"UX\"], [\"5\", \"UY\"], [\"5\", \"UZ\"], [\"6\", \"UX\"], [\"6\", \"UY\"], [\"6\", \"UZ\"], [\"7\", \"UX\"], [\"7\", \"UY\"], [\"7\", \"UZ\"], [\"8\", \"UX\"], [\"8\", \"UY\"], [\"8\", \"UZ\"], [\"9\", \"UX\"], [\"9\", \"UY\"], [\"9\", \"UZ\"], [\"10\", \"UX\"], [\"10\", \"UY\"], [\"10\", \"UZ\"], [\"11\", \"UX\"], [\"11\", \"UY\"], [\"11\", \"UZ\"], [\"12\", \"UX\"], [\"12\", \"UY\"], [\"12\", \"UZ\"], [\"13\", \"UX\"], [\"13\", \"UY\"], [\"13\", \"UZ\"], [\"14\", \"UX\"], [\"14\", \"UY\"], [\"14\", \"UZ\"], [\"15\", \"UX\"], [\"15\", \"UY\"], [\"15\", \"UZ\"], [\"16\", \"UX\"], [\"16\", \"UY\"], [\"16\", \"UZ\"], [\"17\", \"UX\"], [\"17\", \"UY\"], [\"17\", \"UZ\"], [\"18\", \"UX\"], [\"18\", \"UY\"], [\"18\", \"UZ\"], [\"19\", \"UX\"], [\"19\", \"UY\"], [\"19\", \"UZ\"], [\"20\", \"UX\"], [\"20\", \"UY\"], [\"20\", \"UZ\"], [\"21\", \"UX\"], [\"21\", \"UY\"], [\"21\", \"UZ\"], [\"22\", \"UX\"], [\"22\", \"UY\"], [\"22\", \"UZ\"], [\"23\", \"UX\"], [\"23\", \"UY\"], [\"23\", \"UZ\"], [\"24\", \"UX\"], [\"24\", \"UY\"], [\"24\", \"UZ\"], [\"25\", \"UX\"], [\"25\", \"UY\"], [\"25\", \"UZ\"], [\"26\", \"UX\"], [\"26\", \"UY\"], [\"26\", \"UZ\"], [\"27\", \"UX\"], [\"27\", \"UY\"], [\"27\", \"UZ\"], [\"28\", \"UX\"], [\"28\", \"UY\"], [\"28\", \"UZ\"], [\"29\", \"UX\"], [\"29\", \"UY\"], [\"29\", \"UZ\"]]}"
+      },
+      {
+        "baseline_mode": "6",
+        "optimized_mode": "4",
+        "baseline_frequency_hz": "11.113194111101478",
+        "optimized_frequency_hz": "9.769640004398978",
+        "frequency_change_percent": "-12.089720500430769",
+        "MAC": "0.9495806021303338",
+        "MAC_type": "common_translation_UX_UY_UZ",
+        "baseline_classification": "not_in_m1_first_five",
+        "optimized_classification": "弯扭耦合",
+        "classification_changed": "False",
+        "pairing_confidence": "high",
+        "pairing_status": "paired",
+        "reliable_frequency_change": "True",
+        "pairing_evidence": "{\"baseline_dominant_translation\": \"not_classified_in_first_five\", \"baseline_energy\": \"not_classified_in_first_five\", \"best_15x15_candidate\": true, \"not_frequency_only\": true, \"optimized_dominant_translation\": \"UY\", \"optimized_energy\": \"bending\", \"shared_baseline_candidate\": false, \"translation_dof_labels\": [[\"1\", \"UX\"], [\"1\", \"UY\"], [\"1\", \"UZ\"], [\"2\", \"UX\"], [\"2\", \"UY\"], [\"2\", \"UZ\"], [\"3\", \"UX\"], [\"3\", \"UY\"], [\"3\", \"UZ\"], [\"4\", \"UX\"], [\"4\", \"UY\"], [\"4\", \"UZ\"], [\"5\", \"UX\"], [\"5\", \"UY\"], [\"5\", \"UZ\"], [\"6\", \"UX\"], [\"6\", \"UY\"], [\"6\", \"UZ\"], [\"7\", \"UX\"], [\"7\", \"UY\"], [\"7\", \"UZ\"], [\"8\", \"UX\"], [\"8\", \"UY\"], [\"8\", \"UZ\"], [\"9\", \"UX\"], [\"9\", \"UY\"], [\"9\", \"UZ\"], [\"10\", \"UX\"], [\"10\", \"UY\"], [\"10\", \"UZ\"], [\"11\", \"UX\"], [\"11\", \"UY\"], [\"11\", \"UZ\"], [\"12\", \"UX\"], [\"12\", \"UY\"], [\"12\", \"UZ\"], [\"13\", \"UX\"], [\"13\", \"UY\"], [\"13\", \"UZ\"], [\"14\", \"UX\"], [\"14\", \"UY\"], [\"14\", \"UZ\"], [\"15\", \"UX\"], [\"15\", \"UY\"], [\"15\", \"UZ\"], [\"16\", \"UX\"], [\"16\", \"UY\"], [\"16\", \"UZ\"], [\"17\", \"UX\"], [\"17\", \"UY\"], [\"17\", \"UZ\"], [\"18\", \"UX\"], [\"18\", \"UY\"], [\"18\", \"UZ\"], [\"19\", \"UX\"], [\"19\", \"UY\"], [\"19\", \"UZ\"], [\"20\", \"UX\"], [\"20\", \"UY\"], [\"20\", \"UZ\"], [\"21\", \"UX\"], [\"21\", \"UY\"], [\"21\", \"UZ\"], [\"22\", \"UX\"], [\"22\", \"UY\"], [\"22\", \"UZ\"], [\"23\", \"UX\"], [\"23\", \"UY\"], [\"23\", \"UZ\"], [\"24\", \"UX\"], [\"24\", \"UY\"], [\"24\", \"UZ\"], [\"25\", \"UX\"], [\"25\", \"UY\"], [\"25\", \"UZ\"], [\"26\", \"UX\"], [\"26\", \"UY\"], [\"26\", \"UZ\"], [\"27\", \"UX\"], [\"27\", \"UY\"], [\"27\", \"UZ\"], [\"28\", \"UX\"], [\"28\", \"UY\"], [\"28\", \"UZ\"], [\"29\", \"UX\"], [\"29\", \"UY\"], [\"29\", \"UZ\"]]}"
+      }
+    ],
+    "shared_baseline_pairing": [
+      {
+        "baseline_mode": "3",
+        "optimized_mode": "3",
+        "baseline_frequency_hz": "8.841491502919196",
+        "optimized_frequency_hz": "8.919306671254873",
+        "frequency_change_percent": "0.880113590676244",
+        "MAC": "0.9986911202090069",
+        "MAC_type": "common_translation_UX_UY_UZ",
+        "baseline_classification": "纵向主导的弯曲耦合模态",
+        "optimized_classification": "纵向主导的弯曲耦合模态",
+        "classification_changed": "False",
+        "pairing_confidence": "high",
+        "pairing_status": "paired_shared_baseline",
+        "reliable_frequency_change": "False",
+        "pairing_evidence": "{\"baseline_dominant_translation\": \"UX\", \"baseline_energy\": \"bending\", \"best_15x15_candidate\": true, \"not_frequency_only\": true, \"optimized_dominant_translation\": \"UX\", \"optimized_energy\": \"bending\", \"shared_baseline_candidate\": true, \"translation_dof_labels\": [[\"1\", \"UX\"], [\"1\", \"UY\"], [\"1\", \"UZ\"], [\"2\", \"UX\"], [\"2\", \"UY\"], [\"2\", \"UZ\"], [\"3\", \"UX\"], [\"3\", \"UY\"], [\"3\", \"UZ\"], [\"4\", \"UX\"], [\"4\", \"UY\"], [\"4\", \"UZ\"], [\"5\", \"UX\"], [\"5\", \"UY\"], [\"5\", \"UZ\"], [\"6\", \"UX\"], [\"6\", \"UY\"], [\"6\", \"UZ\"], [\"7\", \"UX\"], [\"7\", \"UY\"], [\"7\", \"UZ\"], [\"8\", \"UX\"], [\"8\", \"UY\"], [\"8\", \"UZ\"], [\"9\", \"UX\"], [\"9\", \"UY\"], [\"9\", \"UZ\"], [\"10\", \"UX\"], [\"10\", \"UY\"], [\"10\", \"UZ\"], [\"11\", \"UX\"], [\"11\", \"UY\"], [\"11\", \"UZ\"], [\"12\", \"UX\"], [\"12\", \"UY\"], [\"12\", \"UZ\"], [\"13\", \"UX\"], [\"13\", \"UY\"], [\"13\", \"UZ\"], [\"14\", \"UX\"], [\"14\", \"UY\"], [\"14\", \"UZ\"], [\"15\", \"UX\"], [\"15\", \"UY\"], [\"15\", \"UZ\"], [\"16\", \"UX\"], [\"16\", \"UY\"], [\"16\", \"UZ\"], [\"17\", \"UX\"], [\"17\", \"UY\"], [\"17\", \"UZ\"], [\"18\", \"UX\"], [\"18\", \"UY\"], [\"18\", \"UZ\"], [\"19\", \"UX\"], [\"19\", \"UY\"], [\"19\", \"UZ\"], [\"20\", \"UX\"], [\"20\", \"UY\"], [\"20\", \"UZ\"], [\"21\", \"UX\"], [\"21\", \"UY\"], [\"21\", \"UZ\"], [\"22\", \"UX\"], [\"22\", \"UY\"], [\"22\", \"UZ\"], [\"23\", \"UX\"], [\"23\", \"UY\"], [\"23\", \"UZ\"], [\"24\", \"UX\"], [\"24\", \"UY\"], [\"24\", \"UZ\"], [\"25\", \"UX\"], [\"25\", \"UY\"], [\"25\", \"UZ\"], [\"26\", \"UX\"], [\"26\", \"UY\"], [\"26\", \"UZ\"], [\"27\", \"UX\"], [\"27\", \"UY\"], [\"27\", \"UZ\"], [\"28\", \"UX\"], [\"28\", \"UY\"], [\"28\", \"UZ\"], [\"29\", \"UX\"], [\"29\", \"UY\"], [\"29\", \"UZ\"]]}"
+      },
+      {
+        "baseline_mode": "3",
+        "optimized_mode": "5",
+        "baseline_frequency_hz": "8.841491502919196",
+        "optimized_frequency_hz": "10.019342247703111",
+        "frequency_change_percent": "13.321855756972958",
+        "MAC": "0.9748513288523578",
+        "MAC_type": "common_translation_UX_UY_UZ",
+        "baseline_classification": "纵向主导的弯曲耦合模态",
+        "optimized_classification": "纵向主导的弯曲耦合模态",
+        "classification_changed": "False",
+        "pairing_confidence": "high",
+        "pairing_status": "paired_shared_baseline",
+        "reliable_frequency_change": "False",
+        "pairing_evidence": "{\"baseline_dominant_translation\": \"UX\", \"baseline_energy\": \"bending\", \"best_15x15_candidate\": true, \"not_frequency_only\": true, \"optimized_dominant_translation\": \"UX\", \"optimized_energy\": \"bending\", \"shared_baseline_candidate\": true, \"translation_dof_labels\": [[\"1\", \"UX\"], [\"1\", \"UY\"], [\"1\", \"UZ\"], [\"2\", \"UX\"], [\"2\", \"UY\"], [\"2\", \"UZ\"], [\"3\", \"UX\"], [\"3\", \"UY\"], [\"3\", \"UZ\"], [\"4\", \"UX\"], [\"4\", \"UY\"], [\"4\", \"UZ\"], [\"5\", \"UX\"], [\"5\", \"UY\"], [\"5\", \"UZ\"], [\"6\", \"UX\"], [\"6\", \"UY\"], [\"6\", \"UZ\"], [\"7\", \"UX\"], [\"7\", \"UY\"], [\"7\", \"UZ\"], [\"8\", \"UX\"], [\"8\", \"UY\"], [\"8\", \"UZ\"], [\"9\", \"UX\"], [\"9\", \"UY\"], [\"9\", \"UZ\"], [\"10\", \"UX\"], [\"10\", \"UY\"], [\"10\", \"UZ\"], [\"11\", \"UX\"], [\"11\", \"UY\"], [\"11\", \"UZ\"], [\"12\", \"UX\"], [\"12\", \"UY\"], [\"12\", \"UZ\"], [\"13\", \"UX\"], [\"13\", \"UY\"], [\"13\", \"UZ\"], [\"14\", \"UX\"], [\"14\", \"UY\"], [\"14\", \"UZ\"], [\"15\", \"UX\"], [\"15\", \"UY\"], [\"15\", \"UZ\"], [\"16\", \"UX\"], [\"16\", \"UY\"], [\"16\", \"UZ\"], [\"17\", \"UX\"], [\"17\", \"UY\"], [\"17\", \"UZ\"], [\"18\", \"UX\"], [\"18\", \"UY\"], [\"18\", \"UZ\"], [\"19\", \"UX\"], [\"19\", \"UY\"], [\"19\", \"UZ\"], [\"20\", \"UX\"], [\"20\", \"UY\"], [\"20\", \"UZ\"], [\"21\", \"UX\"], [\"21\", \"UY\"], [\"21\", \"UZ\"], [\"22\", \"UX\"], [\"22\", \"UY\"], [\"22\", \"UZ\"], [\"23\", \"UX\"], [\"23\", \"UY\"], [\"23\", \"UZ\"], [\"24\", \"UX\"], [\"24\", \"UY\"], [\"24\", \"UZ\"], [\"25\", \"UX\"], [\"25\", \"UY\"], [\"25\", \"UZ\"], [\"26\", \"UX\"], [\"26\", \"UY\"], [\"26\", \"UZ\"], [\"27\", \"UX\"], [\"27\", \"UY\"], [\"27\", \"UZ\"], [\"28\", \"UX\"], [\"28\", \"UY\"], [\"28\", \"UZ\"], [\"29\", \"UX\"], [\"29\", \"UY\"], [\"29\", \"UZ\"]]}"
+      }
+    ],
+    "batch_d_result_hashes": {
+      "1": "7a238ee1005db871085920aaa6ce9fe549b24addd7c726086718012fc7bb44f9",
+      "2": "e0ccd41ff65bb36b585f56feb9c686e0587c162c06e0276fd16c56c220a80a37",
+      "3": "079814f84376c8476f687392dcbc4b2e12cdcda4d56814fd9a0f71220ea62b21",
+      "4": "3f395c45b8c0786cde2fb8f200893582d285faa949bd0edf61f9b5a80eaa3ec8",
+      "5": "314fdfcd27e4b599f81e129178f992dafb0a84e9809b766617c1dee95a323efb",
+      "6": "3f33a7a3ad723fc874bf6599022eefd723d26c56215bc1d2950287c44a82e159",
+      "7": "94ef7f11a2f4d973398fb92f74959ab70791e252cab01a258fb9295ec066f0b2",
+      "8": "7ed9d6d47fe224c86a9645f8e7a328500b991aad36af6f3fcdcdcd49b5a202aa",
+      "9": "c705e9c7cb59d629cd0b3486386d1f742d471b89794330e091b8666eb56c9198",
+      "10": "72630776baa0763780f7e8b722b55370f7a33eea5777af7fa3b49212e01999a4",
+      "11": "bde037751022044278318669c75a46de2d1ece2be695fd348bd8811c778ecc70",
+      "12": "944f98add344d0dfdb910e4e86664c7cf5a4d304d36258e4840e69520d215cbe",
+      "13": "030acd1340d3f4a8d8d957341b9470947be35fb7aa9ea5850d0068920152838d",
+      "14": "967fb999a43d3ada07af05af87a4fa8ced3721f1e62fd7bd5f7af6c988641707",
+      "15": "154edf3af957885edf0dbabe0495142039450c9f12f36a06df84c238b49b6f45"
+    }
+  },
+  "frozen_artifact_hashes": {
+    "task1_report": "141eae53ef1f6e81a1daaa076aec28ae93669681cec67c92ede3efe4d86e3c09",
+    "task2_report": "b81c9514262001d42b54f922f1f84a111eaecdecd0b4bb73a8c2dd706e90bc1a",
+    "task3_report": "fd15bdf77f35ac20b9274bc0395b8940411c4f6f3642da5e97ed9ae25d2e0992",
+    "task1_audit": "55fb22bac9d888dfe70d1857c5abc536b2f8395eed309d62bd59532fad914ae3",
+    "task2_audit": "03bdc720f7c71129ff698868f57f2a21a8c14c1b671150d87434a88c748f6efa",
+    "task3_audit": "61aae5336bcbfc6c9a701b749cd317a79a0c4be7c417e7ef66d5a32835d7c5f1",
+    "model": "3efcd21d7a5d7d81d88e397db6740e2b47cdf42200a072382aa6a6116c439a96",
+    "m1_variant": "1f67aa12865c56ed2a3340bd19c0806856b54491091be20cdbe4834fed1d8305",
+    "task2_final_config": "bcd36b41b3ebd6c898160e1ca5b48b0e05df20c760d7ba7c45df78a664f024b0",
+    "task3_config": "ebb5133246805b762891fd6d33bb5e9da182ede8910c058425680b096c59e6bd"
+  }
+}
