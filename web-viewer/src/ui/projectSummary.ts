@@ -1,5 +1,6 @@
 import type { LoadedViewerData, MemberData, ModalShape, ProjectSummary } from "../data/schema";
 import { resolveM1ElementType } from "../structure/memberType";
+import { WEB_VIEWER_VERSION } from "../version";
 import type { VariantMemberSets } from "../structure/structureVariants";
 
 export interface ProjectSummaryModel {
@@ -37,7 +38,7 @@ export function createProjectSummaryModel(
   return {
     projectName: "Nianyuwan Bridge Structural Viewer",
     dataStatus: "Frozen results",
-    releaseTag: "web-viewer-w3b",
+    releaseTag: WEB_VIEWER_VERSION.sourceTag,
     sourceElementRecords: data.structures.members.length,
     nodeCount: data.nodes.length,
     m1Members: m1Members.length,

@@ -1,0 +1,43 @@
+{
+  "deletedMemberIds": [
+    17,
+    19,
+    22,
+    24,
+    41,
+    43,
+    46,
+    48
+  ],
+  "finalActiveMembers": 86,
+  "finalMassKg": 3313.8659282334884,
+  "m1MassKg": 3697.3522012636263,
+  "modes": [
+    {
+      "classification": "竖向整体弯曲",
+      "frequencyHz": 6.663961104104659,
+      "mode": 1
+    },
+    {
+      "classification": "竖向整体弯曲",
+      "frequencyHz": 6.691778332179082,
+      "mode": 2
+    },
+    {
+      "classification": "纵向主导的弯曲耦合模态",
+      "frequencyHz": 8.919306671254873,
+      "mode": 3
+    },
+    {
+      "classification": "弯扭耦合",
+      "frequencyHz": 9.769640004398978,
+      "mode": 4
+    },
+    {
+      "classification": "纵向主导的弯曲耦合模态",
+      "frequencyHz": 10.019342247703111,
+      "mode": 5
+    }
+  ],
+  "reductionPercent": 10.371916223258163
+}

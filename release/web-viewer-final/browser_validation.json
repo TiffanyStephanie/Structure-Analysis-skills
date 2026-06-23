@@ -1,0 +1,38 @@
+{
+  "browsers": [
+    {
+      "checks": {
+        "absolutePathErrors": "none",
+        "consoleUnhandledErrors": "none",
+        "controlPanelCollapse": "passed",
+        "deleted": "passed",
+        "final": "passed",
+        "jsonRequests": "passed",
+        "m1": "passed",
+        "modalAnimation": "passed",
+        "modalStatic": "passed",
+        "overview": "passed",
+        "refresh": "passed",
+        "resource404": "none"
+      },
+      "name": "Chromium",
+      "status": "tested"
+    },
+    {
+      "checks": {},
+      "name": "Microsoft Edge",
+      "note": "Microsoft Edge was not available through the current automated browser environment.",
+      "status": "not_available"
+    },
+    {
+      "checks": {
+        "canvasNonZero": "passed",
+        "controlPanelCollapse": "passed",
+        "overview": "passed"
+      },
+      "name": "Mobile viewport 390x844",
+      "status": "tested"
+    }
+  ],
+  "generatedAt": "2026-06-23T13:00:25Z"
+}

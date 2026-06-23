@@ -1,0 +1,234 @@
+[
+  {
+    "isLoadNode": false,
+    "isSupport": true,
+    "nodeId": 1,
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  {
+    "isLoadNode": true,
+    "isSupport": false,
+    "nodeId": 2,
+    "x": 4.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  {
+    "isLoadNode": true,
+    "isSupport": false,
+    "nodeId": 3,
+    "x": 8.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  {
+    "isLoadNode": true,
+    "isSupport": false,
+    "nodeId": 4,
+    "x": 12.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  {
+    "isLoadNode": true,
+    "isSupport": false,
+    "nodeId": 5,
+    "x": 16.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  {
+    "isLoadNode": true,
+    "isSupport": false,
+    "nodeId": 6,
+    "x": 20.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  {
+    "isLoadNode": false,
+    "isSupport": true,
+    "nodeId": 7,
+    "x": 24.0,
+    "y": 0.0,
+    "z": 0.0
+  },
+  {
+    "isLoadNode": false,
+    "isSupport": false,
+    "nodeId": 8,
+    "x": 4.0,
+    "y": 4.0,
+    "z": 0.0
+  },
+  {
+    "isLoadNode": false,
+    "isSupport": false,
+    "nodeId": 9,
+    "x": 8.0,
+    "y": 4.0,
+    "z": 0.0
+  },
+  {
+    "isLoadNode": false,
+    "isSupport": false,
+    "nodeId": 10,
+    "x": 12.0,
+    "y": 4.0,
+    "z": 0.0
+  },
+  {
+    "isLoadNode": false,
+    "isSupport": false,
+    "nodeId": 11,
+    "x": 16.0,
+    "y": 4.0,
+    "z": 0.0
+  },
+  {
+    "isLoadNode": false,
+    "isSupport": false,
+    "nodeId": 12,
+    "x": 20.0,
+    "y": 4.0,
+    "z": 0.0
+  },
+  {
+    "isLoadNode": false,
+    "isSupport": true,
+    "nodeId": 13,
+    "x": 0.0,
+    "y": 0.0,
+    "z": 6.0
+  },
+  {
+    "isLoadNode": true,
+    "isSupport": false,
+    "nodeId": 14,
+    "x": 4.0,
+    "y": 0.0,
+    "z": 6.0
+  },
+  {
+    "isLoadNode": true,
+    "isSupport": false,
+    "nodeId": 15,
+    "x": 8.0,
+    "y": 0.0,
+    "z": 6.0
+  },
+  {
+    "isLoadNode": true,
+    "isSupport": false,
+    "nodeId": 16,
+    "x": 12.0,
+    "y": 0.0,
+    "z": 6.0
+  },
+  {
+    "isLoadNode": true,
+    "isSupport": false,
+    "nodeId": 17,
+    "x": 16.0,
+    "y": 0.0,
+    "z": 6.0
+  },
+  {
+    "isLoadNode": true,
+    "isSupport": false,
+    "nodeId": 18,
+    "x": 20.0,
+    "y": 0.0,
+    "z": 6.0
+  },
+  {
+    "isLoadNode": false,
+    "isSupport": true,
+    "nodeId": 19,
+    "x": 24.0,
+    "y": 0.0,
+    "z": 6.0
+  },
+  {
+    "isLoadNode": false,
+    "isSupport": false,
+    "nodeId": 20,
+    "x": 4.0,
+    "y": 4.0,
+    "z": 6.0
+  },
+  {
+    "isLoadNode": false,
+    "isSupport": false,
+    "nodeId": 21,
+    "x": 8.0,
+    "y": 4.0,
+    "z": 6.0
+  },
+  {
+    "isLoadNode": false,
+    "isSupport": false,
+    "nodeId": 22,
+    "x": 12.0,
+    "y": 4.0,
+    "z": 6.0
+  },
+  {
+    "isLoadNode": false,
+    "isSupport": false,
+    "nodeId": 23,
+    "x": 16.0,
+    "y": 4.0,
+    "z": 6.0
+  },
+  {
+    "isLoadNode": false,
+    "isSupport": false,
+    "nodeId": 24,
+    "x": 20.0,
+    "y": 4.0,
+    "z": 6.0
+  },
+  {
+    "isLoadNode": false,
+    "isSupport": false,
+    "nodeId": 25,
+    "x": 12.0,
+    "y": 0.0,
+    "z": 3.0
+  },
+  {
+    "isLoadNode": false,
+    "isSupport": false,
+    "nodeId": 26,
+    "x": 12.0,
+    "y": 4.0,
+    "z": 3.0
+  },
+  {
+    "isLoadNode": false,
+    "isSupport": false,
+    "nodeId": 27,
+    "x": 12.0,
+    "y": 2.0,
+    "z": 3.0
+  },
+  {
+    "isLoadNode": false,
+    "isSupport": false,
+    "nodeId": 28,
+    "x": 0.0,
+    "y": 2.0,
+    "z": 3.0
+  },
+  {
+    "isLoadNode": false,
+    "isSupport": false,
+    "nodeId": 29,
+    "x": 24.0,
+    "y": 2.0,
+    "z": 3.0
+  }
+]

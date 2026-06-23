@@ -1,0 +1,44 @@
+{
+  "buildCommand": "pnpm install --frozen-lockfile && pnpm run build",
+  "buildTime": "2026-06-23T13:00:25Z",
+  "distFileCount": 9,
+  "distMainFiles": [
+    "assets/index-BaQAG-cb.css",
+    "assets/index-mm_rhQE1.js",
+    "assets/index-mm_rhQE1.js.map",
+    "data/modal_shapes.json",
+    "data/nodes.json",
+    "data/project_manifest.json",
+    "data/results_summary.json",
+    "data/structures.json",
+    "index.html"
+  ],
+  "distTotalBytes": 2675127,
+  "fileCount": 15,
+  "firstFiveFrequenciesHz": [
+    6.663961104104659,
+    6.691778332179082,
+    8.919306671254873,
+    9.769640004398978,
+    10.019342247703111
+  ],
+  "nodeVersion": "v24.14.0",
+  "pnpmVersion": "11.7.0",
+  "projectName": "Nianyuwan Bridge Structural Viewer",
+  "reductionPercent": 10.371916223258163,
+  "releaseVersion": "web-viewer-final",
+  "releaseZipSha256": "bfb72f16a969135d1893b8a68629c72e61ab892a92063a5e78cbb75064bb75fc",
+  "sourceBranch": "web-viewer",
+  "sourceCommit": "ce88bbd395827b1f0db44631d4b237fd09ec2b4b",
+  "sourceTag": "web-viewer-w4a",
+  "task1MassKg": 3697.3522012636263,
+  "task2MassKg": 3313.8659282334884,
+  "testCount": 291,
+  "w0JsonHashes": {
+    "modal_shapes.json": "e4dfd88695073cec7d9ef8c458ccba9af6b411004bce3b461afca7fb29bc3b4c",
+    "nodes.json": "80f055ce05f60953c9a57640f17a11994a90c5b0e125aeed2b8e6c3b5bdd4f02",
+    "project_manifest.json": "32b6427dd8b56360c77c892d72a7013f3e88b90dbbbbd6b3d7be880a75566dce",
+    "results_summary.json": "c524bbd47d47c3c85146bba0a2fc435bae89bea71d46eb5b8e2b1035c07a72c6",
+    "structures.json": "9810b9dae049e2a386cd8aa7a94057a0a54a57777f5f962f96023ef73294f44c"
+  }
+}
